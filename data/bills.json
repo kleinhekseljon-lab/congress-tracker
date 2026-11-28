@@ -16541,7 +16541,7 @@
   "origin_chamber": "House",
   "title": "WATCH Russia Act",
   "type": "HR",
-  "update_date": "2026-11-19"
+  "update_date": "2026-11-28"
  },
  "119-hr-11039": {
   "congress": 119,
@@ -18082,6 +18082,17 @@
   "title": "DeWeese Reservoir Expansion Project Act",
   "type": "HR",
   "update_date": "2026-11-25"
+ },
+ "119-hr-11165": {
+  "congress": 119,
+  "introduced_date": "2026-11-27",
+  "latest_action": "Referred to the House Committee on Agriculture.",
+  "latest_action_date": "2026-11-27",
+  "number": "11165",
+  "origin_chamber": "House",
+  "title": "To amend the Egg Products Inspection Act to protect the sale by small farms and use of ungraded shell eggs that are clean, sound, and clearly labeled, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-11-28"
  },
  "119-hr-1117": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1117?format=json",
@@ -55415,7 +55426,7 @@
   "origin_chamber": "House",
   "title": "Preventing Pretrial Gun Purchases Act",
   "type": "HR",
-  "update_date": "2026-11-24"
+  "update_date": "2026-11-28"
  },
  "119-hr-4174": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4174?format=json",
@@ -70815,7 +70826,7 @@
   "origin_chamber": "House",
   "title": "988 LGBTQ+ Youth Access Act of 2025",
   "type": "HR",
-  "update_date": "2026-10-30"
+  "update_date": "2026-11-28"
  },
  "119-hr-5435": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5435?format=json",
@@ -71926,7 +71937,7 @@
   "origin_chamber": "House",
   "title": "Stop DC CAMERA Act",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-11-28"
  },
  "119-hr-5526": {
   "congress": 119,
@@ -91726,7 +91737,7 @@
   "origin_chamber": "House",
   "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-7148": {
   "congress": 119,
@@ -91737,7 +91748,7 @@
   "origin_chamber": "House",
   "title": "Consolidated Appropriations Act, 2026",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-7149": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7149?format=json",
@@ -104720,15 +104731,15 @@
   "update_date": "2026-01-13"
  },
  "119-hr-8210": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/8210?format=json",
   "congress": 119,
+  "introduced_date": "2026-04-06",
   "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 14.",
   "latest_action_date": "2026-04-21",
   "number": "8210",
   "origin_chamber": "House",
   "title": "A Stronger Workforce for America Act of 2026",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-11-28"
  },
  "119-hr-8211": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8211?format=json",
@@ -111944,7 +111955,7 @@
   "origin_chamber": "House",
   "title": "DC ROADS Act",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-11-28"
  },
  "119-hr-8802": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8802?format=json",
@@ -118654,7 +118665,7 @@
   "origin_chamber": "House",
   "title": "No 9/11 Family Left Behind Act of 2026",
   "type": "HR",
-  "update_date": "2026-10-30"
+  "update_date": "2026-11-28"
  },
  "119-hr-9351": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9351?format=json",
@@ -121723,7 +121734,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-9603": {
   "congress": 119,
@@ -121734,7 +121745,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better International Education Oversight Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-9604": {
   "congress": 119,
@@ -121745,7 +121756,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better Tribal Education Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-9605": {
   "congress": 119,
@@ -121756,7 +121767,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-9606": {
   "congress": 119,
@@ -121767,7 +121778,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-9607": {
   "congress": 119,
@@ -121778,7 +121789,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better Workforce Development Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-9608": {
   "congress": 119,
@@ -121789,7 +121800,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better Family Engagement Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-9609": {
   "congress": 119,
@@ -121800,7 +121811,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better Student Aid Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-961": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/961?format=json",
@@ -121822,7 +121833,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better K\u201312 Education Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-9611": {
   "congress": 119,
@@ -121833,7 +121844,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better Higher Education Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-28"
  },
  "119-hr-9612": {
   "congress": 119,
@@ -124047,15 +124058,15 @@
   "update_date": "2026-08-01"
  },
  "119-hr-9795": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9795?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-21",
   "latest_action": "Referred to the House Committee on the Judiciary.",
   "latest_action_date": "2026-07-21",
   "number": "9795",
   "origin_chamber": "House",
   "title": "Never Forget the Victims of Terrorism: Joseph D. Mistrulli and Alan Kleinberg USVSST Fund Solvency Act",
   "type": "HR",
-  "update_date": "2026-09-11"
+  "update_date": "2026-11-28"
  },
  "119-hr-9796": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9796?format=json",
@@ -125870,7 +125881,7 @@
   "origin_chamber": "House",
   "title": "Businessowner Immigration Rights and Responsibilities Information Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-11-28"
  },
  "119-hr-9944": {
   "congress": 119,
@@ -134803,6 +134814,17 @@
   "title": "Supporting the goals and principles of Transgender Day of Remembrance by recognizing the epidemic of violence toward transgender people and memorializing the lives lost this year.",
   "type": "HRES",
   "update_date": "2026-11-23"
+ },
+ "119-hres-1675": {
+  "congress": 119,
+  "introduced_date": "2026-11-27",
+  "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
+  "latest_action_date": "2026-11-27",
+  "number": "1675",
+  "origin_chamber": "House",
+  "title": "Commending and congratulating the Kansas City Current on winning the 2026 National Women's Soccer League Championship.",
+  "type": "HRES",
+  "update_date": "2026-11-28"
  },
  "119-hres-168": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/168?format=json",
@@ -190957,7 +190979,7 @@
   "origin_chamber": "Senate",
   "title": "Hurricane Hunter Aircraft Recapitalization Act",
   "type": "S",
-  "update_date": "2026-11-24"
+  "update_date": "2026-11-28"
  },
  "119-s-4803": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4803?format=json",
