@@ -31625,15 +31625,15 @@
   "update_date": "2025-09-02"
  },
  "119-hr-2224": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/2224?format=json",
   "congress": 119,
+  "introduced_date": "2025-03-18",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2025-03-18",
   "number": "2224",
   "origin_chamber": "House",
   "title": "Tar Sands Tax Loophole Elimination Act",
   "type": "HR",
-  "update_date": "2025-12-05"
+  "update_date": "2026-11-30"
  },
  "119-hr-2225": {
   "congress": 119,
@@ -44572,15 +44572,15 @@
   "update_date": "2025-12-05"
  },
  "119-hr-3285": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/3285?format=json",
   "congress": 119,
+  "introduced_date": "2025-05-08",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2025-05-08",
   "number": "3285",
   "origin_chamber": "House",
   "title": "Student Loan Marriage Penalty Elimination Act of 2025",
   "type": "HR",
-  "update_date": "2026-10-02"
+  "update_date": "2026-11-30"
  },
  "119-hr-3286": {
   "congress": 119,
@@ -54868,15 +54868,15 @@
   "update_date": "2025-12-20"
  },
  "119-hr-4128": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4128?format=json",
   "congress": 119,
+  "introduced_date": "2025-06-25",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2025-06-25",
   "number": "4128",
   "origin_chamber": "House",
   "title": "CIRCUIT Act",
   "type": "HR",
-  "update_date": "2026-05-02"
+  "update_date": "2026-11-30"
  },
  "119-hr-4129": {
   "congress": 119,
@@ -58979,7 +58979,7 @@
   "origin_chamber": "House",
   "title": "Preventive Health Savings Act",
   "type": "HR",
-  "update_date": "2026-11-24"
+  "update_date": "2026-11-30"
  },
  "119-hr-4465": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4465?format=json",
@@ -164637,15 +164637,15 @@
   "update_date": "2025-12-15"
  },
  "119-s-2629": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/2629?format=json",
   "congress": 119,
+  "introduced_date": "2025-07-31",
   "latest_action": "Read twice and referred to the Committee on Finance. (text: CR S5000)",
   "latest_action_date": "2025-07-31",
   "number": "2629",
   "origin_chamber": "Senate",
   "title": "Taxpayer Notification and Privacy Act of 2025",
   "type": "S",
-  "update_date": "2025-12-09"
+  "update_date": "2026-11-30"
  },
  "119-s-263": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/263?format=json",
@@ -207490,7 +207490,7 @@
   "origin_chamber": "Senate",
   "title": "Tyler\u2019s Law",
   "type": "S",
-  "update_date": "2026-11-25"
+  "update_date": "2026-11-30"
  },
  "119-s-922": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/922?format=json",
