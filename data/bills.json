@@ -5786,15 +5786,15 @@
   "update_date": "2026-09-22"
  },
  "119-hr-10158": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/10158?format=json",
   "congress": 119,
+  "introduced_date": "2026-08-27",
   "latest_action": "Ordered to be Reported by the Yeas and Nays: 33 - 0.",
   "latest_action_date": "2026-09-16",
   "number": "10158",
   "origin_chamber": "House",
   "title": "Automotive National and Economic Security Act of 2026",
   "type": "HR",
-  "update_date": "2026-10-07"
+  "update_date": "2026-11-30"
  },
  "119-hr-10159": {
   "congress": 119,
@@ -6182,15 +6182,15 @@
   "update_date": "2026-08-03"
  },
  "119-hr-10190": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/10190?format=json",
   "congress": 119,
+  "introduced_date": "2026-08-31",
   "latest_action": "Referred to the House Committee on Natural Resources.",
   "latest_action_date": "2026-08-31",
   "number": "10190",
   "origin_chamber": "House",
   "title": "Pennington County Land Conveyance Act",
   "type": "HR",
-  "update_date": "2026-09-08"
+  "update_date": "2026-11-30"
  },
  "119-hr-10191": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/10191?format=json",
@@ -6795,7 +6795,7 @@
   "origin_chamber": "House",
   "title": "US-Kazakhstan Trade Modernization Act",
   "type": "HR",
-  "update_date": "2026-11-19"
+  "update_date": "2026-11-30"
  },
  "119-hr-10240": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/10240?format=json",
@@ -16519,7 +16519,7 @@
   "origin_chamber": "House",
   "title": "IT Acquisition Readiness Act",
   "type": "HR",
-  "update_date": "2026-11-17"
+  "update_date": "2026-11-30"
  },
  "119-hr-11037": {
   "congress": 119,
@@ -16541,7 +16541,7 @@
   "origin_chamber": "House",
   "title": "WATCH Russia Act",
   "type": "HR",
-  "update_date": "2026-11-28"
+  "update_date": "2026-11-30"
  },
  "119-hr-11039": {
   "congress": 119,
@@ -16695,7 +16695,7 @@
   "origin_chamber": "House",
   "title": "Support Through Loss Act",
   "type": "HR",
-  "update_date": "2026-11-19"
+  "update_date": "2026-11-30"
  },
  "119-hr-11051": {
   "congress": 119,
@@ -16717,7 +16717,7 @@
   "origin_chamber": "House",
   "title": "To amend the Federal Water Pollution Control Act to establish a Hawaiian Islands Program, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-11-19"
+  "update_date": "2026-11-30"
  },
  "119-hr-11053": {
   "congress": 119,
@@ -16728,7 +16728,7 @@
   "origin_chamber": "House",
   "title": "To amend the Federal Water Pollution Control Act to provide grants to upgrade or convert small-capacity cesspools for households in the State of Hawaii.",
   "type": "HR",
-  "update_date": "2026-11-19"
+  "update_date": "2026-11-30"
  },
  "119-hr-11054": {
   "congress": 119,
@@ -16794,7 +16794,7 @@
   "origin_chamber": "House",
   "title": "To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area.",
   "type": "HR",
-  "update_date": "2026-11-19"
+  "update_date": "2026-11-30"
  },
  "119-hr-1106": {
   "congress": 119,
@@ -16827,7 +16827,7 @@
   "origin_chamber": "House",
   "title": "CALM Modernization Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-01"
  },
  "119-hr-11062": {
   "congress": 119,
@@ -16838,7 +16838,7 @@
   "origin_chamber": "House",
   "title": "Fighting Post-Traumatic Stress Disorder Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-01"
  },
  "119-hr-11063": {
   "congress": 119,
@@ -16849,7 +16849,7 @@
   "origin_chamber": "House",
   "title": "100 Year Canister Life Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-12-01"
  },
  "119-hr-11064": {
   "congress": 119,
@@ -16915,7 +16915,7 @@
   "origin_chamber": "House",
   "title": "SECURE IT Act",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-01"
  },
  "119-hr-1107": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1107?format=json",
@@ -17124,7 +17124,7 @@
   "origin_chamber": "House",
   "title": "Plug-In Solar Savings Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-01"
  },
  "119-hr-11087": {
   "congress": 119,
@@ -17377,7 +17377,7 @@
   "origin_chamber": "House",
   "title": "Federal Accountability for Fraud Offenders Act",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-01"
  },
  "119-hr-11107": {
   "congress": 119,
@@ -23394,7 +23394,7 @@
   "origin_chamber": "House",
   "title": "Strengthening America\u2019s Turning Point Act",
   "type": "HR",
-  "update_date": "2026-11-25"
+  "update_date": "2026-11-30"
  },
  "119-hr-1551": {
   "congress": 119,
@@ -32901,15 +32901,15 @@
   "update_date": "2025-06-27"
  },
  "119-hr-2329": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/2329?format=json",
   "congress": 119,
+  "introduced_date": "2025-03-25",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2025-03-25",
   "number": "2329",
   "origin_chamber": "House",
   "title": "Uzbekistan Normalized Trade Act",
   "type": "HR",
-  "update_date": "2025-09-03"
+  "update_date": "2026-11-30"
  },
  "119-hr-233": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/233?format=json",
@@ -46035,15 +46035,15 @@
   "update_date": "2026-11-20"
  },
  "119-hr-3404": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/3404?format=json",
   "congress": 119,
+  "introduced_date": "2025-05-14",
   "latest_action": "Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2025-05-14",
   "number": "3404",
   "origin_chamber": "House",
   "title": "FAIR Leave Act",
   "type": "HR",
-  "update_date": "2026-09-17"
+  "update_date": "2026-11-30"
  },
  "119-hr-3405": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3405?format=json",
@@ -68626,7 +68626,7 @@
   "origin_chamber": "House",
   "title": "Gateway Partnership Act",
   "type": "HR",
-  "update_date": "2026-11-25"
+  "update_date": "2026-12-01"
  },
  "119-hr-5255": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5255?format=json",
@@ -76714,15 +76714,15 @@
   "update_date": "2025-12-18"
  },
  "119-hr-5917": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/5917?format=json",
   "congress": 119,
+  "introduced_date": "2025-11-04",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2025-11-04",
   "number": "5917",
   "origin_chamber": "House",
   "title": "To authorize the extension of nondiscriminatory treatment (normal trade relations treatment) to products of certain countries.",
   "type": "HR",
-  "update_date": "2026-01-05"
+  "update_date": "2026-11-30"
  },
  "119-hr-5918": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5918?format=json",
@@ -85456,7 +85456,7 @@
   "origin_chamber": "House",
   "title": "High-Capacity Grid Act",
   "type": "HR",
-  "update_date": "2026-10-31"
+  "update_date": "2026-12-01"
  },
  "119-hr-6634": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6634?format=json",
@@ -105531,7 +105531,7 @@
   "origin_chamber": "House",
   "title": "Quindaro Townsite National Historic Landmark Act",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-11-30"
  },
  "119-hr-8277": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8277?format=json",
@@ -111141,7 +111141,7 @@
   "origin_chamber": "House",
   "title": "American Sovereignty and Monterey Historic Military Site Study Act",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-11-30"
  },
  "119-hr-8736": {
   "congress": 119,
@@ -134736,7 +134736,7 @@
   "origin_chamber": "House",
   "title": "Expressing support for the designation of November 18, 2026, as \"National GIS Day\".",
   "type": "HRES",
-  "update_date": "2026-11-19"
+  "update_date": "2026-11-30"
  },
  "119-hres-1669": {
   "congress": 119,
@@ -134780,7 +134780,7 @@
   "origin_chamber": "House",
   "title": "Honoring the victims of the devastating attack that took place at the Waukesha, Wisconsin, Christmas parade on November 21, 2021.",
   "type": "HRES",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-01"
  },
  "119-hres-1672": {
   "congress": 119,
@@ -134791,7 +134791,7 @@
   "origin_chamber": "House",
   "title": "Recognizing violence against women in politics as a global phenomenon and supporting women's full and equal participation in political life.",
   "type": "HRES",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-01"
  },
  "119-hres-1673": {
   "congress": 119,
@@ -143649,15 +143649,15 @@
   "update_date": "2026-09-28"
  },
  "119-hres-890": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/890?format=json",
   "congress": 119,
+  "introduced_date": "2025-11-18",
   "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
   "latest_action_date": "2025-11-18",
   "number": "890",
   "origin_chamber": "House",
   "title": "Expressing support for the designation of November 19, 2025, as \"National GIS Day\".",
   "type": "HRES",
-  "update_date": "2026-04-01"
+  "update_date": "2026-11-30"
  },
  "119-hres-891": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/891?format=json",
@@ -143858,15 +143858,15 @@
   "update_date": "2025-12-03"
  },
  "119-hres-907": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/907?format=json",
   "congress": 119,
+  "introduced_date": "2025-11-21",
   "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
   "latest_action_date": "2025-11-21",
   "number": "907",
   "origin_chamber": "House",
   "title": "Honoring the victims of the devastating attack that took place at the Waukesha, Wisconsin, Christmas parade on November 21, 2021.",
   "type": "HRES",
-  "update_date": "2026-04-03"
+  "update_date": "2026-12-01"
  },
  "119-hres-908": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/908?format=json",
@@ -151228,15 +151228,15 @@
   "update_date": "2026-08-10"
  },
  "119-s-1518": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/1518?format=json",
   "congress": 119,
+  "introduced_date": "2025-04-29",
   "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 479.",
   "latest_action_date": "2026-07-23",
   "number": "1518",
   "origin_chamber": "Senate",
   "title": "Strengthening America\u2019s Turning Point Act",
   "type": "S",
-  "update_date": "2026-09-08"
+  "update_date": "2026-11-30"
  },
  "119-s-1519": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1519?format=json",
@@ -166320,15 +166320,15 @@
   "update_date": "2026-09-08"
  },
  "119-s-2767": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/2767?format=json",
   "congress": 119,
+  "introduced_date": "2025-09-11",
   "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 642.",
   "latest_action_date": "2026-09-17",
   "number": "2767",
   "origin_chamber": "Senate",
   "title": "Gateway Partnership Act",
   "type": "S",
-  "update_date": "2026-10-06"
+  "update_date": "2026-12-01"
  },
  "119-s-2768": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2768?format=json",
@@ -173060,7 +173060,7 @@
   "origin_chamber": "Senate",
   "title": "FAIR Leave Act",
   "type": "S",
-  "update_date": "2026-11-24"
+  "update_date": "2026-11-30"
  },
  "119-s-3322": {
   "congress": 119,
@@ -186656,7 +186656,7 @@
   "origin_chamber": "Senate",
   "title": "Veterans Protection from Fraud Act of 2026",
   "type": "S",
-  "update_date": "2026-11-24"
+  "update_date": "2026-11-30"
  },
  "119-s-4446": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4446?format=json",
@@ -191804,7 +191804,7 @@
   "origin_chamber": "Senate",
   "title": "Earth MRI Reauthorization Act of 2026",
   "type": "S",
-  "update_date": "2026-11-17"
+  "update_date": "2026-11-30"
  },
  "119-s-4871": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4871?format=json",
@@ -197744,7 +197744,7 @@
   "origin_chamber": "Senate",
   "title": "Pennington County Land Conveyance Act",
   "type": "S",
-  "update_date": "2026-11-17"
+  "update_date": "2026-11-30"
  },
  "119-s-536": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/536?format=json",
@@ -200398,26 +200398,26 @@
   "update_date": "2026-10-20"
  },
  "119-s-5577": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/5577?format=json",
   "congress": 119,
+  "introduced_date": "2026-09-29",
   "latest_action": "Read twice and referred to the Committee on Environment and Public Works.",
   "latest_action_date": "2026-09-29",
   "number": "5577",
   "origin_chamber": "Senate",
   "title": "A bill to amend the Federal Water Pollution Control Act to provide grants to upgrade or convert small-capacity cesspools for households in the State of Hawaii.",
   "type": "S",
-  "update_date": "2026-10-15"
+  "update_date": "2026-11-30"
  },
  "119-s-5578": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/5578?format=json",
   "congress": 119,
+  "introduced_date": "2026-09-29",
   "latest_action": "Read twice and referred to the Committee on Environment and Public Works.",
   "latest_action_date": "2026-09-29",
   "number": "5578",
   "origin_chamber": "Senate",
   "title": "A bill to amend the Federal Water Pollution Control Act to establish the Hawaiian Islands Program, and for other purposes.",
   "type": "S",
-  "update_date": "2026-10-15"
+  "update_date": "2026-11-30"
  },
  "119-s-5579": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5579?format=json",
@@ -202177,7 +202177,7 @@
   "origin_chamber": "Senate",
   "title": "IT Acquisition Readiness Act",
   "type": "S",
-  "update_date": "2026-11-19"
+  "update_date": "2026-11-30"
  },
  "119-s-5722": {
   "congress": 119,
@@ -202199,7 +202199,7 @@
   "origin_chamber": "Senate",
   "title": "No Forced Arbitration for Child Sexual Exploitation and Cyber Injuries Act",
   "type": "S",
-  "update_date": "2026-11-19"
+  "update_date": "2026-11-30"
  },
  "119-s-5724": {
   "congress": 119,
@@ -202287,7 +202287,7 @@
   "origin_chamber": "Senate",
   "title": "PARTNERS Act of 2026",
   "type": "S",
-  "update_date": "2026-11-21"
+  "update_date": "2026-12-01"
  },
  "119-s-5731": {
   "congress": 119,
@@ -202320,7 +202320,7 @@
   "origin_chamber": "Senate",
   "title": "High-Capacity Grid Act",
   "type": "S",
-  "update_date": "2026-11-21"
+  "update_date": "2026-12-01"
  },
  "119-s-5734": {
   "congress": 119,
@@ -202342,7 +202342,7 @@
   "origin_chamber": "Senate",
   "title": "Support Through Loss Act",
   "type": "S",
-  "update_date": "2026-11-21"
+  "update_date": "2026-11-30"
  },
  "119-s-5736": {
   "congress": 119,
@@ -202628,7 +202628,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area.",
   "type": "S",
-  "update_date": "2026-11-24"
+  "update_date": "2026-11-30"
  },
  "119-s-576": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/576?format=json",
@@ -203068,7 +203068,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to amend the Public Health Service Act to authorize grants to States, Indian Tribes, Tribal organizations, and political subdivisions thereof to hire, employ, train, and dispatch mental health professionals to respond in lieu of law enforcement officers in emergencies involving one or more persons with a mental illness or an intellectual or developmental disability, and for other purposes.",
   "type": "S",
-  "update_date": "2026-11-21"
+  "update_date": "2026-12-01"
  },
  "119-s-5796": {
   "congress": 119,
@@ -203090,7 +203090,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to require the Secretary of Health and Human Services to establish a demonstration project to increase access to biosimilar biological products under the Medicare program.",
   "type": "S",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-01"
  },
  "119-s-5798": {
   "congress": 119,
@@ -203354,7 +203354,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to authorize an extension of a program to permit screened passengers and their property arriving on direct flights or flight segments originating at certain foreign last point of departure airports to continue on additional flights or flight segments originating in the United States without additional screening, and for other purposes.",
   "type": "S",
-  "update_date": "2026-11-21"
+  "update_date": "2026-12-01"
  },
  "119-s-5819": {
   "congress": 119,
@@ -206305,15 +206305,15 @@
   "update_date": "2025-12-06"
  },
  "119-s-825": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/825?format=json",
   "congress": 119,
+  "introduced_date": "2025-03-04",
   "latest_action": "Held at the desk.",
   "latest_action_date": "2026-06-15",
   "number": "825",
   "origin_chamber": "Senate",
   "title": "Fighting Post-Traumatic Stress Disorder Act of 2025",
   "type": "S",
-  "update_date": "2026-08-10"
+  "update_date": "2026-12-01"
  },
  "119-s-826": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/826?format=json",
@@ -221713,7 +221713,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution requesting information on the Russian Federation's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
   "type": "SRES",
-  "update_date": "2026-11-21"
+  "update_date": "2026-12-01"
  },
  "119-sres-961": {
   "congress": 119,

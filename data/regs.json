@@ -21561,7 +21561,7 @@
    "transportation-department",
    "federal-aviation-administration"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-01-14",
   "effective_on": null,
   "published": "2026-11-30",
   "significant": false,
@@ -21626,6 +21626,24 @@
   "title": "Truth in Lending (Regulation Z)",
   "type": "Rule",
   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z"
+ },
+ "2026-24348": {
+  "abstract": "NOAA proposes to amend its regulations governing its review of state coastal zone management programs and National Estuarine Research Reserves and its regulations governing the Federal consistency requirement of the Coastal Zone Management Act. Regarding review, the proposed amendments would remove certain regulatory language to streamline the procedural requirements imposed by regulation and replace certain inaccurate and outdated references. Regarding Federal consistency, the proposed amendments would reflect and restore a proper understanding of the statutory language of \"consistent to the maximum extent practicable\" and thereby provide federal agencies greater flexibility to consider financial constraints when making consistency determinations. These proposed amendments are intended to promote administrative flexibility and efficiency and to ensure fidelity to the text of the Coastal Zone Management Act.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": "2026-12-31",
+  "effective_on": null,
+  "published": "2026-12-01",
+  "significant": false,
+  "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24348/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management"
  },
  "C1-2026-10036": {
   "abstract": "",
