@@ -421,6 +421,11 @@
  ],
  "OK": [
   {
+   "name": "Kevin Hern",
+   "party": "R",
+   "url": "https://www.hern.senate.gov/"
+  },
+  {
    "name": "Alan Armstrong",
    "party": "R",
    "url": "https://www.armstrong.senate.gov/"
@@ -599,5 +604,5 @@
    "url": "https://www.barrasso.senate.gov"
   }
  ],
- "_fetched": "2026-11-26T22:19:02.853533+00:00"
+ "_fetched": "2026-12-04T05:55:42.178574+00:00"
 }
