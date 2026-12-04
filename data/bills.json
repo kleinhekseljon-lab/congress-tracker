@@ -2752,7 +2752,7 @@
  "119-hjres-210": {
   "congress": 119,
   "introduced_date": "2026-08-06",
-  "latest_action": "Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288.",
+  "latest_action": "Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288. (consideration: CR S5939)",
   "latest_action_date": "2026-12-03",
   "number": "210",
   "origin_chamber": "House",
@@ -2785,7 +2785,7 @@
  "119-hjres-213": {
   "congress": 119,
   "introduced_date": "2026-08-10",
-  "latest_action": "Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291.",
+  "latest_action": "Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291. (consideration: CR S5949)",
   "latest_action_date": "2026-12-03",
   "number": "213",
   "origin_chamber": "House",
@@ -8830,7 +8830,7 @@
   "origin_chamber": "House",
   "title": "Jimmy Lai Hong Kong Political Prisoner Accountability Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-27"
+  "update_date": "2026-12-04"
  },
  "119-hr-10407": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/10407?format=json",
@@ -33343,7 +33343,7 @@
  "119-hr-2302": {
   "congress": 119,
   "introduced_date": "2025-03-24",
-  "latest_action": "Signed by President.",
+  "latest_action": "Became Public Law No: 119-150.",
   "latest_action_date": "2026-12-02",
   "number": "2302",
   "origin_chamber": "House",
@@ -33882,7 +33882,7 @@
  "119-hr-2347": {
   "congress": 119,
   "introduced_date": "2025-03-25",
-  "latest_action": "Signed by President.",
+  "latest_action": "Became Public Law No: 119-155.",
   "latest_action_date": "2026-12-03",
   "number": "2347",
   "origin_chamber": "House",
@@ -34419,15 +34419,15 @@
   "update_date": "2026-09-08"
  },
  "119-hr-2391": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/2391?format=json",
   "congress": 119,
+  "introduced_date": "2025-03-26",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2025-03-26",
   "number": "2391",
   "origin_chamber": "House",
   "title": "Strengthening Supply Chains Through Truck Driver Incentives Act of 2025",
   "type": "HR",
-  "update_date": "2026-06-11"
+  "update_date": "2026-12-04"
  },
  "119-hr-2392": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2392?format=json",
@@ -34542,13 +34542,13 @@
  "119-hr-2400": {
   "congress": 119,
   "introduced_date": "2025-03-27",
-  "latest_action": "Signed by President.",
+  "latest_action": "Became Public Law No: 119-151.",
   "latest_action_date": "2026-12-02",
   "number": "2400",
   "origin_chamber": "House",
   "title": "Pit River Land Transfer Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-03"
+  "update_date": "2026-12-04"
  },
  "119-hr-2401": {
   "congress": 119,
@@ -37716,7 +37716,7 @@
   "origin_chamber": "House",
   "title": "Hong Kong Economic and Trade Office (HKETO) Certification Act",
   "type": "HR",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-04"
  },
  "119-hr-2662": {
   "congress": 119,
@@ -39965,7 +39965,7 @@
  "119-hr-2846": {
   "congress": 119,
   "introduced_date": "2025-04-10",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6002-6003)",
   "latest_action_date": "2026-12-03",
   "number": "2846",
   "origin_chamber": "House",
@@ -40790,7 +40790,7 @@
  "119-hr-2913": {
   "congress": 119,
   "introduced_date": "2025-04-14",
-  "latest_action": "Cloture motion on the motion to proceed to the measure presented in Senate.",
+  "latest_action": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S5932)",
   "latest_action_date": "2026-12-03",
   "number": "2913",
   "origin_chamber": "House",
@@ -47852,7 +47852,7 @@
  "119-hr-3491": {
   "congress": 119,
   "introduced_date": "2025-05-19",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6004)",
   "latest_action_date": "2026-12-03",
   "number": "3491",
   "origin_chamber": "House",
@@ -69245,15 +69245,15 @@
   "update_date": "2026-07-22"
  },
  "119-hr-5243": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/5243?format=json",
   "congress": 119,
+  "introduced_date": "2025-09-10",
   "latest_action": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
   "latest_action_date": "2026-06-25",
   "number": "5243",
   "origin_chamber": "House",
   "title": "To amend title XVIII of the Social Security Act to increase data transparency for supplemental benefits under Medicare Advantage.",
   "type": "HR",
-  "update_date": "2026-07-17"
+  "update_date": "2026-12-04"
  },
  "119-hr-5244": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5244?format=json",
@@ -69379,13 +69379,13 @@
  "119-hr-5254": {
   "congress": 119,
   "introduced_date": "2025-09-10",
-  "latest_action": "Signed by President.",
+  "latest_action": "Became Public Law No: 119-152.",
   "latest_action_date": "2026-12-02",
   "number": "5254",
   "origin_chamber": "House",
   "title": "Gateway Partnership Act",
   "type": "HR",
-  "update_date": "2026-12-03"
+  "update_date": "2026-12-04"
  },
  "119-hr-5255": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5255?format=json",
@@ -69748,7 +69748,7 @@
   "origin_chamber": "House",
   "title": "Claiming Age Clarity Act",
   "type": "HR",
-  "update_date": "2026-11-24"
+  "update_date": "2026-12-04"
  },
  "119-hr-5285": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5285?format=json",
@@ -83261,7 +83261,7 @@
  "119-hr-6392": {
   "congress": 119,
   "introduced_date": "2025-12-03",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5944)",
   "latest_action_date": "2026-12-03",
   "number": "6392",
   "origin_chamber": "House",
@@ -86842,7 +86842,7 @@
   "origin_chamber": "House",
   "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-04"
  },
  "119-hr-6686": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6686?format=json",
@@ -91088,7 +91088,7 @@
   "origin_chamber": "House",
   "title": "Making National Parks Safer Act",
   "type": "HR",
-  "update_date": "2026-11-23"
+  "update_date": "2026-12-04"
  },
  "119-hr-7032": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7032?format=json",
@@ -94721,15 +94721,15 @@
   "update_date": "2026-07-02"
  },
  "119-hr-733": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/733?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-24",
   "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2025-01-24",
   "number": "733",
   "origin_chamber": "House",
   "title": "To provide for a review of sanctions with respect to Hong Kong.",
   "type": "HR",
-  "update_date": "2025-07-23"
+  "update_date": "2026-12-04"
  },
  "119-hr-7330": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7330?format=json",
@@ -100883,13 +100883,13 @@
  "119-hr-7834": {
   "congress": 119,
   "introduced_date": "2026-03-05",
-  "latest_action": "Signed by President.",
+  "latest_action": "Became Public Law No: 119-153.",
   "latest_action_date": "2026-12-02",
   "number": "7834",
   "origin_chamber": "House",
   "title": "Safe Cloud Storage Act",
   "type": "HR",
-  "update_date": "2026-12-03"
+  "update_date": "2026-12-04"
  },
  "119-hr-7835": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7835?format=json",
@@ -108462,13 +108462,13 @@
  "119-hr-8454": {
   "congress": 119,
   "introduced_date": "2026-04-22",
-  "latest_action": "Signed by President.",
+  "latest_action": "Became Public Law No: 119-154.",
   "latest_action_date": "2026-12-02",
   "number": "8454",
   "origin_chamber": "House",
   "title": "To provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-03"
+  "update_date": "2026-12-04"
  },
  "119-hr-8455": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8455?format=json",
@@ -111900,7 +111900,7 @@
   "origin_chamber": "House",
   "title": "American Sovereignty and Monterey Historic Military Site Study Act",
   "type": "HR",
-  "update_date": "2026-11-30"
+  "update_date": "2026-12-04"
  },
  "119-hr-8736": {
   "congress": 119,
@@ -116949,7 +116949,7 @@
   "origin_chamber": "House",
   "title": "Scipio Jones House Assessment Act",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-04"
  },
  "119-hr-9149": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9149?format=json",
@@ -120227,7 +120227,7 @@
   "origin_chamber": "House",
   "title": "Ocmulgee Mounds National Park Redesignation Act",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-04"
  },
  "119-hr-9417": {
   "congress": 119,
@@ -121107,7 +121107,7 @@
   "origin_chamber": "House",
   "title": "GRACE for Military Survivors Act",
   "type": "HR",
-  "update_date": "2026-11-12"
+  "update_date": "2026-12-04"
  },
  "119-hr-949": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/949?format=json",
@@ -146473,7 +146473,7 @@
   "origin_chamber": "Senate",
   "title": "Historic Greenwood District\u2014Black Wall Street National Monument Establishment Act",
   "type": "S",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-04"
  },
  "119-s-1052": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1052?format=json",
@@ -147180,15 +147180,15 @@
   "update_date": "2025-05-08"
  },
  "119-s-1112": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/1112?format=json",
   "congress": 119,
+  "introduced_date": "2025-03-25",
   "latest_action": "Held at the desk.",
   "latest_action_date": "2025-06-23",
   "number": "1112",
   "origin_chamber": "Senate",
   "title": "Big Bend National Park Boundary Adjustment Act",
   "type": "S",
-  "update_date": "2026-09-08"
+  "update_date": "2026-12-04"
  },
  "119-s-1113": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1113?format=json",
@@ -151921,15 +151921,15 @@
   "update_date": "2026-10-21"
  },
  "119-s-1504": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/1504?format=json",
   "congress": 119,
+  "introduced_date": "2025-04-29",
   "latest_action": "Read twice and referred to the Committee on Finance.",
   "latest_action_date": "2025-04-29",
   "number": "1504",
   "origin_chamber": "Senate",
   "title": "Claiming Age Clarity Act",
   "type": "S",
-  "update_date": "2026-10-15"
+  "update_date": "2026-12-04"
  },
  "119-s-1505": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1505?format=json",
@@ -154935,15 +154935,15 @@
   "update_date": "2025-07-15"
  },
  "119-s-1755": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/1755?format=json",
   "congress": 119,
+  "introduced_date": "2025-05-14",
   "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
   "latest_action_date": "2025-05-14",
   "number": "1755",
   "origin_chamber": "Senate",
   "title": "Hong Kong Judicial Sanctions Act",
   "type": "S",
-  "update_date": "2025-06-10"
+  "update_date": "2026-12-04"
  },
  "119-s-1756": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1756?format=json",
@@ -162008,15 +162008,15 @@
   "update_date": "2026-03-25"
  },
  "119-s-2339": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/2339?format=json",
   "congress": 119,
+  "introduced_date": "2025-07-17",
   "latest_action": "Held at the desk.",
   "latest_action_date": "2026-10-05",
   "number": "2339",
   "origin_chamber": "Senate",
   "title": "EARLY Act Reauthorization of 2025",
   "type": "S",
-  "update_date": "2026-10-07"
+  "update_date": "2026-12-04"
  },
  "119-s-234": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/234?format=json",
@@ -177914,15 +177914,15 @@
   "update_date": "2026-11-10"
  },
  "119-s-3655": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/3655?format=json",
   "congress": 119,
+  "introduced_date": "2026-01-15",
   "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
   "latest_action_date": "2026-01-15",
   "number": "3655",
   "origin_chamber": "Senate",
   "title": "Hong Kong Economic and Trade Office (HKETO) Certification Act",
   "type": "S",
-  "update_date": "2026-03-20"
+  "update_date": "2026-12-04"
  },
  "119-s-3656": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3656?format=json",
@@ -180622,7 +180622,7 @@
  "119-s-388": {
   "congress": 119,
   "introduced_date": "2025-02-04",
-  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6002; text of amendment in the nature of a substitute: CR S6002)",
   "latest_action_date": "2026-12-03",
   "number": "388",
   "origin_chamber": "Senate",
@@ -194645,15 +194645,15 @@
   "update_date": "2026-11-06"
  },
  "119-s-5034": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/5034?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-20",
   "latest_action": "Read twice and referred to the Committee on Finance.",
   "latest_action_date": "2026-07-20",
   "number": "5034",
   "origin_chamber": "Senate",
   "title": "Medicare Advantage Supplemental Benefits Transparency Act of 2026",
   "type": "S",
-  "update_date": "2026-07-28"
+  "update_date": "2026-12-04"
  },
  "119-s-5035": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5035?format=json",
@@ -197150,7 +197150,7 @@
   "origin_chamber": "Senate",
   "title": "American Glove Act of 2026",
   "type": "S",
-  "update_date": "2026-12-03"
+  "update_date": "2026-12-04"
  },
  "119-s-524": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/524?format=json",
@@ -197755,7 +197755,7 @@
   "origin_chamber": "Senate",
   "title": "Right to Worship Act",
   "type": "S",
-  "update_date": "2026-12-02"
+  "update_date": "2026-12-04"
  },
  "119-s-529": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/529?format=json",
@@ -199174,7 +199174,7 @@
   "origin_chamber": "Senate",
   "title": "Jimmy Lai Hong Kong Political Prisoner Accountability Act of 2026",
   "type": "S",
-  "update_date": "2026-11-27"
+  "update_date": "2026-12-04"
  },
  "119-s-5405": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5405?format=json",
@@ -199661,15 +199661,15 @@
   "update_date": "2026-10-07"
  },
  "119-s-5445": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/5445?format=json",
   "congress": 119,
+  "introduced_date": "2026-09-22",
   "latest_action": "Read twice and referred to the Committee on Finance.",
   "latest_action_date": "2026-09-22",
   "number": "5445",
   "origin_chamber": "Senate",
   "title": "GRACE for Military Survivors Act",
   "type": "S",
-  "update_date": "2026-09-29"
+  "update_date": "2026-12-04"
  },
  "119-s-5446": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5446?format=json",
@@ -199845,7 +199845,7 @@
   "origin_chamber": "Senate",
   "title": "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025",
   "type": "S",
-  "update_date": "2026-11-03"
+  "update_date": "2026-12-04"
  },
  "119-s-5460": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5460?format=json",
@@ -203574,7 +203574,7 @@
   "origin_chamber": "Senate",
   "title": "Stop Scaring Seniors Act",
   "type": "S",
-  "update_date": "2026-12-01"
+  "update_date": "2026-12-04"
  },
  "119-s-5766": {
   "congress": 119,
@@ -204580,7 +204580,7 @@
  "119-s-5848": {
   "congress": 119,
   "introduced_date": "2026-12-03",
-  "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+  "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S5932-5934; text: CR S5933-5934)",
   "latest_action_date": "2026-12-03",
   "number": "5848",
   "origin_chamber": "Senate",
@@ -207691,15 +207691,15 @@
   "update_date": "2026-12-01"
  },
  "119-s-826": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/826?format=json",
   "congress": 119,
+  "introduced_date": "2025-03-04",
   "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
   "latest_action_date": "2025-03-04",
   "number": "826",
   "origin_chamber": "Senate",
   "title": "Preventing Antisemitic Harassment on Campus Act of 2025",
   "type": "S",
-  "update_date": "2025-12-05"
+  "update_date": "2026-12-04"
  },
  "119-s-827": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/827?format=json",
@@ -207746,15 +207746,15 @@
   "update_date": "2026-08-10"
  },
  "119-s-830": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/830?format=json",
   "congress": 119,
+  "introduced_date": "2025-03-04",
   "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (Sponsor introductory remarks on measure: CR S1498)",
   "latest_action_date": "2025-03-04",
   "number": "830",
   "origin_chamber": "Senate",
   "title": "Lifespan Respite Care Reauthorization Act of 2025",
   "type": "S",
-  "update_date": "2025-04-21"
+  "update_date": "2026-12-04"
  },
  "119-s-831": {
   "congress": 119,
@@ -207768,15 +207768,15 @@
   "update_date": "2026-10-29"
  },
  "119-s-832": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/832?format=json",
   "congress": 119,
+  "introduced_date": "2025-03-04",
   "latest_action": "Read twice and referred to the Committee on Finance.",
   "latest_action_date": "2025-03-04",
   "number": "832",
   "origin_chamber": "Senate",
   "title": "EPIC Act of 2025",
   "type": "S",
-  "update_date": "2026-02-13"
+  "update_date": "2026-12-04"
  },
  "119-s-833": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/833?format=json",
@@ -208606,7 +208606,7 @@
  "119-s-900": {
   "congress": 119,
   "introduced_date": "2025-03-06",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6004-6005; text: CR S6004-6005)",
   "latest_action_date": "2026-12-03",
   "number": "900",
   "origin_chamber": "Senate",
@@ -223346,7 +223346,7 @@
  "119-sres-982": {
   "congress": 119,
   "introduced_date": "2026-12-03",
-  "latest_action": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent.",
+  "latest_action": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S5932; text: CR S5979)",
   "latest_action_date": "2026-12-03",
   "number": "982",
   "origin_chamber": "Senate",
@@ -223357,7 +223357,7 @@
  "119-sres-983": {
   "congress": 119,
   "introduced_date": "2026-12-03",
-  "latest_action": "Referred to the Committee on Armed Services.",
+  "latest_action": "Referred to the Committee on Armed Services. (text: CR S5979)",
   "latest_action_date": "2026-12-03",
   "number": "983",
   "origin_chamber": "Senate",
@@ -223368,7 +223368,7 @@
  "119-sres-984": {
   "congress": 119,
   "introduced_date": "2026-12-03",
-  "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+  "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6002; text: CR S5979)",
   "latest_action_date": "2026-12-03",
   "number": "984",
   "origin_chamber": "Senate",
