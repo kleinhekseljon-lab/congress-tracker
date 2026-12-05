@@ -22393,6 +22393,162 @@
   "type": "Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas"
  },
+ "2026-24726": {
+  "abstract": "The U.S. Environmental Protection Agency (EPA or Agency) is proposing amendments to the Toxic Substances Control Act (TSCA) Health and Safety Data Reporting rule. This rule requires manufacturers (including importers) of 16 specified chemical substances to submit lists and copies of certain unpublished health and safety studies to EPA. The proposed amendments would incorporate exemptions and other modifications to the scope of the reporting regulation while ensuring that EPA receives the information most useful to activities such as conducting prioritization, risk evaluation, and risk management pursuant to TSCA and reducing burden on manufacturers (including importers) of these 16 chemical substances.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": "2027-01-06",
+  "effective_on": null,
+  "published": "2026-12-07",
+  "significant": false,
+  "title": "Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control ACT (TSCA); Revision to Regulation",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24726/certain-existing-chemicals-request-to-submit-unpublished-health-and-safety-data-under-the-toxic"
+ },
+ "2026-24731": {
+  "abstract": "The U.S. Environmental Protection Agency (EPA or Agency) is approving a Clean Air Act (CAA) section 111(d) State Plan submitted by the Commonwealth of Kentucky (Commonwealth) through the Kentucky Energy and Environment Cabinet (Cabinet) via a letter dated June 11, 2024. The State Plan was submitted to fulfill the requirements of the CAA and is responsive to the EPA's promulgation of Emissions Guidelines (EG) and Compliance Times applicable to existing municipal solid waste (MSW) landfills (hereinafter \"State Plan\" or \"MSW Landfill State Plan\"). The State Plan establishes performance standards and other operating requirements for existing MSW landfills and provides for the implementation and enforcement of those standards and requirements.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-06",
+  "published": "2026-12-07",
+  "significant": false,
+  "title": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24731/kentucky-approval-of-state-plans-for-designated-facilities-and-pollutants-control-of-emissions-from"
+ },
+ "2026-24732": {
+  "abstract": "This action establishes new Class E airspace over Lexington, VA. This controlled airspace is necessary to support Instrument Flight Rules (IFR) operations, utilizing new Special Instrument Approach Procedures (SIAPs) serving Carilion Rockbridge Community Hospital Heliport.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-04-15",
+  "published": "2026-12-07",
+  "significant": false,
+  "title": "Establishment of Class E Airspace Over Lexington, VA",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24732/establishment-of-class-e-airspace-over-lexington-va"
+ },
+ "2026-24737": {
+  "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) is renaming the established \"Mendocino Ridge\" American viticultural area (AVA) in Mendocino County, California, as \"Mendocino Coast Ridge.\" The name change does not affect the size or boundary description of the AVA. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase.",
+  "agencies": [
+   "Treasury Department",
+   "Alcohol and Tobacco Tax and Trade Bureau"
+  ],
+  "agency_slugs": [
+   "treasury-department",
+   "alcohol-and-tobacco-tax-and-trade-bureau"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-06",
+  "published": "2026-12-07",
+  "significant": false,
+  "title": "Renaming of the Mendocino Ridge Viticultural Area",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24737/renaming-of-the-mendocino-ridge-viticultural-area"
+ },
+ "2026-24738": {
+  "abstract": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) establishes the approximately 37,116-acre \"Conneaut Creek\" American viticultural area (AVA) in Ashtabula County, Ohio.\\1\\ The Conneaut Creek viticultural area lies entirely within the established Lake Erie viticultural area. TTB designates viticultural areas to allow vintners to better describe the origin of their wines and to allow consumers to better identify wines they may purchase. ---------------------------------------------------------------------------",
+  "agencies": [
+   "Treasury Department",
+   "Alcohol and Tobacco Tax and Trade Bureau"
+  ],
+  "agency_slugs": [
+   "treasury-department",
+   "alcohol-and-tobacco-tax-and-trade-bureau"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-06",
+  "published": "2026-12-07",
+  "significant": false,
+  "title": "Establishment of the Conneaut Creek Viticultural Area",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24738/establishment-of-the-conneaut-creek-viticultural-area"
+ },
+ "2026-24753": {
+  "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all Airbus SAS Model A330-200, A330-200 Freighter, A330-300, A330- 800, and A330-900 series airplanes; and Model A340-200 and A340-300 series airplanes. This proposed AD was prompted by reported occurrences of nose landing gear (NLG) retraction actuator disconnection that resulted in an undamped extension of the NLG. This proposed AD would require an inspection of affected NLG and applicable corrective actions. This proposed AD would also prohibit the installation of affected parts. The FAA is proposing this AD to address the unsafe condition on these products.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": "2027-01-21",
+  "effective_on": null,
+  "published": "2026-12-07",
+  "significant": false,
+  "title": "Airworthiness Directives; Airbus SAS Airplanes",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24753/airworthiness-directives-airbus-sas-airplanes"
+ },
+ "2026-24771": {
+  "abstract": "We are extending the comment period for a proposed rule to revise the regulations promulgated under the Horse Protection Act (the November 2026 proposed rule). On May 8, 2024, the Animal and Plant Health Inspection Service (APHIS) of the United States Department of Agriculture published in the Federal Register a final rule that amended the Horse Protection Act regulations (the May 2024 Horse Protection final rule). The November 2026 proposed rule proposed to remove the provisions of the May 2024 Horse Protection final rule that have been vacated by court order and proposed to withdraw the remaining non- vacated provisions of the May 2024 Horse Protection final rule to ensure that the regulations afford due process and better align with the Act. It also proposed to amend the regulations by revising, among other things, the certification requirements for training and licensing of designated qualified persons (DQPs); enhancing DQP inspection procedures and the process for appealing APHIS inspections before any possible disqualification by management; and clarifying that if a horse is determined to be sore, it is disqualified from participating in the class in which the inspection took place and not the entire event. This action will allow interested persons additional time to prepare and submit comments.",
+  "agencies": [
+   "Agriculture Department",
+   "Animal and Plant Health Inspection Service"
+  ],
+  "agency_slugs": [
+   "agriculture-department",
+   "animal-and-plant-health-inspection-service"
+  ],
+  "comments_close_on": "2026-12-31",
+  "effective_on": "2026-11-13",
+  "published": "2026-12-07",
+  "significant": false,
+  "title": "Horse Protection",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24771/horse-protection"
+ },
+ "2026-24772": {
+  "abstract": "NMFS issues regulations to implement management measures described in Framework Amendment 14 under the Fishery Management Plan (FMP) for the Coastal Migratory Pelagic (CMP) Resources in the Gulf and Atlantic Region, as prepared by the Gulf and South Atlantic Fishery Management Councils (Councils). This final rule revises the stock annual catch limit (ACL) for the Gulf of America (Gulf) migratory group of Spanish mackerel (Gulf Spanish mackerel) based on the results of the most recent stock assessment. Additionally, this final rule revises the current accountability measure (AM) for Gulf Spanish mackerel from an in-season closure AM to a post-season AM. The purpose of this final rule is to ensure the stock ACL and AM are based on the best scientific information available and to achieve optimum yield (OY).",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-06",
+  "published": "2026-12-07",
+  "significant": false,
+  "title": "Coastal Migratory Pelagic Resources in the Gulf of America and Atlantic Region; Framework Amendment 14",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24772/coastal-migratory-pelagic-resources-in-the-gulf-of-america-and-atlantic-region-framework-amendment"
+ },
+ "2026-24778": {
+  "abstract": "On October 29, 2026, the U.S. Environmental Protection Agency (EPA) proposed a rule titled \"Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review.\" The EPA announced a public hearing for November 16, 2026, and set December 16, 2026, as the deadline for submitting public comments. Due to significant public interest in the proposed rule, the EPA offered an additional day of public hearing on November 17, 2026. Accordingly, to provide interested parties with 30 days to provide comment following the conclusion of the public hearing, the EPA is extending the public comment period for this proposed rule, which was scheduled to close on December 16, 2026. The comment period will now end on December 18, 2026.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": "2026-12-18",
+  "effective_on": "2026-10-29",
+  "published": "2026-12-07",
+  "significant": true,
+  "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and"
+ },
  "C1-2026-10036": {
   "abstract": "",
   "agencies": [
