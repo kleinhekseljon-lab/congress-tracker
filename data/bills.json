@@ -110349,7 +110349,7 @@
   "origin_chamber": "House",
   "title": "Air Traffic Situational Awareness Enhancement Act",
   "type": "HR",
-  "update_date": "2026-12-05"
+  "update_date": "2026-12-06"
  },
  "119-hr-8598": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8598?format=json",
@@ -181398,7 +181398,7 @@
   "origin_chamber": "Senate",
   "title": "Air Traffic Situational Awareness Enhancement Act",
   "type": "S",
-  "update_date": "2026-12-05"
+  "update_date": "2026-12-06"
  },
  "119-s-393": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/393?format=json",
