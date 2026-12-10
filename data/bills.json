@@ -4908,7 +4908,7 @@
  "119-hr-1008": {
   "congress": 119,
   "introduced_date": "2025-02-05",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "1008",
   "origin_chamber": "House",
@@ -5029,7 +5029,7 @@
  "119-hr-1009": {
   "congress": 119,
   "introduced_date": "2025-02-05",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "1009",
   "origin_chamber": "House",
@@ -5981,7 +5981,7 @@
   "origin_chamber": "House",
   "title": "Common Cents Act",
   "type": "HR",
-  "update_date": "2026-12-02"
+  "update_date": "2026-12-09"
  },
  "119-hr-10168": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/10168?format=json",
@@ -18081,7 +18081,7 @@
   "origin_chamber": "House",
   "title": "Unaccompanied Children Protection and Accountability Act",
   "type": "HR",
-  "update_date": "2026-11-25"
+  "update_date": "2026-12-09"
  },
  "119-hr-11159": {
   "congress": 119,
@@ -18136,7 +18136,7 @@
   "origin_chamber": "House",
   "title": "Collaborative Combat Aircraft Sustainment and Readiness Assessment Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-25"
+  "update_date": "2026-12-09"
  },
  "119-hr-11163": {
   "congress": 119,
@@ -18301,7 +18301,7 @@
   "origin_chamber": "House",
   "title": "Protect Infant Formula from Contamination Act",
   "type": "HR",
-  "update_date": "2026-12-03"
+  "update_date": "2026-12-09"
  },
  "119-hr-11177": {
   "congress": 119,
@@ -18884,7 +18884,7 @@
   "origin_chamber": "House",
   "title": "Financial Services Innovation Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-05"
+  "update_date": "2026-12-09"
  },
  "119-hr-11224": {
   "congress": 119,
@@ -19027,7 +19027,7 @@
   "origin_chamber": "House",
   "title": "Stop Insider Trading Act",
   "type": "HR",
-  "update_date": "2026-12-05"
+  "update_date": "2026-12-09"
  },
  "119-hr-11236": {
   "congress": 119,
@@ -22431,7 +22431,7 @@
  "119-hr-1372": {
   "congress": 119,
   "introduced_date": "2025-02-14",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "1372",
   "origin_chamber": "House",
@@ -23157,7 +23157,7 @@
  "119-hr-1431": {
   "congress": 119,
   "introduced_date": "2025-02-18",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "1431",
   "origin_chamber": "House",
@@ -26512,7 +26512,7 @@
  "119-hr-1706": {
   "congress": 119,
   "introduced_date": "2025-02-27",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "1706",
   "origin_chamber": "House",
@@ -28030,7 +28030,7 @@
  "119-hr-1830": {
   "congress": 119,
   "introduced_date": "2025-03-04",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "1830",
   "origin_chamber": "House",
@@ -30010,7 +30010,7 @@
  "119-hr-1993": {
   "congress": 119,
   "introduced_date": "2025-03-10",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6054)",
   "latest_action_date": "2026-12-08",
   "number": "1993",
   "origin_chamber": "House",
@@ -30555,7 +30555,7 @@
   "origin_chamber": "House",
   "title": "Credit for Caring Act of 2025",
   "type": "HR",
-  "update_date": "2026-10-30"
+  "update_date": "2026-12-09"
  },
  "119-hr-2037": {
   "congress": 119,
@@ -32243,7 +32243,7 @@
  "119-hr-2175": {
   "congress": 119,
   "introduced_date": "2025-03-18",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051-6052)",
   "latest_action_date": "2026-12-08",
   "number": "2175",
   "origin_chamber": "House",
@@ -33811,7 +33811,7 @@
   "origin_chamber": "House",
   "title": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-04"
+  "update_date": "2026-12-09"
  },
  "119-hr-2303": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2303?format=json",
@@ -34350,7 +34350,7 @@
   "origin_chamber": "House",
   "title": "Bipartisan American Affordability and Jobs Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-04"
+  "update_date": "2026-12-09"
  },
  "119-hr-2348": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2348?format=json",
@@ -35796,7 +35796,7 @@
  "119-hr-2466": {
   "congress": 119,
   "introduced_date": "2025-03-27",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "2466",
   "origin_chamber": "House",
@@ -40202,7 +40202,7 @@
   "origin_chamber": "House",
   "title": "To provide for the equitable settlement of certain Indian land disputes regarding land in Illinois, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-12-09"
  },
  "119-hr-2828": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2828?format=json",
@@ -41074,15 +41074,15 @@
   "update_date": "2026-02-18"
  },
  "119-hr-29": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/29?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-03",
   "latest_action": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 10.",
   "latest_action_date": "2025-02-10",
   "number": "29",
   "origin_chamber": "House",
   "title": "Laken Riley Act",
   "type": "HR",
-  "update_date": "2026-07-27"
+  "update_date": "2026-12-09"
  },
  "119-hr-290": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/290?format=json",
@@ -42130,15 +42130,15 @@
   "update_date": "2026-07-30"
  },
  "119-hr-2986": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/2986?format=json",
   "congress": 119,
+  "introduced_date": "2025-04-24",
   "latest_action": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
   "latest_action_date": "2026-06-24",
   "number": "2986",
   "origin_chamber": "House",
   "title": "Expediting Generator Interconnection Procedures Act of 2025",
   "type": "HR",
-  "update_date": "2026-07-06"
+  "update_date": "2026-12-09"
  },
  "119-hr-2987": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2987?format=json",
@@ -45124,7 +45124,7 @@
  "119-hr-323": {
   "congress": 119,
   "introduced_date": "2025-01-09",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "323",
   "origin_chamber": "House",
@@ -46068,15 +46068,15 @@
   "update_date": "2026-06-09"
  },
  "119-hr-3307": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/3307?format=json",
   "congress": 119,
+  "introduced_date": "2025-05-08",
   "latest_action": "Ordered to be Reported by the Yeas and Nays: 45 - 2.",
   "latest_action_date": "2026-01-21",
   "number": "3307",
   "origin_chamber": "House",
   "title": "Eastern Mediterranean Gateway Act",
   "type": "HR",
-  "update_date": "2026-10-16"
+  "update_date": "2026-12-09"
  },
  "119-hr-3308": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3308?format=json",
@@ -46598,7 +46598,7 @@
  "119-hr-3350": {
   "congress": 119,
   "introduced_date": "2025-05-13",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "3350",
   "origin_chamber": "House",
@@ -47115,7 +47115,7 @@
  "119-hr-3393": {
   "congress": 119,
   "introduced_date": "2025-05-14",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "3393",
   "origin_chamber": "House",
@@ -48895,15 +48895,15 @@
   "update_date": "2025-12-05"
  },
  "119-hr-354": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/354?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-13",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2025-01-13",
   "number": "354",
   "origin_chamber": "House",
   "title": "Small Business Growth Act",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-09"
  },
  "119-hr-3540": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3540?format=json",
@@ -49893,7 +49893,7 @@
   "origin_chamber": "House",
   "title": "Southcentral Foundation Land Transfer Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-08"
+  "update_date": "2026-12-09"
  },
  "119-hr-3621": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3621?format=json",
@@ -55968,15 +55968,15 @@
   "update_date": "2026-04-02"
  },
  "119-hr-4118": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4118?format=json",
   "congress": 119,
+  "introduced_date": "2025-06-24",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2025-06-24",
   "number": "4118",
   "origin_chamber": "House",
   "title": "Stop the Subsidized Green Energy Scam Act",
   "type": "HR",
-  "update_date": "2025-07-17"
+  "update_date": "2026-12-09"
  },
  "119-hr-4119": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4119?format=json",
@@ -58663,15 +58663,15 @@
   "update_date": "2026-04-07"
  },
  "119-hr-4339": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4339?format=json",
   "congress": 119,
+  "introduced_date": "2025-07-10",
   "latest_action": "Referred to the Committee on Agriculture, and in addition to the Committees on Science, Space, and Technology, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2025-07-10",
   "number": "4339",
   "origin_chamber": "House",
   "title": "Renewable Energy for U.S. Territories Act",
   "type": "HR",
-  "update_date": "2026-04-03"
+  "update_date": "2026-12-09"
  },
  "119-hr-434": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/434?format=json",
@@ -58781,7 +58781,7 @@
   "origin_chamber": "House",
   "title": "To reauthorize the Kay Hagan Tick Act, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-10-26"
+  "update_date": "2026-12-09"
  },
  "119-hr-4349": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4349?format=json",
@@ -62273,7 +62273,7 @@
  "119-hr-4635": {
   "congress": 119,
   "introduced_date": "2025-07-23",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "4635",
   "origin_chamber": "House",
@@ -62603,7 +62603,7 @@
  "119-hr-4662": {
   "congress": 119,
   "introduced_date": "2025-07-23",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "4662",
   "origin_chamber": "House",
@@ -63153,7 +63153,7 @@
  "119-hr-4707": {
   "congress": 119,
   "introduced_date": "2025-07-23",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "4707",
   "origin_chamber": "House",
@@ -65887,7 +65887,7 @@
   "origin_chamber": "House",
   "title": "To expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
   "type": "HR",
-  "update_date": "2026-12-03"
+  "update_date": "2026-12-09"
  },
  "119-hr-4931": {
   "congress": 119,
@@ -67443,7 +67443,7 @@
  "119-hr-5058": {
   "congress": 119,
   "introduced_date": "2025-08-26",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "5058",
   "origin_chamber": "House",
@@ -68802,7 +68802,7 @@
   "origin_chamber": "House",
   "title": "Retire through Ownership Act",
   "type": "HR",
-  "update_date": "2026-10-26"
+  "update_date": "2026-12-09"
  },
  "119-hr-517": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/517?format=json",
@@ -73053,7 +73053,7 @@
  "119-hr-5517": {
   "congress": 119,
   "introduced_date": "2025-09-19",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6054)",
   "latest_action_date": "2026-12-08",
   "number": "5517",
   "origin_chamber": "House",
@@ -76177,7 +76177,7 @@
  "119-hr-5773": {
   "congress": 119,
   "introduced_date": "2025-10-17",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "5773",
   "origin_chamber": "House",
@@ -76892,7 +76892,7 @@
  "119-hr-5831": {
   "congress": 119,
   "introduced_date": "2025-10-24",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "5831",
   "origin_chamber": "House",
@@ -77495,15 +77495,15 @@
   "update_date": "2026-07-28"
  },
  "119-hr-5881": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/5881?format=json",
   "congress": 119,
+  "introduced_date": "2025-10-31",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2025-10-31",
   "number": "5881",
   "origin_chamber": "House",
   "title": "Double Dependents Relief Act",
   "type": "HR",
-  "update_date": "2026-02-06"
+  "update_date": "2026-12-09"
  },
  "119-hr-5882": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5882?format=json",
@@ -77649,15 +77649,15 @@
   "update_date": "2025-11-10"
  },
  "119-hr-5894": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/5894?format=json",
   "congress": 119,
+  "introduced_date": "2025-10-31",
   "latest_action": "Sponsor introductory remarks on measure. (CR H4779-4780)",
   "latest_action_date": "2025-11-19",
   "number": "5894",
   "origin_chamber": "House",
   "title": "RESTRAIN Act",
   "type": "HR",
-  "update_date": "2026-09-25"
+  "update_date": "2026-12-09"
  },
  "119-hr-5895": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5895?format=json",
@@ -78353,15 +78353,15 @@
   "update_date": "2026-02-14"
  },
  "119-hr-5951": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/5951?format=json",
   "congress": 119,
+  "introduced_date": "2025-11-07",
   "latest_action": "Referred to the Committee on Armed Services, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2025-11-07",
   "number": "5951",
   "origin_chamber": "House",
   "title": "No Nuclear Testing Without Approval Act",
   "type": "HR",
-  "update_date": "2026-08-18"
+  "update_date": "2026-12-09"
  },
  "119-hr-5952": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5952?format=json",
@@ -79213,7 +79213,7 @@
  "119-hr-6020": {
   "congress": 119,
   "introduced_date": "2025-11-12",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "6020",
   "origin_chamber": "House",
@@ -80157,15 +80157,15 @@
   "update_date": "2026-12-09"
  },
  "119-hr-61": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/61?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-03",
   "latest_action": "Referred to the House Committee on the Judiciary.",
   "latest_action_date": "2025-01-03",
   "number": "61",
   "origin_chamber": "House",
   "title": "Ensuring United Families at the Border Act",
   "type": "HR",
-  "update_date": "2026-10-02"
+  "update_date": "2026-12-09"
  },
  "119-hr-610": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/610?format=json",
@@ -81952,7 +81952,7 @@
  "119-hr-6247": {
   "congress": 119,
   "introduced_date": "2025-11-21",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "6247",
   "origin_chamber": "House",
@@ -81991,7 +81991,7 @@
   "origin_chamber": "House",
   "title": "LACA of 2026",
   "type": "HR",
-  "update_date": "2026-10-31"
+  "update_date": "2026-12-09"
  },
  "119-hr-6250": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6250?format=json",
@@ -82733,7 +82733,7 @@
  "119-hr-6310": {
   "congress": 119,
   "introduced_date": "2025-11-25",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "6310",
   "origin_chamber": "House",
@@ -82810,7 +82810,7 @@
  "119-hr-6317": {
   "congress": 119,
   "introduced_date": "2025-11-25",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "6317",
   "origin_chamber": "House",
@@ -82997,7 +82997,7 @@
  "119-hr-6332": {
   "congress": 119,
   "introduced_date": "2025-12-01",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "6332",
   "origin_chamber": "House",
@@ -83586,7 +83586,7 @@
   "origin_chamber": "House",
   "title": "Chiricahua National Park Act",
   "type": "HR",
-  "update_date": "2026-10-28"
+  "update_date": "2026-12-09"
  },
  "119-hr-6381": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6381?format=json",
@@ -84612,15 +84612,15 @@
   "update_date": "2026-04-08"
  },
  "119-hr-6465": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/6465?format=json",
   "congress": 119,
+  "introduced_date": "2025-12-04",
   "latest_action": "Referred to the Committee on Armed Services, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2025-12-04",
   "number": "6465",
   "origin_chamber": "House",
   "title": "HALT Act of 2025",
   "type": "HR",
-  "update_date": "2026-04-21"
+  "update_date": "2026-12-09"
  },
  "119-hr-6466": {
   "congress": 119,
@@ -88805,7 +88805,7 @@
  "119-hr-6808": {
   "congress": 119,
   "introduced_date": "2025-12-17",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "6808",
   "origin_chamber": "House",
@@ -91082,7 +91082,7 @@
  "119-hr-6995": {
   "congress": 119,
   "introduced_date": "2026-01-09",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "6995",
   "origin_chamber": "House",
@@ -94333,7 +94333,7 @@
   "origin_chamber": "House",
   "title": "Crow Tribe Water Rights Settlement Amendments Act of 2025",
   "type": "HR",
-  "update_date": "2026-10-31"
+  "update_date": "2026-12-09"
  },
  "119-hr-7260": {
   "congress": 119,
@@ -100086,7 +100086,7 @@
   "origin_chamber": "House",
   "title": "Bankruptcy Threshold Adjustment Act",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-09"
  },
  "119-hr-7731": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7731?format=json",
@@ -101037,7 +101037,7 @@
  "119-hr-7809": {
   "congress": 119,
   "introduced_date": "2026-03-04",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)",
   "latest_action_date": "2026-12-08",
   "number": "7809",
   "origin_chamber": "House",
@@ -105894,7 +105894,7 @@
   "origin_chamber": "House",
   "title": "Accelerating Access to Critical Therapies for ALS Reauthorization Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-09"
+  "update_date": "2026-12-09"
  },
  "119-hr-8206": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8206?format=json",
@@ -112010,7 +112010,7 @@
   "origin_chamber": "House",
   "title": "Better Energy Storage and Safety Act",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-09"
  },
  "119-hr-8707": {
   "congress": 119,
@@ -113165,7 +113165,7 @@
   "origin_chamber": "House",
   "title": "National Defense Authorization Act for Fiscal Year 2027",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-09"
  },
  "119-hr-8801": {
   "congress": 119,
@@ -118019,15 +118019,15 @@
   "update_date": "2026-07-01"
  },
  "119-hr-9199": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9199?format=json",
   "congress": 119,
+  "introduced_date": "2026-06-08",
   "latest_action": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
   "latest_action_date": "2026-07-07",
   "number": "9199",
   "origin_chamber": "House",
   "title": "Permanent Trump Secure Border Act",
   "type": "HR",
-  "update_date": "2026-10-02"
+  "update_date": "2026-12-09"
  },
  "119-hr-92": {
   "congress": 119,
@@ -118052,15 +118052,15 @@
   "update_date": "2026-04-01"
  },
  "119-hr-9200": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9200?format=json",
   "congress": 119,
+  "introduced_date": "2026-06-08",
   "latest_action": "Referred to the Subcommittee on Transportation and Maritime Security.",
   "latest_action_date": "2026-07-07",
   "number": "9200",
   "origin_chamber": "House",
   "title": "Secure the Border Act of 2026",
   "type": "HR",
-  "update_date": "2026-10-02"
+  "update_date": "2026-12-09"
  },
  "119-hr-9201": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9201?format=json",
@@ -120329,15 +120329,15 @@
   "update_date": "2026-07-23"
  },
  "119-hr-9388": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9388?format=json",
   "congress": 119,
+  "introduced_date": "2026-06-23",
   "latest_action": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
   "latest_action_date": "2026-07-14",
   "number": "9388",
   "origin_chamber": "House",
   "title": "One-Stop Pilot Program Extension Act",
   "type": "HR",
-  "update_date": "2026-09-08"
+  "update_date": "2026-12-09"
  },
  "119-hr-9389": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9389?format=json",
@@ -133980,15 +133980,15 @@
   "update_date": "2026-12-05"
  },
  "119-hres-1506": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/1506?format=json",
   "congress": 119,
+  "introduced_date": "2026-09-01",
   "latest_action": "Referred to the House Committee on Energy and Commerce.",
   "latest_action_date": "2026-09-01",
   "number": "1506",
   "origin_chamber": "House",
   "title": "Expressing support for the designation of September 2026 as \"National Prostate Cancer Awareness Month\".",
   "type": "HRES",
-  "update_date": "2026-09-25"
+  "update_date": "2026-12-09"
  },
  "119-hres-1507": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/1507?format=json",
@@ -142384,15 +142384,15 @@
   "update_date": "2025-09-24"
  },
  "119-hres-675": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/675?format=json",
   "congress": 119,
+  "introduced_date": "2025-09-03",
   "latest_action": "Referred to the House Committee on Energy and Commerce.",
   "latest_action_date": "2025-09-03",
   "number": "675",
   "origin_chamber": "House",
   "title": "Expressing support for the designation of September 2025 as \"National Prostate Cancer Awareness Month\".",
   "type": "HRES",
-  "update_date": "2026-09-25"
+  "update_date": "2026-12-09"
  },
  "119-hres-676": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/676?format=json",
@@ -144331,15 +144331,15 @@
   "update_date": "2026-07-01"
  },
  "119-hres-834": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/834?format=json",
   "congress": 119,
+  "introduced_date": "2025-10-28",
   "latest_action": "Referred to the House Committee on Energy and Commerce.",
   "latest_action_date": "2025-10-28",
   "number": "834",
   "origin_chamber": "House",
   "title": "Supporting the goals and ideals of Red Ribbon Week during the period of October 23 through October 31, 2025.",
   "type": "HRES",
-  "update_date": "2026-09-30"
+  "update_date": "2026-12-09"
  },
  "119-hres-835": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/835?format=json",
@@ -152020,15 +152020,15 @@
   "update_date": "2026-09-24"
  },
  "119-s-1467": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/1467?format=json",
   "congress": 119,
+  "introduced_date": "2025-04-10",
   "latest_action": "Held at the desk.",
   "latest_action_date": "2025-06-17",
   "number": "1467",
   "origin_chamber": "Senate",
   "title": "Homebuyers Privacy Protection Act",
   "type": "S",
-  "update_date": "2026-07-18"
+  "update_date": "2026-12-09"
  },
  "119-s-1468": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1468?format=json",
@@ -152600,7 +152600,7 @@
   "origin_chamber": "Senate",
   "title": "Lower Elwha Klallam Tribe Project Lands Restoration Act",
   "type": "S",
-  "update_date": "2026-11-21"
+  "update_date": "2026-12-09"
  },
  "119-s-1514": {
   "congress": 119,
@@ -152743,7 +152743,7 @@
   "origin_chamber": "Senate",
   "title": "Common Cents Act",
   "type": "S",
-  "update_date": "2026-11-25"
+  "update_date": "2026-12-09"
  },
  "119-s-1526": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1526?format=json",
@@ -157764,7 +157764,7 @@
  "119-s-1939": {
   "congress": 119,
   "introduced_date": "2025-06-04",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6054-6055; text: CR S6054-6055)",
   "latest_action_date": "2026-12-08",
   "number": "1939",
   "origin_chamber": "Senate",
@@ -159706,7 +159706,7 @@
   "origin_chamber": "Senate",
   "title": "Southcentral Foundation Land Transfer Act of 2025",
   "type": "S",
-  "update_date": "2026-10-31"
+  "update_date": "2026-12-09"
  },
  "119-s-2099": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2099?format=json",
@@ -162516,7 +162516,7 @@
  "119-s-233": {
   "congress": 119,
   "introduced_date": "2025-01-23",
-  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate with an amendment by Unanimous Consent. (text: CR S6056-6057)",
   "latest_action_date": "2026-12-08",
   "number": "233",
   "origin_chamber": "Senate",
@@ -163281,7 +163281,7 @@
   "origin_chamber": "Senate",
   "title": "Veterans\u2019 Compensation Cost-of-Living Adjustment Act of 2025",
   "type": "S",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-09"
  },
  "119-s-2393": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2393?format=json",
@@ -163347,7 +163347,7 @@
   "origin_chamber": "Senate",
   "title": "Kay Hagan Tick Reauthorization Act",
   "type": "S",
-  "update_date": "2026-10-26"
+  "update_date": "2026-12-09"
  },
  "119-s-2399": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2399?format=json",
@@ -163363,7 +163363,7 @@
  "119-s-24": {
   "congress": 119,
   "introduced_date": "2025-01-07",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6049; text: CR S6049)",
   "latest_action_date": "2026-12-08",
   "number": "24",
   "origin_chamber": "Senate",
@@ -163372,15 +163372,15 @@
   "update_date": "2026-12-09"
  },
  "119-s-240": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/240?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-24",
   "latest_action": "Became Public Law No: 119-122.",
   "latest_action_date": "2026-10-15",
   "number": "240",
   "origin_chamber": "Senate",
   "title": "Crow Tribe Water Rights Settlement Amendments Act of 2025",
   "type": "S",
-  "update_date": "2026-10-22"
+  "update_date": "2026-12-09"
  },
  "119-s-2400": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2400?format=json",
@@ -163424,7 +163424,7 @@
   "origin_chamber": "Senate",
   "title": "Retire through Ownership Act",
   "type": "S",
-  "update_date": "2026-10-26"
+  "update_date": "2026-12-09"
  },
  "119-s-2404": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2404?format=json",
@@ -163748,7 +163748,7 @@
  "119-s-2432": {
   "congress": 119,
   "introduced_date": "2025-07-24",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6050; text: CR S6050)",
   "latest_action_date": "2026-12-08",
   "number": "2432",
   "origin_chamber": "Senate",
@@ -166713,7 +166713,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
   "type": "S",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-09"
  },
  "119-s-2678": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2678?format=json",
@@ -167233,15 +167233,15 @@
   "update_date": "2025-09-23"
  },
  "119-s-272": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/272?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-28",
   "latest_action": "Held at the desk.",
   "latest_action_date": "2026-05-04",
   "number": "272",
   "origin_chamber": "Senate",
   "title": "Protect Infant Formula from Contamination Act",
   "type": "S",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-09"
  },
  "119-s-2720": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2720?format=json",
@@ -171754,15 +171754,15 @@
   "update_date": "2025-12-05"
  },
  "119-s-3090": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/3090?format=json",
   "congress": 119,
+  "introduced_date": "2025-10-30",
   "latest_action": "Read twice and referred to the Committee on Armed Services.",
   "latest_action_date": "2025-10-30",
   "number": "3090",
   "origin_chamber": "Senate",
   "title": "No Nuclear Testing Act of 2025",
   "type": "S",
-  "update_date": "2025-12-02"
+  "update_date": "2026-12-09"
  },
  "119-s-3091": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3091?format=json",
@@ -171952,15 +171952,15 @@
   "update_date": "2026-05-12"
  },
  "119-s-3106": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/3106?format=json",
   "congress": 119,
+  "introduced_date": "2025-11-05",
   "latest_action": "Read twice and referred to the Committee on Armed Services.",
   "latest_action_date": "2025-11-05",
   "number": "3106",
   "origin_chamber": "Senate",
   "title": "No Nuclear Testing Without Approval Act",
   "type": "S",
-  "update_date": "2025-12-05"
+  "update_date": "2026-12-09"
  },
  "119-s-3107": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3107?format=json",
@@ -173010,7 +173010,7 @@
  "119-s-3194": {
   "congress": 119,
   "introduced_date": "2025-11-18",
-  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6054; text: CR S6054)",
   "latest_action_date": "2026-12-08",
   "number": "3194",
   "origin_chamber": "Senate",
@@ -173052,15 +173052,15 @@
   "update_date": "2026-09-19"
  },
  "119-s-32": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/32?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-08",
   "latest_action": "Became Public Law No: 119-109.",
   "latest_action_date": "2026-09-16",
   "number": "32",
   "origin_chamber": "Senate",
   "title": "LACA",
   "type": "S",
-  "update_date": "2026-09-23"
+  "update_date": "2026-12-09"
  },
  "119-s-320": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/320?format=json",
@@ -173912,7 +173912,7 @@
  "119-s-3270": {
   "congress": 119,
   "introduced_date": "2025-11-20",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6050; text: CR S6050)",
   "latest_action_date": "2026-12-08",
   "number": "3270",
   "origin_chamber": "Senate",
@@ -174198,7 +174198,7 @@
  "119-s-3294": {
   "congress": 119,
   "introduced_date": "2025-12-02",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6050; text: CR S6050)",
   "latest_action_date": "2026-12-08",
   "number": "3294",
   "origin_chamber": "Senate",
@@ -174660,7 +174660,7 @@
  "119-s-3331": {
   "congress": 119,
   "introduced_date": "2025-12-03",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6050; text: CR S6050)",
   "latest_action_date": "2026-12-08",
   "number": "3331",
   "origin_chamber": "Senate",
@@ -174944,15 +174944,15 @@
   "update_date": "2026-12-09"
  },
  "119-s-3356": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/3356?format=json",
   "congress": 119,
+  "introduced_date": "2025-12-04",
   "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
   "latest_action_date": "2025-12-04",
   "number": "3356",
   "origin_chamber": "Senate",
   "title": "HALT Act of 2025",
   "type": "S",
-  "update_date": "2026-04-21"
+  "update_date": "2026-12-09"
  },
  "119-s-3357": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3357?format=json",
@@ -175155,7 +175155,7 @@
  "119-s-3373": {
   "congress": 119,
   "introduced_date": "2025-12-04",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6050; text: CR S6050)",
   "latest_action_date": "2026-12-08",
   "number": "3373",
   "origin_chamber": "Senate",
@@ -176013,7 +176013,7 @@
  "119-s-3444": {
   "congress": 119,
   "introduced_date": "2025-12-11",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6050; text: CR S6050)",
   "latest_action_date": "2026-12-08",
   "number": "3444",
   "origin_chamber": "Senate",
@@ -177735,7 +177735,7 @@
   "origin_chamber": "Senate",
   "title": "RISE Act",
   "type": "S",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-09"
  },
  "119-s-359": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/359?format=json",
@@ -178235,7 +178235,7 @@
  "119-s-3630": {
   "congress": 119,
   "introduced_date": "2026-01-14",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6050; text: CR S6050)",
   "latest_action_date": "2026-12-08",
   "number": "3630",
   "origin_chamber": "Senate",
@@ -179267,15 +179267,15 @@
   "update_date": "2026-04-21"
  },
  "119-s-3715": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/3715?format=json",
   "congress": 119,
+  "introduced_date": "2026-01-28",
   "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 667.",
   "latest_action_date": "2026-09-17",
   "number": "3715",
   "origin_chamber": "Senate",
   "title": "Chiricahua National Park Act",
   "type": "S",
-  "update_date": "2026-10-21"
+  "update_date": "2026-12-09"
  },
  "119-s-3716": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3716?format=json",
@@ -180699,7 +180699,7 @@
  "119-s-3835": {
   "congress": 119,
   "introduced_date": "2026-02-11",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6050-6051; text: CR S6050-6051)",
   "latest_action_date": "2026-12-08",
   "number": "3835",
   "origin_chamber": "Senate",
@@ -181216,7 +181216,7 @@
  "119-s-3878": {
   "congress": 119,
   "introduced_date": "2026-02-12",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6053-6054; text: CR S6053-6054)",
   "latest_action_date": "2026-12-08",
   "number": "3878",
   "origin_chamber": "Senate",
@@ -182061,15 +182061,15 @@
   "update_date": "2026-08-10"
  },
  "119-s-3947": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/3947?format=json",
   "congress": 119,
+  "introduced_date": "2026-02-26",
   "latest_action": "Committee on Energy and Natural Resources Subcommittee on Energy. Hearings held. With printed Hearing: S.Hrg. 119-366.",
   "latest_action_date": "2026-04-15",
   "number": "3947",
   "origin_chamber": "Senate",
   "title": "REWIRE Act",
   "type": "S",
-  "update_date": "2026-09-08"
+  "update_date": "2026-12-09"
  },
  "119-s-3948": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3948?format=json",
@@ -182432,7 +182432,7 @@
   "origin_chamber": "Senate",
   "title": "Bankruptcy Threshold Adjustment Act of 2026",
   "type": "S",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-09"
  },
  "119-s-3978": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3978?format=json",
@@ -182809,15 +182809,15 @@
   "update_date": "2026-03-24"
  },
  "119-s-4009": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4009?format=json",
   "congress": 119,
+  "introduced_date": "2026-03-05",
   "latest_action": "Held at the desk.",
   "latest_action_date": "2026-10-05",
   "number": "4009",
   "origin_chamber": "Senate",
   "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
   "type": "S",
-  "update_date": "2026-10-07"
+  "update_date": "2026-12-09"
  },
  "119-s-401": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/401?format=json",
@@ -183339,7 +183339,7 @@
  "119-s-4052": {
   "congress": 119,
   "introduced_date": "2026-03-11",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051; text: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "4052",
   "origin_chamber": "Senate",
@@ -188463,15 +188463,15 @@
   "update_date": "2026-09-08"
  },
  "119-s-4472": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4472?format=json",
   "congress": 119,
+  "introduced_date": "2026-04-30",
   "latest_action": "Held at the desk.",
   "latest_action_date": "2026-08-10",
   "number": "4472",
   "origin_chamber": "Senate",
   "title": "Accelerating Access to Critical Therapies for ALS Reauthorization Act of 2026",
   "type": "S",
-  "update_date": "2026-08-12"
+  "update_date": "2026-12-09"
  },
  "119-s-4473": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4473?format=json",
@@ -189092,7 +189092,7 @@
  "119-s-4523": {
   "congress": 119,
   "introduced_date": "2026-05-13",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051; text: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "4523",
   "origin_chamber": "Senate",
@@ -190313,7 +190313,7 @@
  "119-s-4623": {
   "congress": 119,
   "introduced_date": "2026-05-21",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051; text: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "4623",
   "origin_chamber": "Senate",
@@ -191765,7 +191765,7 @@
  "119-s-4745": {
   "congress": 119,
   "introduced_date": "2026-06-10",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051; text: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "4745",
   "origin_chamber": "Senate",
@@ -192799,7 +192799,7 @@
  "119-s-4830": {
   "congress": 119,
   "introduced_date": "2026-06-18",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6051; text: CR S6051)",
   "latest_action_date": "2026-12-08",
   "number": "4830",
   "origin_chamber": "Senate",
@@ -194829,7 +194829,7 @@
   "origin_chamber": "Senate",
   "title": "Laken Riley Act",
   "type": "S",
-  "update_date": "2026-10-22"
+  "update_date": "2026-12-09"
  },
  "119-s-50": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/50?format=json",
@@ -200948,15 +200948,15 @@
   "update_date": "2025-02-10"
  },
  "119-s-550": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/550?format=json",
   "congress": 119,
+  "introduced_date": "2025-02-12",
   "latest_action": "Became Public Law No: 119-114.",
   "latest_action_date": "2026-09-25",
   "number": "550",
   "origin_chamber": "Senate",
   "title": "A bill to provide for the equitable settlement of certain Indian land disputes regarding land in Illinois, and for other purposes.",
   "type": "S",
-  "update_date": "2026-10-02"
+  "update_date": "2026-12-09"
  },
  "119-s-5500": {
   "congress": 119,
@@ -203282,7 +203282,7 @@
  "119-s-5691": {
   "congress": 119,
   "introduced_date": "2026-11-09",
-  "latest_action": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+  "latest_action": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6055)",
   "latest_action_date": "2026-12-08",
   "number": "5691",
   "origin_chamber": "Senate",
@@ -203904,7 +203904,7 @@
   "origin_chamber": "Senate",
   "title": "Less Bureaucracy, Better Higher Education Act",
   "type": "S",
-  "update_date": "2026-12-07"
+  "update_date": "2026-12-09"
  },
  "119-s-5742": {
   "congress": 119,
@@ -203959,7 +203959,7 @@
   "origin_chamber": "Senate",
   "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
   "type": "S",
-  "update_date": "2026-12-07"
+  "update_date": "2026-12-09"
  },
  "119-s-5747": {
   "congress": 119,
@@ -204564,7 +204564,7 @@
   "origin_chamber": "Senate",
   "title": "No Subsidies for Wealthy Universities Act",
   "type": "S",
-  "update_date": "2026-12-08"
+  "update_date": "2026-12-09"
  },
  "119-s-5797": {
   "congress": 119,
@@ -204602,7 +204602,7 @@
  "119-s-58": {
   "congress": 119,
   "introduced_date": "2025-01-09",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6049; text: CR S6049)",
   "latest_action_date": "2026-12-08",
   "number": "58",
   "origin_chamber": "Senate",
@@ -204839,7 +204839,7 @@
   "origin_chamber": "Senate",
   "title": "One-Stop Pilot Program Extension Act",
   "type": "S",
-  "update_date": "2026-12-01"
+  "update_date": "2026-12-09"
  },
  "119-s-5819": {
   "congress": 119,
@@ -205427,7 +205427,7 @@
  "119-s-5867": {
   "congress": 119,
   "introduced_date": "2026-12-08",
-  "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+  "latest_action": "Read twice and referred to the Committee on the Judiciary. (text: CR S6063)",
   "latest_action_date": "2026-12-08",
   "number": "5867",
   "origin_chamber": "Senate",
@@ -205438,7 +205438,7 @@
  "119-s-5868": {
   "congress": 119,
   "introduced_date": "2026-12-08",
-  "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+  "latest_action": "Read twice and referred to the Committee on the Judiciary. (text: CR S6063)",
   "latest_action_date": "2026-12-08",
   "number": "5868",
   "origin_chamber": "Senate",
@@ -208441,7 +208441,7 @@
  "119-s-829": {
   "congress": 119,
   "introduced_date": "2025-03-04",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6049; text: CR S6049)",
   "latest_action_date": "2026-12-08",
   "number": "829",
   "origin_chamber": "Senate",
@@ -209519,7 +209519,7 @@
  "119-s-917": {
   "congress": 119,
   "introduced_date": "2025-03-10",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6050; text: CR S6050)",
   "latest_action_date": "2026-12-08",
   "number": "917",
   "origin_chamber": "Senate",
@@ -212456,7 +212456,7 @@
  "119-sjres-221": {
   "congress": 119,
   "introduced_date": "2026-10-15",
-  "latest_action": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 298.",
+  "latest_action": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 298. (CR S6041-6048)",
   "latest_action_date": "2026-12-08",
   "number": "221",
   "origin_chamber": "Senate",
@@ -217470,15 +217470,15 @@
   "update_date": "2025-12-01"
  },
  "119-sres-436": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/436?format=json",
   "congress": 119,
+  "introduced_date": "2025-10-06",
   "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6959; text: CR S6958-6959)",
   "latest_action_date": "2025-10-06",
   "number": "436",
   "origin_chamber": "Senate",
   "title": "A resolution expressing support for the designation of September 2025 as \"National Prostate Cancer Awareness Month\".",
   "type": "SRES",
-  "update_date": "2026-09-25"
+  "update_date": "2026-12-09"
  },
  "119-sres-437": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/437?format=json",
@@ -223990,7 +223990,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution supporting the goals and ideals of Red Ribbon Week during the period of October 23 through October 31, 2026.",
   "type": "SRES",
-  "update_date": "2026-12-04"
+  "update_date": "2026-12-09"
  },
  "119-sres-977": {
   "congress": 119,
@@ -224056,7 +224056,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution expressing support for the designation of September 2026 as \"National Prostate Cancer Awareness Month\".",
   "type": "SRES",
-  "update_date": "2026-12-04"
+  "update_date": "2026-12-09"
  },
  "119-sres-982": {
   "congress": 119,
