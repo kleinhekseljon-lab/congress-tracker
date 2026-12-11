@@ -23419,6 +23419,24 @@
   "type": "Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25146/automatic-enrollment-requirements-under-section-414a-correction"
  },
+ "2026-25153": {
+  "abstract": "This proposed rule would implement a recommendation from the California Olive Committee (Committee) to decrease the assessment rate established for the 2026 fiscal year and subsequent fiscal years from $24 to $19 per ton of assessable olives grown in California. The proposed assessment rate would remain in effect indefinitely until modified, suspended, or terminated.",
+  "agencies": [
+   "Agriculture Department",
+   "Agricultural Marketing Service"
+  ],
+  "agency_slugs": [
+   "agriculture-department",
+   "agricultural-marketing-service"
+  ],
+  "comments_close_on": "2027-01-11",
+  "effective_on": null,
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Olives Grown in California; Decreased Assessment Rate",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25153/olives-grown-in-california-decreased-assessment-rate"
+ },
  "2026-25156": {
   "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain Bell Textron Canada Limited (Bell) Model 429 helicopters. This AD was prompted by reports of the sliding doors jamming when opened from the inside of the helicopter, due to the aft lower roller assembly disengaging from the aft lower rail. This AD requires inspecting the lower aft bracket and rail cavity for contact marks and, depending on the findings, performing applicable corrective actions. This AD also requires modifying the roller assembly configuration. The FAA is issuing this AD to address the unsafe condition on these products.",
   "agencies": [
@@ -23504,6 +23522,286 @@
   "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
   "type": "Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified"
+ },
+ "2026-25172": {
+  "abstract": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; returns substantial local control to Head Start agencies; recognizes parents as the primary caregivers and decision-makers for their children; emphasizes the critical role of health, nutrition, and physical exercise for young children; and maintains the quality and scope of services required under the Act while creating conditions that may further enhance both.",
+  "agencies": [
+   "Health and Human Services Department",
+   "Children and Families Administration"
+  ],
+  "agency_slugs": [
+   "health-and-human-services-department",
+   "children-and-families-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-11",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Reducing Federal Burden for Head Start Programs",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs"
+ },
+ "2026-25183": {
+  "abstract": "The Equal Employment Opportunity Commission (\"EEOC\" or \"Commission\") is rescinding its requirements that certain employers, labor organizations, joint labor-management committees, State and local governments, and educational institutions file the EEO-1, EEO-2, EEO-3, EEO-4, EEO-5, and EEO-6 reports (collectively \"EEO Reports\" or \"Reports\"), and is rescinding the recordkeeping and record- preservation provisions that exist only to support those reports. After considering the public comments and the testimony received at the public hearing held under section 709(c) of Title VII of the Civil Rights Act of 1964, the Commission concludes, within the discretion granted to the Commission by Title VII, the EEO Reports are not reasonable, necessary, or appropriate for enforcing Title VII. Independently, the Commission concludes the reports are unconstitutional. Moreover, even if its specific constitutional analysis is mistaken, the Commission independently would rescind the reports to avoid the serious constitutional concerns they present. The Commission would adopt this final rule on the statutory ground alone, without regard to any constitutional concern, and would independently adopt the rule on either of the other two grounds. The rule also retains, without substantive change, the general record-preservation provisions that are not tied to the reports, conforms the apprenticeship recordkeeping provision to the minimum required by section 709(c), and adds references to the Pregnant",
+  "agencies": [
+   "Equal Employment Opportunity Commission"
+  ],
+  "agency_slugs": [
+   "equal-employment-opportunity-commission"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-02-09",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Removal of Reporting Requirements",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25183/removal-of-reporting-requirements"
+ },
+ "2026-25189": {
+  "abstract": "The U.S. Environmental Protection Agency (EPA or the Agency) is approving an August 20, 2024 request by the Oregon Department of Environmental Quality (ODEQ) to revise the attainment plan for the Klamath Falls, Oregon, nonattainment area; redesignate the Klamath Falls nonattainment area to attainment for the 2006 24-hour fine particulate matter less than 2.5 [micro]m in diameter (PM<INF>2.5</INF>) National Ambient Air Quality Standard (NAAQS); and approve into the Oregon state implementation plan (SIP) a maintenance plan for the area that demonstrates continued attainment through 2037. The EPA is also approving the motor vehicle emission budgets for the area and approving updated State rules and the Klamath County Clean Air Ordinance, to be incorporated by reference. The EPA is taking this action pursuant to the Clean Air Act (CAA).",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-11",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Air Plan Approval; OR; Klamath Falls PM2.5 Redesignation to Attainment and Maintenance Plan",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25189/air-plan-approval-or-klamath-falls-pm25-redesignation-to-attainment-and-maintenance-plan"
+ },
+ "2026-25192": {
+  "abstract": "NMFS implements the Omnibus Management Flexibility Amendment (Amendment) to the New England Fishery Management Council (Council) Fishery Management Plans (FMPs), as prepared by the Council in consultation with NMFS and the Mid-Atlantic Fishery Management Council. This rule implements the regulations deemed necessary and appropriate by the Council that allow for changes to the specifications process, in-season adjustment authority, and preparation of Council reports and reviews. The purpose of this action is to address the need for increased management flexibility and consistency across all the Council's FMPs.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-11",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
+ },
+ "2026-25193": {
+  "abstract": "These special conditions are issued for Boeing Model 757-200, -200CB, -200PF, -300, airplanes. These airplanes, as modified by Teledyne Controls, LLC., will have a novel or unusual design feature when compared to the state of technology envisioned in the airworthiness standards for transport-category airplanes. This design feature is the installation of a digital systems architecture that will allow increased connectivity to and access from external network sources, (e.g., operator networks, wireless devices, internet connectivity, service provider satellite communications, electronic flight bags, etc.) to the airplane's previously isolated electronic assets (networks, systems, and databases). The applicable airworthiness regulations do not contain adequate or appropriate safety standards for this design feature. These special conditions contain the additional safety standards that the Administrator considers necessary to establish a level of safety equivalent to that established by the existing airworthiness standards.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": "2027-01-25",
+  "effective_on": "2026-12-11",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes"
+ },
+ "2026-25211": {
+  "abstract": "This NPRM proposes to add citizenship and immigration status verification requirements for program recipients to the Head Start Program Performance Standards (Performance Standards), last revised in 2026. The proposed Performance Standards ensure that only U.S. citizens, U.S. nationals, and qualified aliens receive public benefits through the Head Start program.",
+  "agencies": [
+   "Health and Human Services Department",
+   "Children and Families Administration"
+  ],
+  "agency_slugs": [
+   "health-and-human-services-department",
+   "children-and-families-administration"
+  ],
+  "comments_close_on": "2027-01-11",
+  "effective_on": null,
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Ensuring Program Integrity for Head Start Programs",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs"
+ },
+ "2026-25215": {
+  "abstract": "The United States Army Corps of Engineers (USACE) applied for an authorization to take small numbers of marine mammals incidental to their Port Everglades Harbor Navigation Improvement Project over the course of 5 years from the date of effectiveness. Pursuant to the Marine Mammal Protection Act (MMPA), NMFS is proposing regulations setting forth permissible methods of taking, other means of effecting the least practicable adverse impact on such marine mammal stocks (i.e., mitigation measures), and requirements pertaining to monitoring and reporting such takes, and requests comments on the proposed regulations. NMFS will consider public comments prior to making any final decision on the promulgation of the requested MMPA regulations.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": "2027-01-11",
+  "effective_on": null,
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25215/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the"
+ },
+ "2026-25218": {
+  "abstract": "NMFS is adjusting the Atlantic bluefin tuna (BFT) General category January through March 2027 time period subquota by transferring 26 metric tons (mt) of quota from the December 2027 time period. This action results in a total adjusted General category January through March time period subquota of 69.2 mt and an adjusted December time period subquota of 16.4 mt. This action would affect Atlantic Tunas General category (commercial) permitted vessels and Highly Migratory Species (HMS) Charter/Headboat permitted vessels with a commercial sale endorsement when fishing commercially for BFT.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-01",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category January Through March Quota Transfer",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25218/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-january-through"
+ },
+ "2026-25225": {
+  "abstract": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PERM program and Labor Condition Applications (LCAs) to incorporate changes to the computation of wage levels under the Department's four-tier prevailing wage structure based on the Occupational Employment and Wage Statistics (OEWS) wage survey administered by the Department's Bureau of Labor Statistics (BLS). These amendments will align prevailing wages with the wages paid to similarly employed U.S. workers, strengthen program integrity by discouraging the replacement of U.S. workers, and help ensure U.S. workers' wages and working conditions will not be adversely affected by these visa programs.",
+  "agencies": [
+   "Labor Department",
+   "Employment and Training Administration"
+  ],
+  "agency_slugs": [
+   "labor-department",
+   "employment-and-training-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-02-09",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+ },
+ "2026-25227": {
+  "abstract": "FRA is amending the brake system safety standards to provide flexibility for operations using an electronic air brake slip (eABS) system, which tracks detailed information on individual freight car mechanical tests and inspections. The rule extends the distance certain freight cars may travel without stopping for brake tests, if they have a valid eABS record. The rule allows railroads to add or remove cars from a train without conducting additional brake tests if the train is composed solely of cars with valid eABS records. FRA's access to eABS records (detailing inspections, mileage, and time off air) will enable the agency to conduct more effective oversight of railroads' compliance with mechanical inspection requirements and enable railroads to improve compliance with those requirements.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Railroad Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-railroad-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-02-09",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25227/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip"
+ },
+ "2026-25228": {
+  "abstract": "FRA proposes to amend its regulations protecting certain SSP and RRP information from use in litigation by removing language stating that the protected information must have been compiled or collected \"solely\" for a railroad safety risk reduction program purpose.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Railroad Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-railroad-administration"
+  ],
+  "comments_close_on": "2027-01-11",
+  "effective_on": null,
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25228/litigation-protections-for-system-safety-program-ssp-and-risk-reduction-program-rrp-information"
+ },
+ "2026-25229": {
+  "abstract": "The Food and Drug Administration (FDA or we) is confirming the effective date of December 14, 2026, for the amendments to the dairy standards of identity in the final rule that appeared in the Federal Register of October 13, 2026.",
+  "agencies": [
+   "Health and Human Services Department",
+   "Food and Drug Administration"
+  ],
+  "agency_slugs": [
+   "health-and-human-services-department",
+   "food-and-drug-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-14",
+  "published": "2026-12-11",
+  "significant": true,
+  "title": "Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective"
+ },
+ "2026-25257": {
+  "abstract": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year. All of these supplemental visas will be available only to American businesses that are suffering or will suffer impending irreparable harm (i.e., permanent and severe financial loss), as attested by the employer. Additionally, they will be limited to nationals of designated countries. These supplemental visas will be distributed in three allocations based on the petitioner's start date of need through the end of the fiscal year.",
+  "agencies": [
+   "Homeland Security Department",
+   "Labor Department",
+   "Employment and Training Administration"
+  ],
+  "agency_slugs": [
+   "homeland-security-department",
+   "labor-department",
+   "employment-and-training-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-10",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+ },
+ "2026-25272": {
+  "abstract": "In this document, the Federal Communications Commission (Commission) announces that the Office of Management and Budget has approved revised information collection requirements under OMB Control Number 3060-0798, as adopted in the Commission's Report and Orders, FCC 22-53, FCC 26-9, FCC 20-164, and FCC 19-62, and announces effective date.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-17",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the"
+ },
+ "2026-25281": {
+  "abstract": "In this document, the Federal Communications Commission (FCC or Commission) proposes to modernize its communications accessibility rules. The Commission seeks comment on proposals for ensuring that the rules are technology-neutral and forward-looking, reflect the current marketplace, and provide flexibility for developers to innovate and incorporate accessibility. The Commission also seeks comment on any marketplace barriers that impede accessibility, opportunities for improving communications accessibility and usability, and specific barriers to accessibility that have been identified in other Commission proceedings.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": "2027-02-09",
+  "effective_on": "2027-01-11",
+  "published": "2026-12-11",
+  "significant": false,
+  "title": "Eliminating Accessibility Barriers",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers"
+ },
+ "2026-25282": {
+  "abstract": "This document corrects a technical error in the regulation text of the final rule entitled, \"Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity\" that was published in the Federal Register on October 28, 2026, and has a stated effective date of December 28, 2026.",
+  "agencies": [
+   "Health and Human Services Department"
+  ],
+  "agency_slugs": [
+   "health-and-human-services-department"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-28",
+  "published": "2026-12-11",
+  "significant": true,
+  "title": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity"
  },
  "C1-2026-10036": {
   "abstract": "",
