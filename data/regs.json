@@ -23735,6 +23735,22 @@
   "type": "Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective"
  },
+ "2026-25249": {
+  "abstract": "The U.S. Department of Energy (\"DOE\") is removing standards for consumer conventional cooking products issued in a direct final rule published on February 14, 2024, in compliance with a decision of the United States Court of Appeals for the Fifth Circuit.",
+  "agencies": [
+   "Energy Department"
+  ],
+  "agency_slugs": [
+   "energy-department"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-14",
+  "published": "2026-12-14",
+  "significant": false,
+  "title": "Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products"
+ },
  "2026-25257": {
   "abstract": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year. All of these supplemental visas will be available only to American businesses that are suffering or will suffer impending irreparable harm (i.e., permanent and severe financial loss), as attested by the employer. Additionally, they will be limited to nationals of designated countries. These supplemental visas will be distributed in three allocations based on the petitioner's start date of need through the end of the fiscal year.",
   "agencies": [
@@ -23802,6 +23818,188 @@
   "title": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
   "type": "Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity"
+ },
+ "2026-25320": {
+  "abstract": "The FAA is superseding Airworthiness Directive (AD) 2026-18- 03, which applied to certain Airbus SAS Model A318-112; Model A319-115, -132, and -133; Model A320-214, -216, -232, -233, -251N, and -271N; and Model A321-211, -213, -231, -271N, -251NX, -253NX, and -271NX airplanes. AD 2026-18-03 required repetitive detailed visual inspections (DVIs) of the affected parts and applicable corrective actions, and provided a one-time special detailed inspection (SDI) as an optional terminating action for the repetitive inspections. Since the FAA issued AD 2026-18-03, the FAA has determined that the SDI must be required. This AD continues to require the repetitive DVIs and applicable corrective actions, and requires the SDI as terminating action for the repetitive DVIs. The FAA is issuing this AD to address the unsafe condition on these products.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-29",
+  "published": "2026-12-14",
+  "significant": false,
+  "title": "Airworthiness Directives; Airbus SAS Airplanes",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25320/airworthiness-directives-airbus-sas-airplanes"
+ },
+ "2026-25324": {
+  "abstract": "On November 3, 2026, PHMSA published a notice of proposed rulemaking (NPRM), titled \"Pipeline Safety: Amendments to Liquefied Natural Gas Facilities,\" in the Federal Register which proposes updates to regulations for liquefied natural gas (LNG) facilities by incorporating by reference the most recent industry safety standards and making other changes to account for more than two decades of improvements and technological advancements. The rulemaking also responds to Congressional mandates directing PHMSA to integrate risk- based regulatory approaches for certain LNG facilities. PHMSA originally scheduled the public comment period for the proposed rule to close on January 4, 2027. PHMSA received two requests from three stakeholders to extend the comment period an additional 30 days. Based on those requests, PHMSA is extending the comment period an additional 15 days, from January 4, 2027 to January 19, 2027.",
+  "agencies": [
+   "Transportation Department",
+   "Pipeline and Hazardous Materials Safety Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "pipeline-and-hazardous-materials-safety-administration"
+  ],
+  "comments_close_on": "2027-01-19",
+  "effective_on": null,
+  "published": "2026-12-14",
+  "significant": true,
+  "title": "Pipeline Safety: Amendments to Liquefied Natural Gas Facilities; Extension of Comment Period",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25324/pipeline-safety-amendments-to-liquefied-natural-gas-facilities-extension-of-comment-period"
+ },
+ "2026-25326": {
+  "abstract": "This action corrects an NPRM that the FAA published in the Federal Register on November 13, 2026, proposing to amend Class C airspace at the President Donald J. Trump International Airport (DJT), West Palm Beach, FL. Specifically, this action corrects an error in the preamble discussion and in the proposed amendment to the Class C airspace legal description of Area E.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": "2027-01-12",
+  "effective_on": "2026-11-13",
+  "published": "2026-12-14",
+  "significant": false,
+  "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25326/amendment-of-class-c-airspace-president-donald-j-trump-international-airport-fl"
+ },
+ "2026-25327": {
+  "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to approve revisions submitted on December 16, 2024, to the Colorado State Implementation Plan (SIP) that revise Colorado's Regulations 1 and 4. These revisions also remove carbon monoxide maintenance plans for five carbon monoxide maintenance areas: Colorado Springs, Denver-Boulder, Fort Collins, Greeley, and Longmont.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": "2027-01-13",
+  "effective_on": null,
+  "published": "2026-12-14",
+  "significant": false,
+  "title": "Air Plan Approval; Colorado; Carbon Monoxide Maintenance Plan Repeals and Approval of SIP Revisions",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25327/air-plan-approval-colorado-carbon-monoxide-maintenance-plan-repeals-and-approval-of-sip-revisions"
+ },
+ "2026-25328": {
+  "abstract": "The Environmental Protection Agency (EPA or Agency) published a final rule in the Federal Register on November 16, 2026, titled \"Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements.\" The document approved revisions to the South Carolina State Implementation Plan (SIP) revising South Carolina Department of Environmental Services (SC DES) air regulations concerning the State's source testing requirements and regulations prescribing minor source permit program requirements, including minor new source review requirements. The document also partially approved and partially conditionally approved regulations prescribing control requirements for certain stationary sources of nitrogen oxides. The EPA approved and conditionally approved those changes pursuant to the Clean Air Act. An error in the instructions amending the Code of Federal Regulations (CFR) in the document is identified and corrected in this action. This correction does not change any final action taken by the EPA in the November 16, 2026, final rule.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-16",
+  "published": "2026-12-14",
+  "significant": false,
+  "title": "Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements; Correction",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25328/air-plan-partial-approval-and-partial-conditional-approval-south-carolina-minor-source-permit"
+ },
+ "2026-25337": {
+  "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the U.S. Environmental Protection Agency (EPA) is proposing to approve revisions to the Arkansas State Implementation Plan (SIP). On June 10, 2025, the State of Arkansas, through the Arkansas Department of Energy and Environment (Arkansas E&E), submitted the State's plan for maintaining the 2008 ozone National Ambient Air Quality Standard (NAAQS or standard) through 2036 for the Arkansas portion of the tri-State Memphis, Tennessee-Mississippi-Arkansas 2008 ozone NAAQS nonattainment area (hereinafter referred to as the \"Memphis, TN-MS-AR Area\") and the Arkansas portion is hereinafter referred to as the \"Crittenden County Area\" or \"Area.\" The EPA is proposing to approve and incorporate this maintenance plan, including the 2036 motor vehicle emission budgets (budgets) for nitrogen oxides (NO<INF>X</INF>) and volatile organic compounds (VOCs) for the Crittenden County Area, into the SIP. The EPA is also initiating the adequacy process for these budgets.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": "2027-01-13",
+  "effective_on": null,
+  "published": "2026-12-14",
+  "significant": false,
+  "title": "Air Plan Approval; Arkansas; Crittenden County Second 10-Year Maintenance Plan for the 2008 Ozone Standard",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25337/air-plan-approval-arkansas-crittenden-county-second-10-year-maintenance-plan-for-the-2008-ozone"
+ },
+ "2026-25338": {
+  "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is proposing to approve revisions to the Texas State Implementation Plan (SIP) submitted by the Texas Commission on Environmental Quality (TCEQ) on April 14, 2026, to update the public participation requirements for air quality permit applications.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": "2027-01-13",
+  "effective_on": null,
+  "published": "2026-12-14",
+  "significant": false,
+  "title": "Air Plan Approval; Texas; Updates to Public Participation for Air Quality Permit Applications",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25338/air-plan-approval-texas-updates-to-public-participation-for-air-quality-permit-applications"
+ },
+ "2026-25343": {
+  "abstract": "The U.S. Consumer Product Safety Commission's (Commission or CPSC) mandatory rule, Safety Standard for Bassinets and Cradles, incorporates by reference ASTM F2194-25, Standard Consumer Safety Specification for Bassinets and Cradles. ASTM notified the Commission that it has revised this incorporated voluntary standard. CPSC seeks comment on whether the revision improves the safety of bassinets and cradles.",
+  "agencies": [
+   "Consumer Product Safety Commission"
+  ],
+  "agency_slugs": [
+   "consumer-product-safety-commission"
+  ],
+  "comments_close_on": "2026-12-28",
+  "effective_on": null,
+  "published": "2026-12-14",
+  "significant": false,
+  "title": "Notice of Availability and Request for Comment: Revision to the Voluntary Standard for Bassinets and Cradles",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25343/notice-of-availability-and-request-for-comment-revision-to-the-voluntary-standard-for-bassinets-and"
+ },
+ "2026-25361": {
+  "abstract": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment stablecoins through subsidiaries that, once approved, will be FDIC-supervised permitted payment stablecoin issuers (PPSIs); set certain prudential and risk management requirements and standards that will apply to PPSIs, as well as disclosure and reporting requirements; codify requirements for PPSIs and IDIs providing payment stablecoin-related custodial and safekeeping services; provide for adjustments to bank capital rules for IDIs consolidated with PPSI subsidiaries; clarify deposit insurance coverage rules applied to deposits that are identified as reserve assets for payment stablecoins and other stablecoins; and update certain other deposit insurance rules to clarify the treatment of tokenized deposits.",
+  "agencies": [
+   "Federal Deposit Insurance Corporation"
+  ],
+  "agency_slugs": [
+   "federal-deposit-insurance-corporation"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-18",
+  "published": "2026-12-14",
+  "significant": false,
+  "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured"
+ },
+ "2026-25387": {
+  "abstract": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates alternative early intervention notice requirements that apply during forbearance. Fourth, it clarifies that servicers must retain records evidencing compliance with Regulation X. Finally, it removes certain COVID-19-related language from Regulation X.",
+  "agencies": [
+   "Consumer Financial Protection Bureau"
+  ],
+  "agency_slugs": [
+   "consumer-financial-protection-bureau"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-03-01",
+  "published": "2026-12-14",
+  "significant": true,
+  "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x"
+ },
+ "2026-25395": {
+  "abstract": "The Securities and Exchange Commission (the \"SEC\" or the \"Commission\") proposes amendments to the recordkeeping rules under the Investment Advisers Act of 1940 (the \"Advisers Act\") and the Securities Exchange Act of 1934 (the \"Exchange Act\"), which require the following entities to make and keep certain specified books and records: investment advisers that are registered or required to be registered with the Commission, broker-dealers, security-based swap dealers (\"SBSDs\"), major security-based swap participants (\"MSBSPs\"), municipal advisors, and nationally recognized statistical rating organizations (\"NRSROs\") (together, \"covered entities\"). Specifically, we propose amendments to the recordkeeping rules for covered entities to add a safe harbor for \"off-channel\" communications. In addition, we propose amendments to modernize the recordkeeping rule for investment advisers to address significant technological developments and changes to industry practice that have made complying with the requirement to retain certain written communications difficult and burdensome, enhance advisers' ability to leverage information retained electronically to satisfy their recordkeeping obligations, and facilitate more efficient and effective recordkeeping practices.",
+  "agencies": [
+   "Securities and Exchange Commission"
+  ],
+  "agency_slugs": [
+   "securities-and-exchange-commission"
+  ],
+  "comments_close_on": "2027-02-12",
+  "effective_on": "2026-12-14",
+  "published": "2026-12-14",
+  "significant": false,
+  "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap"
  },
  "C1-2026-10036": {
   "abstract": "",

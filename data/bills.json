@@ -332,13 +332,13 @@
  "119-hconres-126": {
   "congress": 119,
   "introduced_date": "2026-11-10",
-  "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Received in the Senate and referred to the Committee on Foreign Relations.",
+  "latest_action_date": "2026-12-11",
   "number": "126",
   "origin_chamber": "House",
   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
   "type": "HCONRES",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hconres-127": {
   "congress": 119,
@@ -354,13 +354,24 @@
  "119-hconres-128": {
   "congress": 119,
   "introduced_date": "2026-12-10",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Message on Senate action sent to the House.",
+  "latest_action_date": "2026-12-11",
   "number": "128",
   "origin_chamber": "House",
   "title": "Providing for corrections in the enrollment of H.R. 1520.",
   "type": "HCONRES",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
+ },
+ "119-hconres-129": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on House Administration.",
+  "latest_action_date": "2026-12-11",
+  "number": "129",
+  "origin_chamber": "House",
+  "title": "Recognizing the mission, contributions, and achievements of the American Folklife Center in the Library of Congress in preserving, supporting, revitalizing, and disseminating American folklife for the American people, on the occasion of the American Folklife Center's 50th anniversary.",
+  "type": "HCONRES",
+  "update_date": "2026-12-12"
  },
  "119-hconres-13": {
   "api_url": "https://api.congress.gov/v3/bill/119/hconres/13?format=json",
@@ -701,7 +712,7 @@
   "origin_chamber": "House",
   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
   "type": "HCONRES",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-12"
  },
  "119-hconres-41": {
   "congress": 119,
@@ -1111,15 +1122,15 @@
   "update_date": "2026-07-13"
  },
  "119-hconres-75": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hconres/75?format=json",
   "congress": 119,
+  "introduced_date": "2026-03-04",
   "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
   "latest_action_date": "2026-05-14",
   "number": "75",
   "origin_chamber": "House",
   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove the United States Armed Forces from hostilities against the Islamic Republic of Iran.",
   "type": "HCONRES",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-12"
  },
  "119-hconres-76": {
   "api_url": "https://api.congress.gov/v3/bill/119/hconres/76?format=json",
@@ -1251,7 +1262,7 @@
   "origin_chamber": "House",
   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
   "type": "HCONRES",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-12"
  },
  "119-hconres-87": {
   "congress": 119,
@@ -1284,7 +1295,7 @@
   "origin_chamber": "House",
   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
   "type": "HCONRES",
-  "update_date": "2026-12-07"
+  "update_date": "2026-12-12"
  },
  "119-hconres-9": {
   "api_url": "https://api.congress.gov/v3/bill/119/hconres/9?format=json",
@@ -1339,7 +1350,7 @@
   "origin_chamber": "House",
   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
   "type": "HCONRES",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-12"
  },
  "119-hconres-94": {
   "api_url": "https://api.congress.gov/v3/bill/119/hconres/94?format=json",
@@ -2991,6 +3002,17 @@
   "type": "HJRES",
   "update_date": "2026-12-07"
  },
+ "119-hjres-229": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Education and Workforce.",
+  "latest_action_date": "2026-12-11",
+  "number": "229",
+  "origin_chamber": "House",
+  "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Health and Human Services relating to \"Restoring Flexibility To Support Head Start Program Access\".",
+  "type": "HJRES",
+  "update_date": "2026-12-12"
+ },
  "119-hjres-23": {
   "api_url": "https://api.congress.gov/v3/bill/119/hjres/23?format=json",
   "congress": 119,
@@ -3001,6 +3023,28 @@
   "title": "Disapproving of the rule submitted by the Department of Homeland Security relating to \"Increase of the Automatic Extension Period of Employment Authorization and Documentation for Certain Employment Authorization Document Renewal Applicants\".",
   "type": "HJRES",
   "update_date": "2025-02-21"
+ },
+ "119-hjres-230": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Agriculture.",
+  "latest_action_date": "2026-12-11",
+  "number": "230",
+  "origin_chamber": "House",
+  "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+  "type": "HJRES",
+  "update_date": "2026-12-12"
+ },
+ "119-hjres-231": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Agriculture.",
+  "latest_action_date": "2026-12-11",
+  "number": "231",
+  "origin_chamber": "House",
+  "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+  "type": "HJRES",
+  "update_date": "2026-12-12"
  },
  "119-hjres-24": {
   "api_url": "https://api.congress.gov/v3/bill/119/hjres/24?format=json",
@@ -4210,7 +4254,7 @@
   "origin_chamber": "House",
   "title": "Medicare at Home Act",
   "type": "HR",
-  "update_date": "2026-12-03"
+  "update_date": "2026-12-12"
  },
  "119-hr-10021": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/10021?format=json",
@@ -6718,7 +6762,7 @@
   "origin_chamber": "House",
   "title": "No Shock Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-12"
  },
  "119-hr-10227": {
   "congress": 119,
@@ -9369,7 +9413,7 @@
   "origin_chamber": "House",
   "title": "American Procurement Improvement Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-10444": {
   "congress": 119,
@@ -9504,15 +9548,15 @@
   "update_date": "2026-10-01"
  },
  "119-hr-10455": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/10455?format=json",
   "congress": 119,
+  "introduced_date": "2026-09-16",
   "latest_action": "Referred to the House Committee on Education and Workforce.",
   "latest_action_date": "2026-09-16",
   "number": "10455",
   "origin_chamber": "House",
   "title": "Debt-Free College Act of 2026",
   "type": "HR",
-  "update_date": "2026-10-19"
+  "update_date": "2026-12-12"
  },
  "119-hr-10456": {
   "congress": 119,
@@ -11294,7 +11338,7 @@
   "origin_chamber": "House",
   "title": "Abortion is Health Care Everywhere Act of 2026",
   "type": "HR",
-  "update_date": "2026-10-23"
+  "update_date": "2026-12-12"
  },
  "119-hr-10601": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/10601?format=json",
@@ -12419,15 +12463,15 @@
   "update_date": "2026-11-18"
  },
  "119-hr-10694": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/10694?format=json",
   "congress": 119,
+  "introduced_date": "2026-10-01",
   "latest_action": "Referred to the House Committee on Energy and Commerce.",
   "latest_action_date": "2026-10-01",
   "number": "10694",
   "origin_chamber": "House",
   "title": "More Nurses in Rural Schools Act",
   "type": "HR",
-  "update_date": "2026-10-13"
+  "update_date": "2026-12-12"
  },
  "119-hr-10695": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/10695?format=json",
@@ -13486,15 +13530,15 @@
   "update_date": "2026-10-21"
  },
  "119-hr-10781": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/10781?format=json",
   "congress": 119,
+  "introduced_date": "2026-10-09",
   "latest_action": "Referred to the House Committee on the Judiciary.",
   "latest_action_date": "2026-10-09",
   "number": "10781",
   "origin_chamber": "House",
   "title": "National American History and Founders Month Act",
   "type": "HR",
-  "update_date": "2026-10-20"
+  "update_date": "2026-12-12"
  },
  "119-hr-10782": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/10782?format=json",
@@ -15980,7 +16024,7 @@
   "origin_chamber": "House",
   "title": "Lebanon TPS Act",
   "type": "HR",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-hr-10987": {
   "congress": 119,
@@ -16849,7 +16893,7 @@
   "origin_chamber": "House",
   "title": "POWER Act",
   "type": "HR",
-  "update_date": "2026-12-02"
+  "update_date": "2026-12-12"
  },
  "119-hr-11057": {
   "congress": 119,
@@ -18222,9 +18266,9 @@
   "latest_action_date": "2026-11-30",
   "number": "11169",
   "origin_chamber": "House",
-  "title": "To amend title XIX of the Social Security to permit a State plan to provide for making medical assistance available to certain disabled adult children under the Medicaid program.",
+  "title": "Disabled Adult Child Medicaid Eligibility Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-01"
+  "update_date": "2026-12-12"
  },
  "119-hr-1117": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1117?format=json",
@@ -18532,7 +18576,7 @@
   "origin_chamber": "House",
   "title": "KEEP Medicaid Coverage Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-11195": {
   "congress": 119,
@@ -19038,7 +19082,7 @@
   "origin_chamber": "House",
   "title": "Stop Insider Trading Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-11236": {
   "congress": 119,
@@ -19148,7 +19192,7 @@
   "origin_chamber": "House",
   "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-11245": {
   "congress": 119,
@@ -19223,9 +19267,9 @@
   "latest_action_date": "2026-12-08",
   "number": "11250",
   "origin_chamber": "House",
-  "title": "To withdraw certain land located in Curry County and Josephine County, Oregon, from all forms of entry, appropriation, or disposal under the public land laws, location, entry, and patent under the mining laws, and operation under the mineral leasing and geothermal leasing laws, and for other purposes.",
+  "title": "Southwestern Oregon Watershed and Salmon Protection Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-hr-11251": {
   "congress": 119,
@@ -19313,7 +19357,7 @@
   "origin_chamber": "House",
   "title": "Abortion Justice Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-11259": {
   "congress": 119,
@@ -19412,7 +19456,7 @@
   "origin_chamber": "House",
   "title": "Protect America\u2019s Workforce Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-11267": {
   "congress": 119,
@@ -19421,9 +19465,9 @@
   "latest_action_date": "2026-12-08",
   "number": "11267",
   "origin_chamber": "House",
-  "title": "To direct the Secretary of Defense to submit a report on political appointees residing in military housing, and for other purposes.",
+  "title": "Preventing Abuse of Military Housing Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-hr-11268": {
   "congress": 119,
@@ -19432,9 +19476,9 @@
   "latest_action_date": "2026-12-08",
   "number": "11268",
   "origin_chamber": "House",
-  "title": "To amend the Securities Exchange Act of 1934 to require disclosure of payments for settlements of disputes regarding sexual abuse and certain types of harassment and discrimination, and for other purposes.",
+  "title": "Sunlight in Workplace Harassment Act",
   "type": "HR",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-hr-11269": {
   "congress": 119,
@@ -19443,9 +19487,9 @@
   "latest_action_date": "2026-12-08",
   "number": "11269",
   "origin_chamber": "House",
-  "title": "To amend section 496 of the Higher Education Act of 1965 to establish accreditation standards for student achievement and to update the accreditation review process, and for other purposes.",
+  "title": "Quality Higher Education Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-hr-1127": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1127?format=json",
@@ -19461,13 +19505,13 @@
  "119-hr-11270": {
   "congress": 119,
   "introduced_date": "2026-12-09",
-  "latest_action": "Rule H. Res. 1693 passed House.",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Cloture motion on the motion to proceed to the measure presented in Senate.",
+  "latest_action_date": "2026-12-11",
   "number": "11270",
   "origin_chamber": "House",
   "title": "Farm, Food, and National Security Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-11271": {
   "congress": 119,
@@ -19630,9 +19674,9 @@
   "latest_action_date": "2026-12-09",
   "number": "11284",
   "origin_chamber": "House",
-  "title": "To amend the Community Development Banking and Financial Institutions Act of 1994 to adjust for inflation the maximum amount of assistance provided by the Community Development Financial Institutions Fund, and for other purposes.",
+  "title": "Scaling Community Lenders Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-11285": {
   "congress": 119,
@@ -19839,9 +19883,9 @@
   "latest_action_date": "2026-12-09",
   "number": "11300",
   "origin_chamber": "House",
-  "title": "To amend the Horse Protection Act to prohibit the soring of horses, and for other purposes.",
+  "title": "Horse Protection Improvement Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-11301": {
   "congress": 119,
@@ -19850,9 +19894,9 @@
   "latest_action_date": "2026-12-09",
   "number": "11301",
   "origin_chamber": "House",
-  "title": "To require covered platforms to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools, and for other purposes.",
+  "title": "TRACE Act",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-11302": {
   "congress": 119,
@@ -19861,9 +19905,9 @@
   "latest_action_date": "2026-12-09",
   "number": "11302",
   "origin_chamber": "House",
-  "title": "To amend title XVIII of the Social Security Act to set a limit on cost-sharing for certain anticancer drugs under part D of the Medicare program.",
+  "title": "MCAP Act",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-11303": {
   "congress": 119,
@@ -19874,7 +19918,7 @@
   "origin_chamber": "House",
   "title": "Medicare Coverage Determination Improvement Act",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-11304": {
   "congress": 119,
@@ -19960,9 +20004,9 @@
   "latest_action_date": "2026-12-09",
   "number": "11310",
   "origin_chamber": "House",
-  "title": "To counter scam compounds and hold transnational criminal organizations and human traffickers accountable.",
+  "title": "Dismantle SCAMS Act",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-11311": {
   "congress": 119,
@@ -20026,9 +20070,9 @@
   "latest_action_date": "2026-12-10",
   "number": "11316",
   "origin_chamber": "House",
-  "title": "To amend the Food and Nutrition Act of 2008 to modify the definition of food.",
+  "title": "Hot Tortillas Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-11317": {
   "congress": 119,
@@ -20037,9 +20081,9 @@
   "latest_action_date": "2026-12-10",
   "number": "11317",
   "origin_chamber": "House",
-  "title": "To require Members of Congress to electronically file financial disclosure reports, and for other purposes.",
+  "title": "Reducing Opacity in Disclosures Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-11318": {
   "congress": 119,
@@ -20105,7 +20149,7 @@
   "origin_chamber": "House",
   "title": "To amend the Food, Agriculture, Conservation, and Trade Act of 1990 to modify the areas of focus for centers of excellence at 1890 Institutions, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-11323": {
   "congress": 119,
@@ -20303,7 +20347,7 @@
   "origin_chamber": "House",
   "title": "To amend the Internal Revenue Code of 1986 to impose a penalty for an erroneous claim of the research credit with respect to data centers, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-1134": {
   "congress": 119,
@@ -20633,7 +20677,7 @@
   "origin_chamber": "House",
   "title": "To prohibit the purchase of agricultural land by foreign adversaries and state sponsors of terrorism.",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-11367": {
   "congress": 119,
@@ -20712,6 +20756,83 @@
   "type": "HR",
   "update_date": "2026-12-11"
  },
+ "119-hr-11373": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "latest_action_date": "2026-12-11",
+  "number": "11373",
+  "origin_chamber": "House",
+  "title": "SECURE 2.0 Technical Corrections Act of 2026",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11374": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "latest_action_date": "2026-12-11",
+  "number": "11374",
+  "origin_chamber": "House",
+  "title": "To amend titles XVIII, XIX, and XXI of the Social Security Act to establish certain requirements with respect to the use of prior authorization under the Medicare, Medicaid, and CHIP programs.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11375": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Education and Workforce, Financial Services, Transportation and Infrastructure, Armed Services, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "latest_action_date": "2026-12-11",
+  "number": "11375",
+  "origin_chamber": "House",
+  "title": "To improve access for diverse-owned asset management firms, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11376": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Financial Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "11376",
+  "origin_chamber": "House",
+  "title": "To require the Director of the Bureau of Consumer Financial Protection to conduct an assessment of the use of certain educational data in determining the creditworthiness of an applicant, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11377": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Energy and Commerce.",
+  "latest_action_date": "2026-12-11",
+  "number": "11377",
+  "origin_chamber": "House",
+  "title": "FCC Enforcement Reform Act of 2026",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11378": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Foreign Affairs.",
+  "latest_action_date": "2026-12-11",
+  "number": "11378",
+  "origin_chamber": "House",
+  "title": "To amend the War Powers Resolution to require an annual report and assessment with respect to each specific statutory authorization of the use of military force, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11379": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the Committee on Small Business, and in addition to the Committees on Education and Workforce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "latest_action_date": "2026-12-11",
+  "number": "11379",
+  "origin_chamber": "House",
+  "title": "To amend the Small Business Act to establish the Entrepreneurship Corps National Service Program, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
  "119-hr-1138": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1138?format=json",
   "congress": 119,
@@ -20723,6 +20844,116 @@
   "type": "HR",
   "update_date": "2026-09-19"
  },
+ "119-hr-11380": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
+  "latest_action_date": "2026-12-11",
+  "number": "11380",
+  "origin_chamber": "House",
+  "title": "To facilitate the leasing of United States Postal Service property for the development of housing, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11381": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
+  "latest_action_date": "2026-12-11",
+  "number": "11381",
+  "origin_chamber": "House",
+  "title": "To direct the Director of the National Institute of Standards and Technology to establish a program to carry out research related to the use of technology in education, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11382": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Transportation and Infrastructure.",
+  "latest_action_date": "2026-12-11",
+  "number": "11382",
+  "origin_chamber": "House",
+  "title": "To limit the reassignment of employees of the Federal Emergency Management Agency by the Administrator of such Agency, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11383": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
+  "latest_action_date": "2026-12-11",
+  "number": "11383",
+  "origin_chamber": "House",
+  "title": "To require accurate, actionable service delivery performance metrics for Federal agencies providing essential services to the American people, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11384": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Energy and Commerce.",
+  "latest_action_date": "2026-12-11",
+  "number": "11384",
+  "origin_chamber": "House",
+  "title": "To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11385": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "latest_action_date": "2026-12-11",
+  "number": "11385",
+  "origin_chamber": "House",
+  "title": "To amend title XVIII of the Social Security Act to exclude continuous glucose monitors and insulin pumps from competitive acquisition programs under the Medicare program for 5 years, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11386": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on the Judiciary.",
+  "latest_action_date": "2026-12-11",
+  "number": "11386",
+  "origin_chamber": "House",
+  "title": "To reaffirm Tribal sovereignty and Federal trust obligations with respect to Indian lands in Kansas, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11387": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on the Judiciary.",
+  "latest_action_date": "2026-12-11",
+  "number": "11387",
+  "origin_chamber": "House",
+  "title": "To amend title 17, United States Code, to provide for the diagnosis, maintenance, cybersecurity research, and repair of certain digital electronic equipment.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11388": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Financial Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "11388",
+  "origin_chamber": "House",
+  "title": "To amend the Housing Act of 1949 to limit loan restrictions related to home-based operations with respect to the Single Family Housing Guaranteed Loan Program of the Department of Agriculture.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11389": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Financial Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "11389",
+  "origin_chamber": "House",
+  "title": "To amend section 232 and section 242 of the National Housing Act to prohibit the Secretary of Housing and Urban Development from insuring mortgages for hospitals if the mortgagor is foreign owned, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
  "119-hr-1139": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1139?format=json",
   "congress": 119,
@@ -20733,6 +20964,61 @@
   "title": "Passport Sanity Act",
   "type": "HR",
   "update_date": "2026-02-26"
+ },
+ "119-hr-11390": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Armed Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "11390",
+  "origin_chamber": "House",
+  "title": "To require the Secretary of Defense to submit to Congress a report on average response times to requests relating to Certificates of Release or Discharge from Active Duty, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11391": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Natural Resources.",
+  "latest_action_date": "2026-12-11",
+  "number": "11391",
+  "origin_chamber": "House",
+  "title": "To authorize the Secretary of the Interior to establish a program to inventory, evaluate, document, and assist efforts to preserve surviving United States Life-Saving Service stations, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11392": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on the Judiciary.",
+  "latest_action_date": "2026-12-11",
+  "number": "11392",
+  "origin_chamber": "House",
+  "title": "To amend the DNA Analysis Backlog Elimination Act of 2000 to improve accountability, reduce sexual assault kit backlogs, and increase transparency regarding the testing of sexual assault kits.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11393": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Financial Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "11393",
+  "origin_chamber": "House",
+  "title": "To create a pilot project which would increase the footprint of the Export-Import Bank of the United States in regions with high concentrations of small business concerns with limited participation in agency programs, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-12"
+ },
+ "119-hr-11394": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "latest_action_date": "2026-12-11",
+  "number": "11394",
+  "origin_chamber": "House",
+  "title": "To amend title XVIII of the Social Security Act to authorize the Secretary of Health and Human Services to make adjustments to payment rates for skilled nursing facilities under the Medicare program to account for certain unique circumstances.",
+  "type": "HR",
+  "update_date": "2026-12-12"
  },
  "119-hr-114": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/114?format=json",
@@ -23375,15 +23661,15 @@
   "update_date": "2026-11-14"
  },
  "119-hr-1356": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/1356?format=json",
   "congress": 119,
+  "introduced_date": "2025-02-13",
   "latest_action": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
   "latest_action_date": "2025-02-13",
   "number": "1356",
   "origin_chamber": "House",
   "title": "Mudslide Recovery Act",
   "type": "HR",
-  "update_date": "2025-05-12"
+  "update_date": "2026-12-12"
  },
  "119-hr-1357": {
   "congress": 119,
@@ -25377,26 +25663,26 @@
   "update_date": "2026-11-12"
  },
  "119-hr-152": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/152?format=json",
   "congress": 119,
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-  "latest_action_date": "2025-01-14",
+  "introduced_date": "2025-01-03",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "152",
   "origin_chamber": "House",
   "title": "Federal Disaster Assistance Coordination Act",
   "type": "HR",
-  "update_date": "2026-07-13"
+  "update_date": "2026-12-12"
  },
  "119-hr-1520": {
   "congress": 119,
   "introduced_date": "2025-02-24",
-  "latest_action": "Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate. (CR S6092)",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Presented to President.",
+  "latest_action_date": "2026-12-11",
   "number": "1520",
   "origin_chamber": "House",
   "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-1521": {
   "congress": 119,
@@ -25938,15 +26224,15 @@
   "update_date": "2025-12-05"
  },
  "119-hr-1566": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/1566?format=json",
   "congress": 119,
+  "introduced_date": "2025-02-25",
   "latest_action": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
   "latest_action_date": "2026-02-10",
   "number": "1566",
   "origin_chamber": "House",
   "title": "REPAIR Act",
   "type": "HR",
-  "update_date": "2026-05-27"
+  "update_date": "2026-12-12"
  },
  "119-hr-1567": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1567?format=json",
@@ -26144,7 +26430,7 @@
   "origin_chamber": "House",
   "title": "Volunteer Driver Tax Appreciation Act of 2025",
   "type": "HR",
-  "update_date": "2026-11-06"
+  "update_date": "2026-12-12"
  },
  "119-hr-1583": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1583?format=json",
@@ -26512,13 +26798,13 @@
  "119-hr-1612": {
   "congress": 119,
   "introduced_date": "2025-02-26",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 219.",
-  "latest_action_date": "2025-10-27",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "1612",
   "origin_chamber": "House",
   "title": "Flatside Wilderness Additions Act",
   "type": "HR",
-  "update_date": "2026-11-23"
+  "update_date": "2026-12-12"
  },
  "119-hr-1613": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1613?format=json",
@@ -30060,7 +30346,7 @@
   "origin_chamber": "House",
   "title": "HERO Act",
   "type": "HR",
-  "update_date": "2026-11-06"
+  "update_date": "2026-12-12"
  },
  "119-hr-1903": {
   "congress": 119,
@@ -31559,15 +31845,15 @@
   "update_date": "2026-01-10"
  },
  "119-hr-2025": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/2025?format=json",
   "congress": 119,
+  "introduced_date": "2025-03-11",
   "latest_action": "Referred to the House Committee on Natural Resources.",
   "latest_action_date": "2025-03-11",
   "number": "2025",
   "origin_chamber": "House",
   "title": "Northeastern Arizona Indian Water Rights Settlement Act of 2025",
   "type": "HR",
-  "update_date": "2026-05-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-2026": {
   "congress": 119,
@@ -34421,13 +34707,13 @@
  "119-hr-226": {
   "congress": 119,
   "introduced_date": "2025-01-07",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 747.",
-  "latest_action_date": "2026-12-02",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "226",
   "origin_chamber": "House",
   "title": "Eastern Band of Cherokee Historic Lands Reacquisition Act",
   "type": "HR",
-  "update_date": "2026-12-08"
+  "update_date": "2026-12-12"
  },
  "119-hr-2260": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2260?format=json",
@@ -34801,7 +35087,7 @@
   "origin_chamber": "House",
   "title": "World War II Women's Memorial Location Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-2291": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2291?format=json",
@@ -35593,7 +35879,7 @@
   "origin_chamber": "House",
   "title": "Collegiate Housing and Infrastructure Act of 2025",
   "type": "HR",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-12"
  },
  "119-hr-2356": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2356?format=json",
@@ -41591,15 +41877,15 @@
   "update_date": "2026-07-30"
  },
  "119-hr-2848": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/2848?format=json",
   "congress": 119,
+  "introduced_date": "2025-04-10",
   "latest_action": "Referred to the House Committee on Natural Resources.",
   "latest_action_date": "2025-04-10",
   "number": "2848",
   "origin_chamber": "House",
   "title": "Stop Arctic Ocean Drilling Act of 2025",
   "type": "HR",
-  "update_date": "2026-03-17"
+  "update_date": "2026-12-12"
  },
  "119-hr-2849": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2849?format=json",
@@ -41668,15 +41954,15 @@
   "update_date": "2026-09-19"
  },
  "119-hr-2854": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/2854?format=json",
   "congress": 119,
+  "introduced_date": "2025-04-10",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2025-04-10",
   "number": "2854",
   "origin_chamber": "House",
   "title": "Neighborhood Homes Investment Act",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-12"
  },
  "119-hr-2855": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2855?format=json",
@@ -42743,7 +43029,7 @@
   "origin_chamber": "House",
   "title": "Historic Tax Credit Growth and Opportunity Act of 2025",
   "type": "HR",
-  "update_date": "2026-10-23"
+  "update_date": "2026-12-12"
  },
  "119-hr-2942": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2942?format=json",
@@ -47938,15 +48224,15 @@
   "update_date": "2026-09-28"
  },
  "119-hr-3367": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/3367?format=json",
   "congress": 119,
+  "introduced_date": "2025-05-13",
   "latest_action": "Referred to the House Committee on Education and Workforce.",
   "latest_action_date": "2025-05-13",
   "number": "3367",
   "origin_chamber": "House",
   "title": "Improving Training for School Food Service Workers Act of 2025",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-12"
  },
  "119-hr-3368": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3368?format=json",
@@ -58913,7 +59199,7 @@
   "origin_chamber": "House",
   "title": "Reproductive Health Travel Fund Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-4266": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4266?format=json",
@@ -59136,15 +59422,15 @@
   "update_date": "2026-12-10"
  },
  "119-hr-4284": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4284?format=json",
   "congress": 119,
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-  "latest_action_date": "2026-03-17",
+  "introduced_date": "2025-07-02",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "4284",
   "origin_chamber": "House",
   "title": "Small Cemetery Conveyance Act",
   "type": "HR",
-  "update_date": "2026-07-13"
+  "update_date": "2026-12-12"
  },
  "119-hr-4285": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4285?format=json",
@@ -61138,15 +61424,15 @@
   "update_date": "2025-10-01"
  },
  "119-hr-4448": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4448?format=json",
   "congress": 119,
+  "introduced_date": "2025-07-16",
   "latest_action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2025-07-16",
   "number": "4448",
   "origin_chamber": "House",
   "title": "Restoring Equal Opportunity Act",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-12"
  },
  "119-hr-4449": {
   "congress": 119,
@@ -61327,13 +61613,13 @@
  "119-hr-4463": {
   "congress": 119,
   "introduced_date": "2025-07-16",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 749.",
-  "latest_action_date": "2026-12-02",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "4463",
   "origin_chamber": "House",
   "title": "To amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993.",
   "type": "HR",
-  "update_date": "2026-12-08"
+  "update_date": "2026-12-12"
  },
  "119-hr-4464": {
   "congress": 119,
@@ -61894,7 +62180,7 @@
   "origin_chamber": "House",
   "title": "NOPAIN for Veterans Act",
   "type": "HR",
-  "update_date": "2026-12-01"
+  "update_date": "2026-12-12"
  },
  "119-hr-451": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/451?format=json",
@@ -63239,15 +63525,15 @@
   "update_date": "2026-09-19"
  },
  "119-hr-4620": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4620?format=json",
   "congress": 119,
+  "introduced_date": "2025-07-22",
   "latest_action": "Referred to the House Committee on the Judiciary.",
   "latest_action_date": "2025-07-22",
   "number": "4620",
   "origin_chamber": "House",
   "title": "To amend title 18, United States Code, to include rioting in the definition of racketeering activity.",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-12"
  },
  "119-hr-4621": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4621?format=json",
@@ -64127,7 +64413,7 @@
   "origin_chamber": "House",
   "title": "College Athlete Right to Organize Act",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-4694": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4694?format=json",
@@ -72305,13 +72591,13 @@
  "119-hr-5362": {
   "congress": 119,
   "introduced_date": "2025-09-15",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6149)",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Message on Senate action sent to the House.",
+  "latest_action_date": "2026-12-11",
   "number": "5362",
   "origin_chamber": "House",
   "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-5363": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5363?format=json",
@@ -79307,7 +79593,7 @@
   "origin_chamber": "House",
   "title": "Agua Caliente Band of Cahuilla Indians Water Rights Settlement Act",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-12"
  },
  "119-hr-5936": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5936?format=json",
@@ -80192,13 +80478,13 @@
  "119-hr-6007": {
   "congress": 119,
   "introduced_date": "2025-11-10",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6150)",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Message on Senate action sent to the House.",
+  "latest_action_date": "2026-12-11",
   "number": "6007",
   "origin_chamber": "House",
   "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Newton, New Jersey, as the \"Anthony 'Tony' J. Gallopo VA Clinic\".",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-6008": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6008?format=json",
@@ -81683,7 +81969,7 @@
   "origin_chamber": "House",
   "title": "ASAP Act",
   "type": "HR",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-hr-6131": {
   "congress": 119,
@@ -81694,7 +81980,7 @@
   "origin_chamber": "House",
   "title": "Increasing Access to Mental Health in Schools Act",
   "type": "HR",
-  "update_date": "2026-11-25"
+  "update_date": "2026-12-12"
  },
  "119-hr-6132": {
   "congress": 119,
@@ -81760,7 +82046,7 @@
   "origin_chamber": "House",
   "title": "Recognizing the Role of Direct Support Professionals Act",
   "type": "HR",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-hr-6138": {
   "congress": 119,
@@ -81829,15 +82115,15 @@
   "update_date": "2025-12-09"
  },
  "119-hr-6143": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/6143?format=json",
   "congress": 119,
+  "introduced_date": "2025-11-19",
   "latest_action": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
   "latest_action_date": "2025-12-02",
   "number": "6143",
   "origin_chamber": "House",
   "title": "PRECISE Act",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-12"
  },
  "119-hr-6144": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6144?format=json",
@@ -84161,15 +84447,15 @@
   "update_date": "2026-05-04"
  },
  "119-hr-6334": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/6334?format=json",
   "congress": 119,
+  "introduced_date": "2025-12-01",
   "latest_action": "Referred to the House Committee on Energy and Commerce.",
   "latest_action_date": "2025-12-01",
   "number": "6334",
   "origin_chamber": "House",
   "title": "Deepfake Liability Act",
   "type": "HR",
-  "update_date": "2025-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-6335": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6335?format=json",
@@ -86240,15 +86526,15 @@
   "update_date": "2026-01-20"
  },
  "119-hr-6504": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/6504?format=json",
   "congress": 119,
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Finance.",
-  "latest_action_date": "2026-01-13",
+  "introduced_date": "2025-12-09",
+  "latest_action": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "6504",
   "origin_chamber": "House",
-  "title": "Haiti Economic Lift Program Extension Act",
+  "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
   "type": "HR",
-  "update_date": "2026-07-13"
+  "update_date": "2026-12-12"
  },
  "119-hr-6505": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6505?format=json",
@@ -88448,7 +88734,7 @@
   "origin_chamber": "House",
   "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-6686": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6686?format=json",
@@ -89933,7 +90219,7 @@
   "origin_chamber": "House",
   "title": "Antisemitism Response and Prevention Act of 2025",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-12"
  },
  "119-hr-6807": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6807?format=json",
@@ -90686,13 +90972,13 @@
  "119-hr-6869": {
   "congress": 119,
   "introduced_date": "2025-12-18",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "6869",
   "origin_chamber": "House",
   "title": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-687": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/687?format=json",
@@ -90948,15 +91234,15 @@
   "update_date": "2026-02-04"
  },
  "119-hr-6890": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/6890?format=json",
   "congress": 119,
+  "introduced_date": "2025-12-18",
   "latest_action": "Referred to the House Committee on the Judiciary.",
   "latest_action_date": "2025-12-18",
   "number": "6890",
   "origin_chamber": "House",
   "title": "PROTECT Immigration Act of 2025",
   "type": "HR",
-  "update_date": "2026-07-14"
+  "update_date": "2026-12-12"
  },
  "119-hr-6891": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6891?format=json",
@@ -96404,15 +96690,15 @@
   "update_date": "2026-11-10"
  },
  "119-hr-7336": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/7336?format=json",
   "congress": 119,
+  "introduced_date": "2026-02-03",
   "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2026-02-03",
   "number": "7336",
   "origin_chamber": "House",
   "title": "ALS Better Care Act",
   "type": "HR",
-  "update_date": "2026-10-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-7337": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7337?format=json",
@@ -98007,7 +98293,7 @@
   "origin_chamber": "House",
   "title": "Virginia\u2019s Law",
   "type": "HR",
-  "update_date": "2026-12-04"
+  "update_date": "2026-12-12"
  },
  "119-hr-7468": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7468?format=json",
@@ -99800,7 +100086,7 @@
   "origin_chamber": "House",
   "title": "ROTOR Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-7614": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7614?format=json",
@@ -99849,13 +100135,13 @@
  "119-hr-7618": {
   "congress": 119,
   "introduced_date": "2026-02-20",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 715.",
-  "latest_action_date": "2026-11-12",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "7618",
   "origin_chamber": "House",
   "title": "American Battlefield Protection Program Amendments Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-12"
  },
  "119-hr-7619": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7619?format=json",
@@ -100262,7 +100548,7 @@
   "origin_chamber": "House",
   "title": "Chloe Cole Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-19"
+  "update_date": "2026-12-12"
  },
  "119-hr-7652": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7652?format=json",
@@ -101497,15 +101783,15 @@
   "update_date": "2026-03-19"
  },
  "119-hr-7753": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/7753?format=json",
   "congress": 119,
+  "introduced_date": "2026-03-03",
   "latest_action": "Referred to the House Committee on Financial Services.",
   "latest_action_date": "2026-03-03",
   "number": "7753",
   "origin_chamber": "House",
   "title": "First Look for First-time Homebuyers Act of 2026",
   "type": "HR",
-  "update_date": "2026-06-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-7754": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7754?format=json",
@@ -102264,7 +102550,7 @@
   "origin_chamber": "House",
   "title": "Red Star Service Banner Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-12-12"
  },
  "119-hr-7816": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7816?format=json",
@@ -103952,13 +104238,13 @@
  "119-hr-7954": {
   "congress": 119,
   "introduced_date": "2026-03-17",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-11-18",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "7954",
   "origin_chamber": "House",
   "title": "Don Young Doug LaMalfa Indian Buffalo Management Act",
   "type": "HR",
-  "update_date": "2026-11-19"
+  "update_date": "2026-12-12"
  },
  "119-hr-7955": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7955?format=json",
@@ -104959,7 +105245,7 @@
   "origin_chamber": "House",
   "title": "To amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978 through October 20, 2027, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-8036": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8036?format=json",
@@ -105036,7 +105322,7 @@
   "origin_chamber": "House",
   "title": "Supporting VA Families Act",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-8042": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8042?format=json",
@@ -108468,7 +108754,7 @@
   "origin_chamber": "House",
   "title": "To amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978 through April 30, 2026, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-8323": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8323?format=json",
@@ -109865,7 +110151,7 @@
   "origin_chamber": "House",
   "title": "Geo POWER Act",
   "type": "HR",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-12"
  },
  "119-hr-8438": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8438?format=json",
@@ -110184,7 +110470,7 @@
   "origin_chamber": "House",
   "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-8464": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8464?format=json",
@@ -111812,7 +112098,7 @@
   "origin_chamber": "House",
   "title": "Air Traffic Situational Awareness Enhancement Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-8598": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8598?format=json",
@@ -113451,7 +113737,7 @@
   "origin_chamber": "House",
   "title": "Connected Vehicle Security Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-8731": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8731?format=json",
@@ -114309,7 +114595,7 @@
   "origin_chamber": "House",
   "title": "National Defense Authorization Act for Fiscal Year 2027",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-8801": {
   "congress": 119,
@@ -115706,7 +115992,7 @@
   "origin_chamber": "House",
   "title": "NO FAKES Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-12"
  },
  "119-hr-8916": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8916?format=json",
@@ -116509,7 +116795,7 @@
   "origin_chamber": "House",
   "title": "SCALE Biology Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-8982": {
   "congress": 119,
@@ -117590,15 +117876,15 @@
   "update_date": "2026-06-25"
  },
  "119-hr-907": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/907?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-31",
   "latest_action": "Referred to the House Committee on Natural Resources.",
   "latest_action_date": "2025-01-31",
   "number": "907",
   "origin_chamber": "House",
   "title": "Northern Montana Water Security Act of 2025",
   "type": "HR",
-  "update_date": "2026-08-25"
+  "update_date": "2026-12-12"
  },
  "119-hr-9070": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9070?format=json",
@@ -119638,13 +119924,13 @@
  "119-hr-9237": {
   "congress": 119,
   "introduced_date": "2026-06-10",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-11-18",
+  "latest_action": "Passed Senate with an amendment by Voice Vote.",
+  "latest_action_date": "2026-12-11",
   "number": "9237",
   "origin_chamber": "House",
-  "title": "Take Care of America's Veterans Act",
+  "title": "Major Richard Star Take Care of America\u2019s Veterans Act",
   "type": "HR",
-  "update_date": "2026-11-19"
+  "update_date": "2026-12-12"
  },
  "119-hr-9238": {
   "congress": 119,
@@ -119655,7 +119941,7 @@
   "origin_chamber": "House",
   "title": "To amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-9239": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9239?format=json",
@@ -119754,7 +120040,7 @@
   "origin_chamber": "House",
   "title": "Puerto Rico Democratic Self Determination Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-9247": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9247?format=json",
@@ -119790,15 +120076,15 @@
   "update_date": "2026-06-30"
  },
  "119-hr-925": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/925?format=json",
   "congress": 119,
+  "introduced_date": "2025-02-04",
   "latest_action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on the Judiciary, Education and Workforce, Armed Services, Foreign Affairs, Financial Services, Energy and Commerce, Transportation and Infrastructure, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2025-02-04",
   "number": "925",
   "origin_chamber": "House",
   "title": "Dismantle DEI Act of 2025",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-12"
  },
  "119-hr-9250": {
   "congress": 119,
@@ -120029,7 +120315,7 @@
   "origin_chamber": "House",
   "title": "Renewing the African American Civil Rights Network Act",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-12"
  },
  "119-hr-927": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/927?format=json",
@@ -121030,7 +121316,7 @@
   "origin_chamber": "House",
   "title": "No 9/11 Family Left Behind Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-28"
+  "update_date": "2026-12-12"
  },
  "119-hr-9351": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9351?format=json",
@@ -121827,13 +122113,13 @@
  "119-hr-9416": {
   "congress": 119,
   "introduced_date": "2026-06-24",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "9416",
   "origin_chamber": "House",
   "title": "Ocmulgee Mounds National Park Redesignation Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hr-9417": {
   "congress": 119,
@@ -122707,13 +122993,13 @@
  "119-hr-9489": {
   "congress": 119,
   "introduced_date": "2026-06-25",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "9489",
   "origin_chamber": "House",
   "title": "GRACE for Military Survivors Act",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-hr-949": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/949?format=json",
@@ -124036,15 +124322,15 @@
   "update_date": "2026-07-15"
  },
  "119-hr-9599": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9599?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-06",
   "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2026-07-06",
   "number": "9599",
   "origin_chamber": "House",
   "title": "SECURE 340B Act",
   "type": "HR",
-  "update_date": "2026-10-06"
+  "update_date": "2026-12-12"
  },
  "119-hr-96": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/96?format=json",
@@ -127696,7 +127982,7 @@
   "origin_chamber": "House",
   "title": "Afghanistan TPS Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-04"
+  "update_date": "2026-12-12"
  },
  "119-hr-99": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/99?format=json",
@@ -127927,7 +128213,7 @@
   "origin_chamber": "House",
   "title": "AI Kill Switch Act",
   "type": "HR",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-hr-9918": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9918?format=json",
@@ -137409,7 +137695,7 @@
   "origin_chamber": "House",
   "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
   "type": "HRES",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-hres-1694": {
   "congress": 119,
@@ -137432,6 +137718,17 @@
   "title": "Expressing support for the designation of November 20, 2026, through December 20, 2026, as ''National Survivors of Homicide Victims Awareness Month''.",
   "type": "HRES",
   "update_date": "2026-12-11"
+ },
+ "119-hres-1696": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Rules.",
+  "latest_action_date": "2026-12-11",
+  "number": "1696",
+  "origin_chamber": "House",
+  "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
+  "type": "HRES",
+  "update_date": "2026-12-12"
  },
  "119-hres-17": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/17?format=json",
@@ -146671,7 +146968,7 @@
   "origin_chamber": "House",
   "title": "Condemning the Government of Iran's state-sponsored persecution of the Baha'i minority in Iran and the continued violation of the Universal Declaration of Human Rights and the International Covenant on Civil and Political Rights.",
   "type": "HRES",
-  "update_date": "2026-12-02"
+  "update_date": "2026-12-12"
  },
  "119-hres-926": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/926?format=json",
@@ -148926,7 +149223,7 @@
   "origin_chamber": "Senate",
   "title": "Big Bend National Park Boundary Adjustment Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-1113": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1113?format=json",
@@ -150746,13 +151043,13 @@
  "119-s-1262": {
   "congress": 119,
   "introduced_date": "2025-04-02",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 209.",
-  "latest_action_date": "2025-10-27",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "1262",
   "origin_chamber": "Senate",
   "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
   "type": "S",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-12"
  },
  "119-s-1263": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1263?format=json",
@@ -152149,7 +152446,7 @@
   "origin_chamber": "Senate",
   "title": "Theodore Roosevelt National Park Wild Horses Protection Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-1378": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1378?format=json",
@@ -155493,7 +155790,7 @@
   "origin_chamber": "Senate",
   "title": "VA Employee Fairness Act of 2025",
   "type": "S",
-  "update_date": "2026-12-03"
+  "update_date": "2026-12-12"
  },
  "119-s-1651": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1651?format=json",
@@ -156785,13 +157082,13 @@
  "119-s-1759": {
   "congress": 119,
   "introduced_date": "2025-05-14",
-  "latest_action": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6150-6151; text of amendment in the nature of a substitute: CR S6150-6151)",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Held at the desk.",
+  "latest_action_date": "2026-12-11",
   "number": "1759",
   "origin_chamber": "Senate",
   "title": "Supersonic Aviation Modernization Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-176": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/176?format=json",
@@ -158419,7 +158716,7 @@
   "origin_chamber": "Senate",
   "title": "Crime Victims Fund Stabilization Act of 2025",
   "type": "S",
-  "update_date": "2026-11-12"
+  "update_date": "2026-12-12"
  },
  "119-s-1893": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1893?format=json",
@@ -159172,13 +159469,13 @@
  "119-s-1954": {
   "congress": 119,
   "introduced_date": "2025-06-04",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 521.",
-  "latest_action_date": "2026-07-27",
+  "latest_action": "Message on Senate action sent to the House.",
+  "latest_action_date": "2026-12-11",
   "number": "1954",
   "origin_chamber": "Senate",
   "title": "Biosimilar Red Tape Elimination Act",
   "type": "S",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-s-1955": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1955?format=json",
@@ -159737,9 +160034,9 @@
   "latest_action_date": "2026-12-08",
   "number": "20",
   "origin_chamber": "Senate",
-  "title": "A bill to amend the Federal Water Pollution Control Act to establish the Great Salt Lake Program Office, and for other purposes.",
+  "title": "Great Salt Lake Solutions Act of 2026",
   "type": "S",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-s-200": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/200?format=json",
@@ -159973,15 +160270,15 @@
   "update_date": "2026-01-07"
  },
  "119-s-2019": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/2019?format=json",
   "congress": 119,
+  "introduced_date": "2025-06-10",
   "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
   "latest_action_date": "2025-06-10",
   "number": "2019",
   "origin_chamber": "Senate",
   "title": "TRAPS Act",
   "type": "S",
-  "update_date": "2026-09-18"
+  "update_date": "2026-12-12"
  },
  "119-s-202": {
   "congress": 119,
@@ -162104,7 +162401,7 @@
   "origin_chamber": "Senate",
   "title": "WWII Nurses Congressional Gold Medal Act",
   "type": "S",
-  "update_date": "2026-12-02"
+  "update_date": "2026-12-12"
  },
  "119-s-2196": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2196?format=json",
@@ -162720,7 +163017,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to amend the Digital Coast Act to improve the acquisition, integration, and accessibility of data of the Digital Coast program and to extend the program.",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-2246": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2246?format=json",
@@ -163559,15 +163856,15 @@
   "update_date": "2026-09-08"
  },
  "119-s-2315": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/2315?format=json",
   "congress": 119,
+  "introduced_date": "2025-07-16",
   "latest_action": "Read twice and referred to the Committee on Environment and Public Works.",
   "latest_action_date": "2025-07-16",
   "number": "2315",
   "origin_chamber": "Senate",
   "title": "Habitat Enhancement Now Act",
   "type": "S",
-  "update_date": "2026-09-08"
+  "update_date": "2026-12-12"
  },
  "119-s-2316": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2316?format=json",
@@ -163853,7 +164150,7 @@
   "origin_chamber": "Senate",
   "title": "EARLY Act Reauthorization of 2025",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-234": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/234?format=json",
@@ -166020,7 +166317,7 @@
   "origin_chamber": "Senate",
   "title": "GOOD Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-2520": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2520?format=json",
@@ -166548,7 +166845,7 @@
   "origin_chamber": "Senate",
   "title": "Global Investment in American Jobs Act of 2025",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-2564": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2564?format=json",
@@ -166625,7 +166922,7 @@
   "origin_chamber": "Senate",
   "title": "Promoting Resilient Supply Chains Act of 2025",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-2570": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2570?format=json",
@@ -168880,7 +169177,7 @@
   "origin_chamber": "Senate",
   "title": "Crystal Reservoir Conveyance Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-2755": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2755?format=json",
@@ -170530,7 +170827,7 @@
   "origin_chamber": "Senate",
   "title": "Youth Poisoning Protection Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-2890": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2890?format=json",
@@ -171333,7 +171630,7 @@
   "origin_chamber": "Senate",
   "title": "Forced Abortion Prevention and Accountability Act",
   "type": "S",
-  "update_date": "2026-12-08"
+  "update_date": "2026-12-12"
  },
  "119-s-2956": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2956?format=json",
@@ -173566,7 +173863,7 @@
   "origin_chamber": "Senate",
   "title": "Veterans SPORT Act",
   "type": "S",
-  "update_date": "2026-10-29"
+  "update_date": "2026-12-12"
  },
  "119-s-3139": {
   "congress": 119,
@@ -174985,7 +175282,7 @@
   "origin_chamber": "Senate",
   "title": "John A. Hauser Mental Health in Aviation Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-3258": {
   "congress": 119,
@@ -174996,7 +175293,7 @@
   "origin_chamber": "Senate",
   "title": "Aviation Medication Transparency Act of 2026",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-3259": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3259?format=json",
@@ -176066,15 +176363,15 @@
   "update_date": "2026-09-08"
  },
  "119-s-3348": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/3348?format=json",
   "congress": 119,
+  "introduced_date": "2025-12-04",
   "latest_action": "Read twice and referred to the Committee on the Judiciary. (text: CR S8509-8512)",
   "latest_action_date": "2025-12-04",
   "number": "3348",
   "origin_chamber": "Senate",
   "title": "Dream Act of 2025",
   "type": "S",
-  "update_date": "2026-08-29"
+  "update_date": "2026-12-12"
  },
  "119-s-3349": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3349?format=json",
@@ -177520,13 +177817,13 @@
  "119-s-3467": {
   "congress": 119,
   "introduced_date": "2025-12-11",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 742.",
-  "latest_action_date": "2026-12-01",
+  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "3467",
   "origin_chamber": "Senate",
   "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
   "type": "S",
-  "update_date": "2026-12-08"
+  "update_date": "2026-12-12"
  },
  "119-s-3468": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3468?format=json",
@@ -179498,15 +179795,15 @@
   "update_date": "2026-02-10"
  },
  "119-s-3633": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/3633?format=json",
   "congress": 119,
+  "introduced_date": "2026-01-14",
   "latest_action": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
   "latest_action_date": "2026-01-14",
   "number": "3633",
   "origin_chamber": "Senate",
   "title": "Middle Mile for Rural America Act",
   "type": "S",
-  "update_date": "2026-07-09"
+  "update_date": "2026-12-12"
  },
  "119-s-3634": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3634?format=json",
@@ -181392,13 +181689,13 @@
  "119-s-3791": {
   "congress": 119,
   "introduced_date": "2026-02-05",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 563.",
-  "latest_action_date": "2026-09-14",
+  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "3791",
   "origin_chamber": "Senate",
   "title": "Regional Ocean Partnerships Reauthorization Act",
   "type": "S",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-12"
  },
  "119-s-3792": {
   "congress": 119,
@@ -181409,7 +181706,7 @@
   "origin_chamber": "Senate",
   "title": "Water Project Navigators Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-3793": {
   "congress": 119,
@@ -182476,7 +182773,7 @@
   "origin_chamber": "Senate",
   "title": "Promoting Resilient Buildings Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-3880": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3880?format=json",
@@ -182732,15 +183029,15 @@
   "update_date": "2026-07-18"
  },
  "119-s-3900": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/3900?format=json",
   "congress": 119,
+  "introduced_date": "2026-02-24",
   "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 504.",
   "latest_action_date": "2026-07-27",
   "number": "3900",
   "origin_chamber": "Senate",
   "title": "Iran Human Rights, Internet Freedom, and Accountability Act of 2026",
   "type": "S",
-  "update_date": "2026-09-10"
+  "update_date": "2026-12-12"
  },
  "119-s-3901": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3901?format=json",
@@ -185262,15 +185559,15 @@
   "update_date": "2026-08-13"
  },
  "119-s-4109": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4109?format=json",
   "congress": 119,
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 443.",
-  "latest_action_date": "2026-06-22",
+  "introduced_date": "2026-03-17",
+  "latest_action": "Message on Senate action sent to the House.",
+  "latest_action_date": "2026-12-11",
   "number": "4109",
   "origin_chamber": "Senate",
-  "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2026",
+  "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2025",
   "type": "S",
-  "update_date": "2026-07-22"
+  "update_date": "2026-12-12"
  },
  "119-s-411": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/411?format=json",
@@ -185968,13 +186265,13 @@
  "119-s-4167": {
   "congress": 119,
   "introduced_date": "2026-03-24",
-  "latest_action": "Passed Senate without amendment by Voice Vote. (consideration: CR S6152; text: CR S6152)",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Held at the desk.",
+  "latest_action_date": "2026-12-11",
   "number": "4167",
   "origin_chamber": "Senate",
   "title": "HBCU Research Capacity Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-4168": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4168?format=json",
@@ -188911,7 +189208,7 @@
   "origin_chamber": "Senate",
   "title": "CHATBOT Act",
   "type": "S",
-  "update_date": "2026-12-05"
+  "update_date": "2026-12-12"
  },
  "119-s-4408": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4408?format=json",
@@ -189607,15 +189904,15 @@
   "update_date": "2026-06-23"
  },
  "119-s-4465": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4465?format=json",
   "congress": 119,
+  "introduced_date": "2026-04-30",
   "latest_action": "Became Public Law No: 119-87.",
   "latest_action_date": "2026-04-30",
   "number": "4465",
   "origin_chamber": "Senate",
   "title": "A bill to amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes.",
   "type": "S",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-12"
  },
  "119-s-4466": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4466?format=json",
@@ -190929,13 +191226,13 @@
  "119-s-4573": {
   "congress": 119,
   "introduced_date": "2026-05-19",
-  "latest_action": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151; text of amendment in the nature of a substitute: CR S6151)",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Held at the desk.",
+  "latest_action_date": "2026-12-11",
   "number": "4573",
   "origin_chamber": "Senate",
   "title": "Regional Great Lakes Partnership Act of 2026",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-4574": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4574?format=json",
@@ -192313,15 +192610,15 @@
   "update_date": "2026-08-08"
  },
  "119-s-4689": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4689?format=json",
   "congress": 119,
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 549.",
-  "latest_action_date": "2026-08-06",
+  "introduced_date": "2026-06-04",
+  "latest_action": "Message on Senate action sent to the House.",
+  "latest_action_date": "2026-12-11",
   "number": "4689",
   "origin_chamber": "Senate",
   "title": "READ Act",
   "type": "S",
-  "update_date": "2026-10-13"
+  "update_date": "2026-12-12"
  },
  "119-s-469": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/469?format=json",
@@ -192348,13 +192645,13 @@
  "119-s-4691": {
   "congress": 119,
   "introduced_date": "2026-06-04",
-  "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6150; text: CR S6150)",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Held at the desk.",
+  "latest_action_date": "2026-12-11",
   "number": "4691",
   "origin_chamber": "Senate",
   "title": "Disaster Communications Coordination and Preparedness Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-4692": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4692?format=json",
@@ -193047,7 +193344,7 @@
   "origin_chamber": "Senate",
   "title": "JAWBONE Act",
   "type": "S",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-s-475": {
   "congress": 119,
@@ -193267,7 +193564,7 @@
   "origin_chamber": "Senate",
   "title": "Renewing the African American Civil Rights Network Act",
   "type": "S",
-  "update_date": "2026-12-08"
+  "update_date": "2026-12-12"
  },
  "119-s-4768": {
   "congress": 119,
@@ -198167,13 +198464,13 @@
  "119-s-5171": {
   "congress": 119,
   "introduced_date": "2026-07-29",
-  "latest_action": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151-6152; text: CR S6151-6152)",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Held at the desk.",
+  "latest_action_date": "2026-12-11",
   "number": "5171",
   "origin_chamber": "Senate",
   "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-5172": {
   "congress": 119,
@@ -198822,7 +199119,7 @@
   "origin_chamber": "Senate",
   "title": "Runway SAFE-T Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-5225": {
   "congress": 119,
@@ -198998,7 +199295,7 @@
   "origin_chamber": "Senate",
   "title": "American Glove Act of 2026",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-524": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/524?format=json",
@@ -201572,7 +201869,7 @@
   "origin_chamber": "Senate",
   "title": "Combating Illicit Xylazine Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-5450": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5450?format=json",
@@ -206434,7 +206731,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-5849": {
   "congress": 119,
@@ -206597,9 +206894,9 @@
   "latest_action_date": "2026-12-03",
   "number": "5861",
   "origin_chamber": "Senate",
-  "title": "A bill to establish a fund within the Department of the Treasury for the establishment or expansion of financing and investment programs designed to support the development, commercialization, scaling, and domestic production of eligible advanced technologies and strategically important industries, and for other purposes.",
+  "title": "Innovation Hubs for America Act",
   "type": "S",
-  "update_date": "2026-12-04"
+  "update_date": "2026-12-12"
  },
  "119-s-5862": {
   "congress": 119,
@@ -206663,9 +206960,9 @@
   "latest_action_date": "2026-12-08",
   "number": "5867",
   "origin_chamber": "Senate",
-  "title": "A bill to amend title 18, United States Code, to provide for transportation and subsistence for criminal justice defendants, and for other purposes.",
+  "title": "Criminal Judicial Administration Act of 2026",
   "type": "S",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-s-5868": {
   "congress": 119,
@@ -206674,9 +206971,9 @@
   "latest_action_date": "2026-12-08",
   "number": "5868",
   "origin_chamber": "Senate",
-  "title": "A bill to amend the First Step Act of 2018 to permit defendants convicted of certain offenses to be eligible for reduced sentences, and for other purposes.",
+  "title": "Terry Technical Correction Act",
   "type": "S",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-12"
  },
  "119-s-5869": {
   "congress": 119,
@@ -206894,9 +207191,9 @@
   "latest_action_date": "2026-12-09",
   "number": "5886",
   "origin_chamber": "Senate",
-  "title": "A bill to establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.",
+  "title": "CLAIM Act",
   "type": "S",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-s-5887": {
   "congress": 119,
@@ -206905,9 +207202,9 @@
   "latest_action_date": "2026-12-09",
   "number": "5887",
   "origin_chamber": "Senate",
-  "title": "A bill to designate the Quindaro Townsite National Historic Landmark, and for other purposes.",
+  "title": "Quindaro Townsite National Historic Landmark Act",
   "type": "S",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-s-5888": {
   "congress": 119,
@@ -206916,9 +207213,9 @@
   "latest_action_date": "2026-12-09",
   "number": "5888",
   "origin_chamber": "Senate",
-  "title": "A bill to amend the Higher Education Act of 1965 to require institutions of higher education to provide notice to students receiving work-study assistance about potential eligibility for participation in the supplemental nutrition assistance program, and for other purposes.",
+  "title": "Opportunity To Address College Hunger Act",
   "type": "S",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-s-5889": {
   "congress": 119,
@@ -207391,7 +207688,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to combat impunity and ensure justice for victims of atrocities by strengthening civil and criminal accountability for perpetrators.",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-5927": {
   "congress": 119,
@@ -207404,6 +207701,28 @@
   "type": "S",
   "update_date": "2026-12-11"
  },
+ "119-s-5928": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+  "latest_action_date": "2026-12-11",
+  "number": "5928",
+  "origin_chamber": "Senate",
+  "title": "A bill to prohibit the disclosure of intimate digital depictions, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5929": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Finance.",
+  "latest_action_date": "2026-12-11",
+  "number": "5929",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend title XIX of the Social Security Act to eliminate the community engagement requirement under the Medicaid program, and to direct the Secretary of Health and Human Services to issue guidance on enrolling or reenrolling individuals affected by such requirement.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
  "119-s-593": {
   "congress": 119,
   "introduced_date": "2025-02-13",
@@ -207415,6 +207734,116 @@
   "type": "S",
   "update_date": "2026-11-19"
  },
+ "119-s-5930": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+  "latest_action_date": "2026-12-11",
+  "number": "5930",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend subpart G of part III of title 5, United States Code, to establish a traumatic injury insurance program for wildland firefighters.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5931": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Energy and Natural Resources.",
+  "latest_action_date": "2026-12-11",
+  "number": "5931",
+  "origin_chamber": "Senate",
+  "title": "A bill to require the Director of the Wildland Fire Service to establish a Wildland Firefighter Family Benefits Fund, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5932": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "latest_action_date": "2026-12-11",
+  "number": "5932",
+  "origin_chamber": "Senate",
+  "title": "A bill to authorize the Director of the National Institute of Standards and Technology to arrange for the temporary assignment to the Institute of employees from private entities, institutions of higher education, and nonprofit organizations with expertise relating to artificial intelligence, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5933": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+  "latest_action_date": "2026-12-11",
+  "number": "5933",
+  "origin_chamber": "Senate",
+  "title": "A bill to promote international cooperation to prevent the diversion of advanced semiconductors, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5934": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "latest_action_date": "2026-12-11",
+  "number": "5934",
+  "origin_chamber": "Senate",
+  "title": "A bill to require the Assistant Secretary of Commerce for Communications and Information to carry out a grant and revolving loan program to provide funding for projects to increase the resiliency and energy efficiency of communications networks, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5935": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "latest_action_date": "2026-12-11",
+  "number": "5935",
+  "origin_chamber": "Senate",
+  "title": "A bill to require the establishment of a Coast Guard Arctic Strike Team.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5936": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "5936",
+  "origin_chamber": "Senate",
+  "title": "A bill to authorize the Secretary of Defense to enter into multiyear contracts for the procurement of F-15EX aircraft, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5937": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "5937",
+  "origin_chamber": "Senate",
+  "title": "A bill to limit the availability of funds for travel expense of the Office of the Secretary of Defense.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5938": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "5938",
+  "origin_chamber": "Senate",
+  "title": "A bill to promote fairness, transparency, and due process in the military officer promotion system.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5939": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+  "latest_action_date": "2026-12-11",
+  "number": "5939",
+  "origin_chamber": "Senate",
+  "title": "A bill to reform the use of solitary confinement and other forms of restrictive housing in the Bureau of Prisons and the United States Marshals Service, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
  "119-s-594": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/594?format=json",
   "congress": 119,
@@ -207425,6 +207854,105 @@
   "title": "HELP Response and Recovery Act",
   "type": "S",
   "update_date": "2026-07-18"
+ },
+ "119-s-5940": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "5940",
+  "origin_chamber": "Senate",
+  "title": "A bill to authorize the Secretary of Defense to procure medical countermeasures for overseas personnel of the Department of Defense for acute radiation syndrome and thermal burns, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5941": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "5941",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend title 10, United States Code, to modify the limitation on involuntary and significant reductions of civilian positions in the Department of Defense.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5942": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "5942",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend the National Defense Authorization Act for Fiscal Year 2022 to modify the deadline for the Afghanistan War Commission final report.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5943": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+  "latest_action_date": "2026-12-11",
+  "number": "5943",
+  "origin_chamber": "Senate",
+  "title": "A bill to extend and modify the Indo-Pacific Maritime Security Initiative.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5944": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Finance.",
+  "latest_action_date": "2026-12-11",
+  "number": "5944",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend the Internal Revenue Code of 1986 and the Employee Retirement Income Security Act of 1974 to make technical corrections relating to the SECURE 2.0 Act of 2022, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5945": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "5945",
+  "origin_chamber": "Senate",
+  "title": "A bill to extend the authorities for funding and management of the joint Department of Defense-Department of Veterans Affairs Medical Facility Demonstration Fund for the Captain James A. Lovell Health Care Center in Illinois, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5946": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "latest_action_date": "2026-12-11",
+  "number": "5946",
+  "origin_chamber": "Senate",
+  "title": "A bill to award a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5947": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-11",
+  "number": "5947",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend title 10, United States Code, to enable health care practice interoperability among military health care professionals of the United States and partner countries, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
+ },
+ "119-s-5948": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
+  "number": "5948",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-12"
  },
  "119-s-595": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/595?format=json",
@@ -208403,7 +208931,7 @@
   "origin_chamber": "Senate",
   "title": "Theodore Roosevelt Presidential Library Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-676": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/676?format=json",
@@ -210647,7 +211175,7 @@
   "origin_chamber": "Senate",
   "title": "Disaster Assistance Simplification Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-s-862": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/862?format=json",
@@ -211378,13 +211906,13 @@
  "119-s-921": {
   "congress": 119,
   "introduced_date": "2025-03-10",
-  "latest_action": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
-  "latest_action_date": "2026-12-07",
+  "latest_action": "Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "921",
   "origin_chamber": "Senate",
   "title": "Tyler\u2019s Law",
   "type": "S",
-  "update_date": "2026-12-08"
+  "update_date": "2026-12-12"
  },
  "119-s-922": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/922?format=json",
@@ -213826,7 +214354,7 @@
   "origin_chamber": "Senate",
   "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
   "type": "SJRES",
-  "update_date": "2026-12-07"
+  "update_date": "2026-12-12"
  },
  "119-sjres-186": {
   "congress": 119,
@@ -215213,6 +215741,17 @@
   "title": "A resolution dissenting from the United States delegation's February 24, 2025, vote at the United Nations General Assembly.",
   "type": "SRES",
   "update_date": "2025-05-06"
+ },
+ "119-sres-1000": {
+  "congress": 119,
+  "introduced_date": "2026-12-11",
+  "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
+  "number": "1000",
+  "origin_chamber": "Senate",
+  "title": "A resolution designating November 17, 2026, as \"National Jackie the Bald Eagle Day\".",
+  "type": "SRES",
+  "update_date": "2026-12-12"
  },
  "119-sres-101": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/101?format=json",
@@ -225524,13 +226063,13 @@
  "119-sres-954": {
   "congress": 119,
   "introduced_date": "2026-11-10",
-  "latest_action": "Referred to the Committee on Veterans' Affairs. (text: CR S5416)",
-  "latest_action_date": "2026-11-10",
+  "latest_action": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+  "latest_action_date": "2026-12-11",
   "number": "954",
   "origin_chamber": "Senate",
   "title": "A resolution recognizing the service and sacrifice of women veterans.",
   "type": "SRES",
-  "update_date": "2026-11-13"
+  "update_date": "2026-12-12"
  },
  "119-sres-955": {
   "congress": 119,
@@ -225827,7 +226366,7 @@
   "origin_chamber": "Senate",
   "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
   "type": "SRES",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-12"
  },
  "119-sres-98": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/98?format=json",
@@ -225948,7 +226487,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution recognizing Human Rights Day on December 10, 2026, and commemorating the 78th anniversary of the Universal Declaration of Human Rights and the Celebration of \"Human Rights Day\".",
   "type": "SRES",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-sres-99": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/99?format=json",
@@ -225970,7 +226509,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution designating December 6, 2026, as \"National Miners Day\".",
   "type": "SRES",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-sres-991": {
   "congress": 119,
@@ -225981,7 +226520,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution recognizing 30 years of partnership between the State of Iowa and the Region of Cherkasy.",
   "type": "SRES",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-sres-992": {
   "congress": 119,
@@ -226058,7 +226597,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution commending the Natchitoches Christmas Festival on the occasion of its 100th festival and recognizing a century of holiday tradition, community service, and cultural heritage in the State of Louisiana.",
   "type": "SRES",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  },
  "119-sres-999": {
   "congress": 119,
@@ -226069,6 +226608,6 @@
   "origin_chamber": "Senate",
   "title": "A resolution designating the week of October 18 through 24, 2026, as \"National Chemistry Week\".",
   "type": "SRES",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-12"
  }
 }
