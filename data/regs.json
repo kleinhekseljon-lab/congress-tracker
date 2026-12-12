@@ -23779,8 +23779,8 @@
   "agency_slugs": [
    "federal-communications-commission"
   ],
-  "comments_close_on": "2027-02-09",
-  "effective_on": "2027-01-11",
+  "comments_close_on": "2027-01-11",
+  "effective_on": null,
   "published": "2026-12-11",
   "significant": false,
   "title": "Eliminating Accessibility Barriers",
