@@ -20281,7 +20281,7 @@
   "origin_chamber": "House",
   "title": "Registration Review of Glyphosate Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-14"
  },
  "119-hr-11334": {
   "congress": 119,
@@ -20765,7 +20765,7 @@
   "origin_chamber": "House",
   "title": "SECURE 2.0 Technical Corrections Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-12"
+  "update_date": "2026-12-14"
  },
  "119-hr-11374": {
   "congress": 119,
@@ -25676,13 +25676,13 @@
  "119-hr-1520": {
   "congress": 119,
   "introduced_date": "2025-02-24",
-  "latest_action": "Presented to President.",
-  "latest_action_date": "2026-12-11",
+  "latest_action": "Signed by President.",
+  "latest_action_date": "2026-12-12",
   "number": "1520",
   "origin_chamber": "House",
   "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
   "type": "HR",
-  "update_date": "2026-12-13"
+  "update_date": "2026-12-14"
  },
  "119-hr-1521": {
   "congress": 119,
@@ -27299,7 +27299,7 @@
   "origin_chamber": "House",
   "title": "Civil Investigative Demand Reform Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-14"
  },
  "119-hr-1654": {
   "congress": 119,
@@ -35417,7 +35417,7 @@
   "origin_chamber": "House",
   "title": "Northern Nevada Economic Development and Conservation Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-14"
  },
  "119-hr-2318": {
   "congress": 119,
@@ -36242,7 +36242,7 @@
   "origin_chamber": "House",
   "title": "CREATE AI Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-14"
  },
  "119-hr-2386": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2386?format=json",
@@ -71277,7 +71277,7 @@
   "origin_chamber": "House",
   "title": "Gateway Partnership Act",
   "type": "HR",
-  "update_date": "2026-12-04"
+  "update_date": "2026-12-14"
  },
  "119-hr-5255": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5255?format=json",
@@ -110360,7 +110360,7 @@
   "origin_chamber": "House",
   "title": "To provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-04"
+  "update_date": "2026-12-14"
  },
  "119-hr-8455": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8455?format=json",
@@ -137728,7 +137728,7 @@
   "origin_chamber": "House",
   "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
   "type": "HRES",
-  "update_date": "2026-12-12"
+  "update_date": "2026-12-14"
  },
  "119-hres-17": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/17?format=json",
@@ -206247,7 +206247,7 @@
   "origin_chamber": "Senate",
   "title": "RESTORE Act of 2026",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-14"
  },
  "119-s-5809": {
   "congress": 119,
@@ -207517,13 +207517,13 @@
  "119-s-5912": {
   "congress": 119,
   "introduced_date": "2026-12-10",
-  "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (Sponsor introductory remarks on measure: CR S6166)",
   "latest_action_date": "2026-12-10",
   "number": "5912",
   "origin_chamber": "Senate",
   "title": "A bill to protect airline crew members, security screening personnel, and passengers by banning abusive passengers from commercial aircraft flights, and for other purposes.",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-14"
  },
  "119-s-5913": {
   "congress": 119,
