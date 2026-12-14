@@ -25682,7 +25682,7 @@
   "origin_chamber": "House",
   "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
   "type": "HR",
-  "update_date": "2026-12-12"
+  "update_date": "2026-12-13"
  },
  "119-hr-1521": {
   "congress": 119,
@@ -29598,7 +29598,7 @@
   "origin_chamber": "House",
   "title": "Peace on the Korean Peninsula Act",
   "type": "HR",
-  "update_date": "2026-11-25"
+  "update_date": "2026-12-13"
  },
  "119-hr-1842": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1842?format=json",
@@ -71046,7 +71046,7 @@
   "origin_chamber": "House",
   "title": "Skills-Based Federal Contracting Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-13"
  },
  "119-hr-5236": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5236?format=json",
@@ -86534,7 +86534,7 @@
   "origin_chamber": "House",
   "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
   "type": "HR",
-  "update_date": "2026-12-12"
+  "update_date": "2026-12-13"
  },
  "119-hr-6505": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6505?format=json",
@@ -119930,7 +119930,7 @@
   "origin_chamber": "House",
   "title": "Major Richard Star Take Care of America\u2019s Veterans Act",
   "type": "HR",
-  "update_date": "2026-12-12"
+  "update_date": "2026-12-13"
  },
  "119-hr-9238": {
   "congress": 119,
@@ -121734,7 +121734,7 @@
   "origin_chamber": "House",
   "title": "PROTECT USA Act of 2026",
   "type": "HR",
-  "update_date": "2026-10-28"
+  "update_date": "2026-12-13"
  },
  "119-hr-9386": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9386?format=json",
@@ -127897,15 +127897,15 @@
   "update_date": "2026-08-05"
  },
  "119-hr-9892": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9892?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-23",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "latest_action_date": "2026-07-23",
   "number": "9892",
   "origin_chamber": "House",
   "title": "Stop EU Overreach Act",
   "type": "HR",
-  "update_date": "2026-09-22"
+  "update_date": "2026-12-13"
  },
  "119-hr-9893": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9893?format=json",
@@ -128766,15 +128766,15 @@
   "update_date": "2026-09-28"
  },
  "119-hr-9963": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9963?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-27",
   "latest_action": "Referred to the House Committee on Foreign Affairs.",
   "latest_action_date": "2026-07-27",
   "number": "9963",
   "origin_chamber": "House",
   "title": "North Korean FAKER Act",
   "type": "HR",
-  "update_date": "2026-08-10"
+  "update_date": "2026-12-13"
  },
  "119-hr-9964": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9964?format=json",
@@ -160278,7 +160278,7 @@
   "origin_chamber": "Senate",
   "title": "TRAPS Act",
   "type": "S",
-  "update_date": "2026-12-12"
+  "update_date": "2026-12-13"
  },
  "119-s-202": {
   "congress": 119,
@@ -185567,7 +185567,7 @@
   "origin_chamber": "Senate",
   "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2025",
   "type": "S",
-  "update_date": "2026-12-12"
+  "update_date": "2026-12-13"
  },
  "119-s-411": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/411?format=json",
@@ -189208,7 +189208,7 @@
   "origin_chamber": "Senate",
   "title": "CHATBOT Act",
   "type": "S",
-  "update_date": "2026-12-12"
+  "update_date": "2026-12-13"
  },
  "119-s-4408": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4408?format=json",
@@ -192618,7 +192618,7 @@
   "origin_chamber": "Senate",
   "title": "READ Act",
   "type": "S",
-  "update_date": "2026-12-12"
+  "update_date": "2026-12-13"
  },
  "119-s-469": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/469?format=json",
@@ -199507,15 +199507,15 @@
   "update_date": "2026-11-18"
  },
  "119-s-5257": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/5257?format=json",
   "congress": 119,
+  "introduced_date": "2026-08-05",
   "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
   "latest_action_date": "2026-08-05",
   "number": "5257",
   "origin_chamber": "Senate",
   "title": "Enhancing North Korea Humanitarian Assistance Act of 2026",
   "type": "S",
-  "update_date": "2026-08-18"
+  "update_date": "2026-12-13"
  },
  "119-s-5258": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5258?format=json",
@@ -220440,15 +220440,15 @@
   "update_date": "2025-11-25"
  },
  "119-sres-488": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/488?format=json",
   "congress": 119,
+  "introduced_date": "2025-11-06",
   "latest_action": "Referred to the Committee on Foreign Relations.",
   "latest_action_date": "2025-11-06",
   "number": "488",
   "origin_chamber": "Senate",
   "title": "A resolution expressing the sense of the Senate regarding the European Union's actions to diversify from Russian energy sources.",
   "type": "SRES",
-  "update_date": "2025-11-19"
+  "update_date": "2026-12-13"
  },
  "119-sres-489": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/489?format=json",
@@ -226069,7 +226069,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution recognizing the service and sacrifice of women veterans.",
   "type": "SRES",
-  "update_date": "2026-12-12"
+  "update_date": "2026-12-13"
  },
  "119-sres-955": {
   "congress": 119,
