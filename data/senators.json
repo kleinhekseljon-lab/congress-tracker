@@ -409,14 +409,14 @@
  ],
  "OH": [
   {
+   "name": "Sherrod Brown",
+   "party": "D",
+   "url": "https://www.brown.senate.gov/"
+  },
+  {
    "name": "Bernie Moreno",
    "party": "R",
    "url": "https://www.moreno.senate.gov"
-  },
-  {
-   "name": "Jon Husted",
-   "party": "R",
-   "url": "https://www.husted.senate.gov/"
   }
  ],
  "OK": [
@@ -424,11 +424,6 @@
    "name": "Kevin Hern",
    "party": "R",
    "url": "https://www.hern.senate.gov/"
-  },
-  {
-   "name": "Alan Armstrong",
-   "party": "R",
-   "url": "https://www.armstrong.senate.gov/"
   },
   {
    "name": "James Lankford",
@@ -604,5 +599,5 @@
    "url": "https://www.barrasso.senate.gov"
   }
  ],
- "_fetched": "2026-12-11T10:13:26.332042+00:00"
+ "_fetched": "2026-12-18T15:04:07.122810+00:00"
 }
