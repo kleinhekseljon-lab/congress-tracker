@@ -20094,7 +20094,7 @@
   "origin_chamber": "House",
   "title": "Money Out of Politics and Book Advance Accountability Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-18"
  },
  "119-hr-11319": {
   "congress": 119,
@@ -20831,7 +20831,7 @@
   "origin_chamber": "House",
   "title": "Entrepreneurship Corps for National Service Act",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-18"
  },
  "119-hr-1138": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1138?format=json",
@@ -20941,7 +20941,7 @@
   "origin_chamber": "House",
   "title": "Supporting Home-Based Rural Businesses Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-18"
  },
  "119-hr-11389": {
   "congress": 119,
@@ -20952,7 +20952,7 @@
   "origin_chamber": "House",
   "title": "To amend section 232 and section 242 of the National Housing Act to prohibit the Secretary of Housing and Urban Development from insuring mortgages for hospitals if the mortgagor is foreign owned, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-18"
  },
  "119-hr-1139": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1139?format=json",
@@ -21755,7 +21755,7 @@
   "origin_chamber": "House",
   "title": "Local Solutions to End Homelessness Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-18"
  },
  "119-hr-11455": {
   "congress": 119,
@@ -27607,7 +27607,7 @@
   "origin_chamber": "House",
   "title": "Taiwan Assurance Implementation Act",
   "type": "HR",
-  "update_date": "2026-11-10"
+  "update_date": "2026-12-18"
  },
  "119-hr-1513": {
   "congress": 119,
@@ -34405,7 +34405,7 @@
   "origin_chamber": "House",
   "title": "Stop Secret Spending Act of 2025",
   "type": "HR",
-  "update_date": "2026-11-25"
+  "update_date": "2026-12-18"
  },
  "119-hr-207": {
   "congress": 119,
@@ -37265,7 +37265,7 @@
   "origin_chamber": "House",
   "title": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-18"
  },
  "119-hr-2303": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2303?format=json",
@@ -38299,7 +38299,7 @@
   "origin_chamber": "House",
   "title": "Lower Elwha Klallam Tribe Project Lands Restoration Act",
   "type": "HR",
-  "update_date": "2026-11-21"
+  "update_date": "2026-12-18"
  },
  "119-hr-2389": {
   "congress": 119,
@@ -51763,7 +51763,7 @@
   "origin_chamber": "House",
   "title": "Gerald E. Connolly Esophageal Cancer Awareness Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-02"
+  "update_date": "2026-12-18"
  },
  "119-hr-3491": {
   "congress": 119,
@@ -104805,7 +104805,7 @@
   "origin_chamber": "House",
   "title": "Safe Cloud Storage Act",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-18"
  },
  "119-hr-7835": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7835?format=json",
@@ -120084,7 +120084,7 @@
   "origin_chamber": "House",
   "title": "Department of Energy Nuclear Transparency Act",
   "type": "HR",
-  "update_date": "2026-12-03"
+  "update_date": "2026-12-18"
  },
  "119-hr-9085": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9085?format=json",
@@ -120865,7 +120865,7 @@
   "origin_chamber": "House",
   "title": "Scipio Jones House Assessment Act",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-18"
  },
  "119-hr-9149": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9149?format=json",
@@ -131901,15 +131901,15 @@
   "update_date": "2026-04-03"
  },
  "119-hres-1053": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/1053?format=json",
   "congress": 119,
+  "introduced_date": "2026-02-10",
   "latest_action": "Referred to the House Committee on Education and Workforce.",
   "latest_action_date": "2026-02-10",
   "number": "1053",
   "origin_chamber": "House",
   "title": "Honoring Sweet Briar College on the 125th anniversary of its founding.",
   "type": "HRES",
-  "update_date": "2026-02-18"
+  "update_date": "2026-12-18"
  },
  "119-hres-1054": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/1054?format=json",
@@ -136367,15 +136367,15 @@
   "update_date": "2026-11-10"
  },
  "119-hres-1419": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/1419?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-06",
   "latest_action": "Referred to the Committee on Armed Services, and in addition to the Committee on Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2026-07-06",
   "number": "1419",
   "origin_chamber": "House",
   "title": "Celebrating the 200th anniversary of Jefferson Barracks in Missouri and recognizing its contributions to the military history and national security of the United States.",
   "type": "HRES",
-  "update_date": "2026-07-14"
+  "update_date": "2026-12-18"
  },
  "119-hres-142": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/142?format=json",
@@ -165627,15 +165627,15 @@
   "update_date": "2026-11-20"
  },
  "119-s-2283": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/2283?format=json",
   "congress": 119,
+  "introduced_date": "2025-07-15",
   "latest_action": "Became Public Law No: 119-59.",
   "latest_action_date": "2025-12-18",
   "number": "2283",
   "origin_chamber": "Senate",
   "title": "A bill to designate the facility of the United States Postal Service located at 201 West Oklahoma Avenue in Guthrie, Oklahoma, as the \"Oscar J. Upham Post Office\".",
   "type": "S",
-  "update_date": "2026-07-29"
+  "update_date": "2026-12-18"
  },
  "119-s-2285": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2285?format=json",
@@ -194103,7 +194103,7 @@
   "origin_chamber": "Senate",
   "title": "Expanding Whistleblower Protections for Contractors Act of 2026",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-18"
  },
  "119-s-4632": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4632?format=json",
@@ -224444,15 +224444,15 @@
   "update_date": "2026-08-10"
  },
  "119-sres-531": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/531?format=json",
   "congress": 119,
+  "introduced_date": "2025-12-04",
   "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S8517; text: CR S8515-8516)",
   "latest_action_date": "2025-12-04",
   "number": "531",
   "origin_chamber": "Senate",
   "title": "A resolution celebrating the 50th anniversary of the Individuals with Disabilities Education Act on November 29, 2025, and recognizing its transformative impact on the education of children with disabilities.",
   "type": "SRES",
-  "update_date": "2025-12-10"
+  "update_date": "2026-12-18"
  },
  "119-sres-532": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/532?format=json",
@@ -224587,15 +224587,15 @@
   "update_date": "2026-08-10"
  },
  "119-sres-543": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/543?format=json",
   "congress": 119,
+  "introduced_date": "2025-12-11",
   "latest_action": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S90; text: CR 12/11/2025 S8677)",
   "latest_action_date": "2026-01-07",
   "number": "543",
   "origin_chamber": "Senate",
   "title": "A resolution commending Centenary College of Louisiana on the occasion of its bicentennial and its years of service to the State of Louisiana and the United States.",
   "type": "SRES",
-  "update_date": "2026-08-10"
+  "update_date": "2026-12-18"
  },
  "119-sres-544": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/544?format=json",
@@ -225104,15 +225104,15 @@
   "update_date": "2026-12-17"
  },
  "119-sres-587": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/587?format=json",
   "congress": 119,
+  "introduced_date": "2026-01-27",
   "latest_action": "Referred to the Committee on the Judiciary. (text: CR S294)",
   "latest_action_date": "2026-01-27",
   "number": "587",
   "origin_chamber": "Senate",
   "title": "A resolution designating the week of January 25 through January 31, 2026, as \"National School Choice Week\".",
   "type": "SRES",
-  "update_date": "2026-08-10"
+  "update_date": "2026-12-18"
  },
  "119-sres-588": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/588?format=json",
@@ -225192,15 +225192,15 @@
   "update_date": "2026-04-06"
  },
  "119-sres-594": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/594?format=json",
   "congress": 119,
+  "introduced_date": "2026-01-29",
   "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S397; text: CR S382)",
   "latest_action_date": "2026-01-29",
   "number": "594",
   "origin_chamber": "Senate",
   "title": "A resolution supporting the contributions of Catholic schools in the United States and celebrating the 52nd annual National Catholic Schools Week.",
   "type": "SRES",
-  "update_date": "2026-02-05"
+  "update_date": "2026-12-18"
  },
  "119-sres-595": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/595?format=json",
@@ -225214,15 +225214,15 @@
   "update_date": "2026-02-06"
  },
  "119-sres-596": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/596?format=json",
   "congress": 119,
+  "introduced_date": "2026-02-04",
   "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S495; text: CR S492)",
   "latest_action_date": "2026-02-04",
   "number": "596",
   "origin_chamber": "Senate",
   "title": "A resolution designating the week of February 2 through 6, 2026, as \"National School Counseling Week\".",
   "type": "SRES",
-  "update_date": "2026-02-09"
+  "update_date": "2026-12-18"
  },
  "119-sres-597": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/597?format=json",
@@ -225280,15 +225280,15 @@
   "update_date": "2026-12-02"
  },
  "119-sres-600": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/600?format=json",
   "congress": 119,
+  "introduced_date": "2026-02-05",
   "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S516; text: CR S514-515)",
   "latest_action_date": "2026-02-05",
   "number": "600",
   "origin_chamber": "Senate",
   "title": "A resolution recognizing January 2026 as \"National Mentoring Month\".",
   "type": "SRES",
-  "update_date": "2026-02-18"
+  "update_date": "2026-12-18"
  },
  "119-sres-601": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/601?format=json",
@@ -225533,15 +225533,15 @@
   "update_date": "2026-04-09"
  },
  "119-sres-621": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/621?format=json",
   "congress": 119,
+  "introduced_date": "2026-02-26",
   "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S716; text: CR S711-712)",
   "latest_action_date": "2026-02-26",
   "number": "621",
   "origin_chamber": "Senate",
   "title": "A resolution designating the week of February 23 through February 27, 2026, as \"National Public Schools Week\".",
   "type": "SRES",
-  "update_date": "2026-03-05"
+  "update_date": "2026-12-18"
  },
  "119-sres-622": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/622?format=json",
@@ -227249,15 +227249,15 @@
   "update_date": "2026-08-17"
  },
  "119-sres-764": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/764?format=json",
   "congress": 119,
+  "introduced_date": "2026-06-09",
   "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2705; text: CR S2702)",
   "latest_action_date": "2026-06-09",
   "number": "764",
   "origin_chamber": "Senate",
   "title": "A resolution congratulating the students, parents, teachers, and leaders of charter schools across the United States for making ongoing contributions to education and supporting the ideals and goals of the 27th Annual National Charter Schools Week, to be held May 10 through May 16, 2026.",
   "type": "SRES",
-  "update_date": "2026-06-23"
+  "update_date": "2026-12-18"
  },
  "119-sres-765": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/765?format=json",
@@ -229952,7 +229952,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution celebrating the 200th anniversary of Jefferson Barracks in Missouri and recognizing its contributions to the military history and national security of the United States.",
   "type": "SRES",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-18"
  },
  "119-sres-989": {
   "congress": 119,
