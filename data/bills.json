@@ -17465,7 +17465,7 @@
   "origin_chamber": "House",
   "title": "Increasing Transparency and Accountability in Federal Spending Act",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-18"
  },
  "119-hr-11103": {
   "congress": 119,
@@ -18884,7 +18884,7 @@
   "origin_chamber": "House",
   "title": "Strengthening the Rule of Law in the Brazilian Amazon Act",
   "type": "HR",
-  "update_date": "2026-12-15"
+  "update_date": "2026-12-18"
  },
  "119-hr-1122": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1122?format=json",
@@ -19192,7 +19192,7 @@
   "origin_chamber": "House",
   "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-18"
  },
  "119-hr-11245": {
   "congress": 119,
@@ -82618,7 +82618,7 @@
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 50 East 100 North in Moab, Utah, as the \"2nd Lieutenant Mitchell Williams Post Office\".",
   "type": "HR",
-  "update_date": "2026-11-05"
+  "update_date": "2026-12-17"
  },
  "119-hr-606": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/606?format=json",
@@ -97446,7 +97446,7 @@
   "origin_chamber": "House",
   "title": "NASA Reauthorization Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-18"
  },
  "119-hr-7274": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7274?format=json",
@@ -121611,9 +121611,9 @@
   "latest_action_date": "2026-12-16",
   "number": "9250",
   "origin_chamber": "House",
-  "title": "Great American Outdoors Act 250",
+  "title": "America the Beautiful Act",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-18"
  },
  "119-hr-9251": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9251?format=json",
@@ -125901,9 +125901,9 @@
   "latest_action_date": "2026-12-16",
   "number": "9602",
   "origin_chamber": "House",
-  "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
+  "title": "Less Bureaucracy, Better Foreign Gift Transparency Act",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-18"
  },
  "119-hr-9603": {
   "congress": 119,
@@ -126013,7 +126013,7 @@
   "origin_chamber": "House",
   "title": "Less Bureaucracy, Better Higher Education Act",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-18"
  },
  "119-hr-9612": {
   "congress": 119,
@@ -168641,15 +168641,15 @@
   "update_date": "2026-08-10"
  },
  "119-s-2578": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/2578?format=json",
   "congress": 119,
+  "introduced_date": "2025-07-31",
   "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 498.",
   "latest_action_date": "2026-07-27",
   "number": "2578",
   "origin_chamber": "Senate",
   "title": "Strengthening the Rule of Law in the Brazilian Amazon Act",
   "type": "S",
-  "update_date": "2026-10-01"
+  "update_date": "2026-12-18"
  },
  "119-s-2579": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2579?format=json",
@@ -177812,7 +177812,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to designate the facility of the United States Postal Service located at 50 East 100 North in Moab, Utah, as the \"2nd Lieutenant Mitch Williams Post Office\".",
   "type": "S",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-17"
  },
  "119-s-3332": {
   "congress": 119,
@@ -207919,7 +207919,7 @@
   "origin_chamber": "Senate",
   "title": "Increasing Transparency and Accountability in Federal Spending Act",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-18"
  },
  "119-s-5811": {
   "congress": 119,
