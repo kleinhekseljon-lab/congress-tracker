@@ -24755,6 +24755,130 @@
   "type": "Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25864/management-of-federal-agency-disbursements"
  },
+ "2026-25869": {
+  "abstract": "PHMSA extends to January 4, 2026, the public comment period following the public advisory committee meetings on the \"Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines\" proposed rule.",
+  "agencies": [
+   "Transportation Department",
+   "Pipeline and Hazardous Materials Safety Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "pipeline-and-hazardous-materials-safety-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": null,
+  "published": "2026-12-21",
+  "significant": true,
+  "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25869/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines"
+ },
+ "2026-25879": {
+  "abstract": "The Food and Drug Administration (FDA or we) is announcing that we have filed a food additive petition, submitted by Clean Works, Inc., proposing that we amend our food additive regulations to provide for the safe use of hydroxyl radicals produced in situ from the degradation of hydrogen peroxide and ozone in the presence of ultraviolet-C (UV-C) radiation, intended as an antimicrobial agent on leafy greens, berries, eggs, and poultry.",
+  "agencies": [
+   "Health and Human Services Department",
+   "Food and Drug Administration"
+  ],
+  "agency_slugs": [
+   "health-and-human-services-department",
+   "food-and-drug-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": null,
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Filing of Food Additive Petition From Clean Works, Inc.; Hydroxyl Radicals as an Antimicrobial Agent",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25879/filing-of-food-additive-petition-from-clean-works-inc-hydroxyl-radicals-as-an-antimicrobial-agent"
+ },
+ "2026-25892": {
+  "abstract": "The USDA Food and Nutrition Administration is extending the public comment period for the proposed rule, \"Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans,\" which was published in the Federal Register on December 4, 2026, at 91 FR 79788. This action extends the public comment period by 30 days from January 4, 2027, to February 2, 2027, after considering requests to allow additional time for interested parties to submit comments on the proposed rule.",
+  "agencies": [
+   "Agriculture Department",
+   "Food and Nutrition Administration"
+  ],
+  "agency_slugs": [
+   "agriculture-department",
+   "food-and-nutrition-administration"
+  ],
+  "comments_close_on": "2027-02-02",
+  "effective_on": "2026-12-04",
+  "published": "2026-12-21",
+  "significant": true,
+  "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for"
+ },
+ "2026-25895": {
+  "abstract": "NMFS is implementing annual catch limits (ACL) and an accountability measure (AM) for the Hawaii deepwater shrimp and precious coral fisheries for each fishing year from 2026 to 2028. The ACLs and AMs are unchanged from past measures implemented for the fisheries. As a post-season AM, NMFS will determine whether the average catch of any stock from the most recent 3 years exceeds an ACL and reduce the ACL for that stock for the subsequent fishing year by the amount of any overage. This rule supports the long-term sustainability of Hawaii deepwater shrimp and precious coral fisheries.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-20",
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Pacific Island Fisheries; 2026-2028 Annual Catch Limits and Accountability Measures for Deepwater Shrimp and Precious Coral Fisheries in Hawaii",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25895/pacific-island-fisheries-2026-2028-annual-catch-limits-and-accountability-measures-for-deepwater"
+ },
+ "2026-25903": {
+  "abstract": "This interim final rule (IFR) is a deregulatory action to advance the President's directives to strengthen U.S. leadership in space commerce, spur commercial innovation, and streamline federal regulations of the space sector. For example, The National Space Transportation Policy of August 20, 2026, directed the Departments of Commerce and State to modernize export rules so that U.S. space transportation capabilities can compete globally and collaborate more effectively with allies. Executive Order (E.O.) 14369 of December 18, 2025, \"Ensuring America's Space Superiority,\" called for bolstering the national security space architecture and expanding opportunities for U.S. industry to contribute to exploration, lunar and Mars programs, and emerging space markets. E.O. 14335 of August 13, 2025, \"Enabling Competition in the Commercial Space Industry,\" mandated that agencies reduce regulatory friction by removing unnecessary licensing burdens, streamlining authorization processes, and enabling a more competitive commercial launch environment. This IFR accomplishes these reforms by establishing appropriate controls under the Export Administration Regulations (EAR) for items removed by the Department of State from the U.S. Munitions List (USML), which will open export pathways for less-sensitive space items while maintaining strong protections for critical technologies (these portions of the IFR complement a Department of State IFR published elsewhere in this issue (International Traf",
+  "agencies": [
+   "Commerce Department",
+   "Industry and Security Bureau"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "industry-and-security-bureau"
+  ],
+  "comments_close_on": "2027-02-19",
+  "effective_on": "2027-06-01",
+  "published": "2026-12-21",
+  "significant": true,
+  "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+ },
+ "2026-25906": {
+  "abstract": "The Department of Energy (\"DOE\" or in context, \"the Department\") proposes to update its regulations for occupational radiation protection to enable risk-informed, mission-driven radiation protection. The revisions would ensure that DOE's occupational radiation protection program continues to protect workers and members of the public in a controlled area where a DOE activity is conducted while aligning the program with current scientific understanding and DOE's mission to foster nuclear innovation and technologies. The proposal would eliminate reference to the \"as low as reasonably achievable\" (\"ALARA\") principle and make minor updates to these regulations to improve clarity, delete obsolete references, and make other conforming changes. DOE also is considering the merits of an increase in the public dose limit to better align with current scientific understanding, while continuing to provide reasonable assurance of adequate protection of public health and safety.",
+  "agencies": [
+   "Energy Department"
+  ],
+  "agency_slugs": [
+   "energy-department"
+  ],
+  "comments_close_on": "2027-01-20",
+  "effective_on": null,
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
+ },
+ "2026-25913": {
+  "abstract": "The rule extends the deadline for eligible producers and handlers to apply for OCCSP for the 2025 and 2026 program years until March 31, 2027.",
+  "agencies": [
+   "Agriculture Department",
+   "Commodity Credit Corporation"
+  ],
+  "agency_slugs": [
+   "agriculture-department",
+   "commodity-credit-corporation"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-21",
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Organic Certification Cost Share Program (OCCSP); Extension of Application Deadline",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25913/organic-certification-cost-share-program-occsp-extension-of-application-deadline"
+ },
  "2026-25926": {
   "abstract": "This document contains corrections to Treasury Decision 10056 published in the Federal Register on Wednesday, September 30, 2026. Treasury Decision 10056 contains temporary regulations regarding general requirements for Trump accounts, the establishment of an initial Trump account (including automatic enrollment by the Secretary of the Treasury), and qualified general contributions (including qualified stock contributions), which are a special type of contribution made to Trump accounts.",
   "agencies": [
@@ -24790,6 +24914,198 @@
   "title": "Trump Accounts",
   "type": "Proposed Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts"
+ },
+ "2026-25937": {
+  "abstract": "This document announces the renewal of 50 substances listed on the National List of Allowed and Prohibited Substances within the U.S. Department of Agriculture's organic regulations. This document reflects the outcome of the 2027 sunset review process and addresses recommendations submitted to the Secretary of Agriculture, through the Agricultural Marketing Service's National Organic Program, by the National Organic Standards Board.",
+  "agencies": [
+   "Agriculture Department",
+   "Agricultural Marketing Service"
+  ],
+  "agency_slugs": [
+   "agriculture-department",
+   "agricultural-marketing-service"
+  ],
+  "comments_close_on": null,
+  "effective_on": null,
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "National Organic Program: 2027 Sunset Review and Substance Renewals-National List of Allowed and Prohibited Substances",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25937/national-organic-program-2027-sunset-review-and-substance-renewals-national-list-of-allowed-and"
+ },
+ "2026-25943": {
+  "abstract": "The Food and Drug Administration (FDA) is classifying the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 motif, member 13) activity test system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ADAMTS13 activity test system. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+  "agencies": [
+   "Health and Human Services Department",
+   "Food and Drug Administration"
+  ],
+  "agency_slugs": [
+   "health-and-human-services-department",
+   "food-and-drug-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-21",
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and"
+ },
+ "2026-25944": {
+  "abstract": "NMFS is opening directed fishing for Pacific cod by catcher vessels (CVs) greater than or equal to 50 feet (ft; 15.2 meters (m)) length overall using hook-and-line (HAL) gear in the Central Regulatory Area of the Gulf of Alaska (CGOA). This action is necessary to prevent the underharvest of, and to achieve the full use of, the 2026 total allowable catch (TAC) of Pacific cod allocated to CVs greater than or equal to 50 ft (15.2 m) length overall using HAL gear in the CGOA.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": "2027-01-05",
+  "effective_on": "2026-12-21",
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Greater Than or Equal to 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25944/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-greater-than-or"
+ },
+ "2026-25955": {
+  "abstract": "This action proposes to establish United States Area Navigation (RNAV) Route T-582 and amend RNAV Routes T-356, T-358, and T-398 in the eastern United States. The FAA is proposing this action to improve the safety and efficiency of Instrument Flight Rule (IFR) operations in and around the Charlotte, NC airspace.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": "2027-02-04",
+  "effective_on": null,
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Establishment and Amendment of United States Area Navigation Routes T-356, T-358, T-398, and T-582; Eastern United States",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25955/establishment-and-amendment-of-united-states-area-navigation-routes-t-356-t-358-t-398-and-t-582"
+ },
+ "2026-25959": {
+  "abstract": "NMFS issues this temporary rule to withhold a portion of the commercial allocation of deep-water grouper (DWG) for the 2027 fishing year in anticipation of the implementation of Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). If approved and implemented, Amendment 58B would, in part, prevent overfishing of yellowedge grouper and reduce the DWG commercial annual catch limit (ACL) and commercial quota. This temporary rule will withhold a portion of the distribution of DWG individual fishing quota (IFQ) allocation on January 1, 2027, to shareholders in the Groupers and Tilefishes IFQ (GT-IFQ) program in the amount equal to the anticipated reduction in the commercial quota.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-01",
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water"
+ },
+ "2026-25963": {
+  "abstract": "In this final rule, NMFS removes the regulations regarding the pelagic and demersal indicator species lists in the Atlantic highly migratory species (HMS) pelagic and bottom longline fisheries. The term \"indicator species\" in this action refers to indicating the type of fishing gear used in HMS restricted areas and is not related in any way to ecosystem or environmental indicator species. These changes would directly impact pelagic and bottom longline fishermen who hold HMS fishing permits and fish in gear restricted areas designated in the HMS regulations. The purpose of this action is to increase fishing flexibilities, remove regulatory inefficiencies, and optimize the ability of pelagic and bottom longline fisheries to harvest available quotas to the extent practicable while still achieving fishery management and conservation goals.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-20",
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations"
+ },
+ "2026-25965": {
+  "abstract": "This action proposes implementing the New England Fishery Management Council's Framework Adjustment to revise Essential Fish Habitat designations for all life history stages of Atlantic herring, monkfish, Atlantic cod, smooth skate, thorny skate, barndoor skate, little skate, winter skate, clearnose skate, and rosette skate. This rule would adjust the Northeast Multispecies, Monkfish, Northeast Skate Complex and Atlantic Herring fishery management plans. This would establish new skate egg designations, remove deep continental slope habitats for smooth and thorny skates, eliminate peripheral EFH for Atlantic cod in isolated offshore areas of the Mid-Atlantic Bight, and replace the former coarse, inshore estuary-wide designations.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": "2027-01-20",
+  "effective_on": null,
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25965/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-monkfish"
+ },
+ "2026-25971": {
+  "abstract": "GSA is amending the Federal Management Regulation (FMR) to revise requirements governing the destruction of certain Federal firearms. This final rule instructs executive agencies not to destroy operable firearms classified under Federal Supply Class 1005, Guns, through 30mm (FSC 1005), that are excess or surplus to Federal needs, while GSA develops additional disposition procedures. This rule does not prohibit the destruction of firearms that are required to be destroyed by law or that are permanently inoperable, unserviceable, unsafe, damaged beyond repair, or otherwise unsuitable for disposition by means other than destruction.",
+  "agencies": [
+   "General Services Administration"
+  ],
+  "agency_slugs": [
+   "general-services-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-20",
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Federal Management Regulation; Disposition of Federal Firearms",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms"
+ },
+ "2026-25972": {
+  "abstract": "The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise the responsibilities of sponsors and clinical investigators to reflect the modern clinical research ecosystem with a focus on the quality of clinical investigations. The proposed rule is intended to help ensure the rights, safety, and welfare of participants and the reliability of clinical investigation results while facilitating innovation and efficiency in the conduct of those investigations.",
+  "agencies": [
+   "Health and Human Services Department",
+   "Food and Drug Administration"
+  ],
+  "agency_slugs": [
+   "health-and-human-services-department",
+   "food-and-drug-administration"
+  ],
+  "comments_close_on": "2027-03-22",
+  "effective_on": null,
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
+ },
+ "2026-25973": {
+  "abstract": "In this document, the Federal Communications Commission (Commission) proposes to modernize rules for direct-to-device (D2D) over licensed spectrum. The proposals would update the Supplemental Coverage from Space (SCS) framework and harmonize SCS and Mobile Satellite Spectrum (MSS) rules. This Notice of Proposed Rulemaking (NPRM) proposes to make additional spectrum available for SCS and to introduce operational flexibility by eliminating burdensome SCS requirements. The NPRM maintains existing SCS satellite licensing requirements, seeks comment on allowing SCS operators to lease, assign, and transfer control of SCS licenses, and proposes and seeks comment on revised SCS technical rules. The NPRM also proposes to transition existing SCS authorizations to the modernized SCS framework and to establish D2D performance requirements for both SCS and MSS licenses.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": "2027-03-22",
+  "effective_on": "2027-02-19",
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from"
+ },
+ "2026-25976": {
+  "abstract": "In this document, the Federal Communications Commission (FCC or Commission) proposes rules that could lead to the auction of 25 megahertz of prime, mid-band spectrum in the 1675-1695 MHz and 2020- 2025 MHz bands, thereby harnessing the spectrum for advanced communications services, including flexible-use terrestrial networks, innovative direct-to-device operations, or a hybrid of both. This item expands on the Commission's 2019 Notice of Proposed Rulemaking proposing rules to reallocate the 1675-1680 MHz portion of the band for shared use between incumbent federal operations and new, non-federal flexible wireless operations. By proposing to make the 1675-1695 MHz and 2020-2025 MHz bands available through auction for terrestrial commercial use with a secondary Mobile Satellite Service (MSS) allocation for supplemental coverage from space, the Commission continues to facilitate maximum flexibility to ensure the best use of the spectrum.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": "2027-02-19",
+  "effective_on": "2027-01-20",
+  "published": "2026-12-21",
+  "significant": false,
+  "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz"
  },
  "C1-2026-10036": {
   "abstract": "",
