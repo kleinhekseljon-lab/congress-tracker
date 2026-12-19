@@ -29009,13 +29009,13 @@
  "119-hr-1628": {
   "congress": 119,
   "introduced_date": "2025-02-26",
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-  "latest_action_date": "2026-12-03",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "1628",
   "origin_chamber": "House",
   "title": "761st Tank Battalion Congressional Gold Medal Act",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-19"
  },
  "119-hr-1629": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1629?format=json",
@@ -31462,8 +31462,8 @@
  "119-hr-1829": {
   "congress": 119,
   "introduced_date": "2025-03-04",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 493.",
-  "latest_action_date": "2026-07-23",
+  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "1829",
   "origin_chamber": "House",
   "title": "Apache County and Navajo County Conveyance Act of 2026",
@@ -32562,8 +32562,8 @@
  "119-hr-1919": {
   "congress": 119,
   "introduced_date": "2025-03-06",
-  "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-  "latest_action_date": "2025-07-17",
+  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "latest_action_date": "2026-12-18",
   "number": "1919",
   "origin_chamber": "House",
   "title": "Anti-CBDC Surveillance State Act",
@@ -33112,13 +33112,13 @@
  "119-hr-1964": {
   "congress": 119,
   "introduced_date": "2025-03-06",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "1964",
   "origin_chamber": "House",
   "title": "Las Cruces Bataan Memorial Clinic Act",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-19"
  },
  "119-hr-1965": {
   "congress": 119,
@@ -34430,15 +34430,15 @@
   "update_date": "2026-12-10"
  },
  "119-hr-2071": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/2071?format=json",
   "congress": 119,
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
-  "latest_action_date": "2026-05-13",
+  "introduced_date": "2025-03-11",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "2071",
   "origin_chamber": "House",
   "title": "Save Our Shrimpers Act",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-19"
  },
  "119-hr-2072": {
   "congress": 119,
@@ -35499,8 +35499,8 @@
  "119-hr-2159": {
   "congress": 119,
   "introduced_date": "2025-03-14",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 370.",
-  "latest_action_date": "2026-04-14",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "2159",
   "origin_chamber": "House",
   "title": "Count the Crimes to Cut Act",
@@ -36643,8 +36643,8 @@
  "119-hr-2252": {
   "congress": 119,
   "introduced_date": "2025-03-21",
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-  "latest_action_date": "2026-05-20",
+  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "2252",
   "origin_chamber": "House",
   "title": "North Dakota Trust Lands Completion Act of 2026",
@@ -37435,13 +37435,13 @@
  "119-hr-2317": {
   "congress": 119,
   "introduced_date": "2025-03-25",
-  "latest_action": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
-  "latest_action_date": "2026-12-17",
+  "latest_action": "Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "2317",
   "origin_chamber": "House",
   "title": "Northern Nevada Economic Development and Conservation Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-hr-2318": {
   "congress": 119,
@@ -39514,13 +39514,13 @@
  "119-hr-2488": {
   "congress": 119,
   "introduced_date": "2025-03-31",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "2488",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-19"
  },
  "119-hr-2489": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2489?format=json",
@@ -47005,13 +47005,13 @@
  "119-hr-3100": {
   "congress": 119,
   "introduced_date": "2025-04-30",
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-  "latest_action_date": "2026-12-01",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "3100",
   "origin_chamber": "House",
   "title": "CHILD Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-19"
  },
  "119-hr-3101": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3101?format=json",
@@ -54914,13 +54914,13 @@
  "119-hr-375": {
   "congress": 119,
   "introduced_date": "2025-01-13",
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-  "latest_action_date": "2025-01-24",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "375",
   "origin_chamber": "House",
   "title": "Continued Rapid Ohia Death Response Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-15"
+  "update_date": "2026-12-19"
  },
  "119-hr-3750": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3750?format=json",
@@ -57202,8 +57202,8 @@
  "119-hr-3937": {
   "congress": 119,
   "introduced_date": "2025-06-11",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 494.",
-  "latest_action_date": "2026-07-23",
+  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "3937",
   "origin_chamber": "House",
   "title": "Wabeno Economic Development Act",
@@ -61437,13 +61437,13 @@
  "119-hr-4283": {
   "congress": 119,
   "introduced_date": "2025-07-02",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "4283",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-19"
  },
  "119-hr-4284": {
   "congress": 119,
@@ -61490,15 +61490,15 @@
   "update_date": "2025-12-05"
  },
  "119-hr-4288": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4288?format=json",
   "congress": 119,
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
-  "latest_action_date": "2026-07-16",
+  "introduced_date": "2025-07-02",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "4288",
   "origin_chamber": "House",
   "title": "To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the \"Corporal Patrick D. Tillman VA Clinic\".",
   "type": "HR",
-  "update_date": "2026-07-29"
+  "update_date": "2026-12-19"
  },
  "119-hr-4289": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4289?format=json",
@@ -78069,13 +78069,13 @@
  "119-hr-5645": {
   "congress": 119,
   "introduced_date": "2025-09-30",
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-  "latest_action_date": "2026-12-10",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "5645",
   "origin_chamber": "House",
   "title": "Pray Safe Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-19"
  },
  "119-hr-5646": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5646?format=json",
@@ -82489,15 +82489,15 @@
   "update_date": "2026-09-19"
  },
  "119-hr-6006": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/6006?format=json",
   "congress": 119,
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-  "latest_action_date": "2026-09-17",
+  "introduced_date": "2025-11-10",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "6006",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the \"Tuskegee Airmen Memorial Post Office\".",
   "type": "HR",
-  "update_date": "2026-09-24"
+  "update_date": "2026-12-19"
  },
  "119-hr-6007": {
   "congress": 119,
@@ -83602,13 +83602,13 @@
  "119-hr-6099": {
   "congress": 119,
   "introduced_date": "2025-11-18",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "6099",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-19"
  },
  "119-hr-61": {
   "congress": 119,
@@ -90263,7 +90263,7 @@
   "origin_chamber": "House",
   "title": "21st Century ROAD to Housing Act",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-hr-6645": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6645?format=json",
@@ -90758,7 +90758,7 @@
   "origin_chamber": "House",
   "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-hr-6686": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6686?format=json",
@@ -90983,13 +90983,13 @@
  "119-hr-6703": {
   "congress": 119,
   "introduced_date": "2025-12-15",
-  "latest_action": "Senate agreed to the House amendments to Senate amendment to H.R. 6703 by Unanimous Consent.",
-  "latest_action_date": "2026-12-17",
+  "latest_action": "Message on Senate action sent to the House.",
+  "latest_action_date": "2026-12-18",
   "number": "6703",
   "origin_chamber": "House",
   "title": "America the Beautiful Act",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-hr-6704": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6704?format=json",
@@ -94149,15 +94149,15 @@
   "update_date": "2026-03-06"
  },
  "119-hr-6963": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/6963?format=json",
   "congress": 119,
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
-  "latest_action_date": "2026-07-16",
+  "introduced_date": "2026-01-07",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "6963",
   "origin_chamber": "House",
   "title": "To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the \"Rodney C. Hamilton Sr. VA Clinic\".",
   "type": "HR",
-  "update_date": "2026-07-29"
+  "update_date": "2026-12-19"
  },
  "119-hr-6964": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6964?format=json",
@@ -97946,13 +97946,13 @@
  "119-hr-7273": {
   "congress": 119,
   "introduced_date": "2026-01-30",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-17",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "7273",
   "origin_chamber": "House",
   "title": "NASA Authorization Act",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-hr-7274": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7274?format=json",
@@ -99066,15 +99066,15 @@
   "update_date": "2026-02-20"
  },
  "119-hr-7365": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/7365?format=json",
   "congress": 119,
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-  "latest_action_date": "2026-09-17",
+  "introduced_date": "2026-02-04",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "7365",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the \"Colonel Edward Shames Post Office Building\".",
   "type": "HR",
-  "update_date": "2026-09-24"
+  "update_date": "2026-12-19"
  },
  "119-hr-7366": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7366?format=json",
@@ -109584,13 +109584,13 @@
  "119-hr-8225": {
   "congress": 119,
   "introduced_date": "2026-04-09",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "8225",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-19"
  },
  "119-hr-8226": {
   "congress": 119,
@@ -110816,13 +110816,13 @@
  "119-hr-8326": {
   "congress": 119,
   "introduced_date": "2026-04-16",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "8326",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-19"
  },
  "119-hr-8327": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8327?format=json",
@@ -111949,13 +111949,13 @@
  "119-hr-8419": {
   "congress": 119,
   "introduced_date": "2026-04-21",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "8419",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-19"
  },
  "119-hr-842": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/842?format=json",
@@ -112706,15 +112706,15 @@
   "update_date": "2026-09-19"
  },
  "119-hr-8481": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/8481?format=json",
   "congress": 119,
-  "latest_action": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-  "latest_action_date": "2026-09-14",
+  "introduced_date": "2026-04-23",
+  "latest_action": "Passed Senate without amendment by Voice Vote.",
+  "latest_action_date": "2026-12-18",
   "number": "8481",
   "origin_chamber": "House",
   "title": "Kayleigh\u2019s Law Act of 2026",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-19"
  },
  "119-hr-8482": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8482?format=json",
@@ -118373,13 +118373,13 @@
  "119-hr-8945": {
   "congress": 119,
   "introduced_date": "2026-05-20",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "8945",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 86\u2013014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
   "type": "HR",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-19"
  },
  "119-hr-8946": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8946?format=json",
@@ -119022,13 +119022,13 @@
  "119-hr-8999": {
   "congress": 119,
   "introduced_date": "2026-05-21",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "8999",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-19"
  },
  "119-hr-9": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9?format=json",
@@ -119374,13 +119374,13 @@
  "119-hr-9026": {
   "congress": 119,
   "introduced_date": "2026-05-26",
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "9026",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-19"
  },
  "119-hr-9027": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9027?format=json",
@@ -126016,15 +126016,15 @@
   "update_date": "2026-07-13"
  },
  "119-hr-9570": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9570?format=json",
   "congress": 119,
-  "latest_action": "Received in the Senate.",
-  "latest_action_date": "2026-09-17",
+  "introduced_date": "2026-07-02",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "9570",
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the \"Francis C. Flaherty Post Office Building\".",
   "type": "HR",
-  "update_date": "2026-09-24"
+  "update_date": "2026-12-19"
  },
  "119-hr-9571": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9571?format=json",
@@ -150658,8 +150658,8 @@
  "119-s-1052": {
   "congress": 119,
   "introduced_date": "2025-03-13",
-  "latest_action": "Committee on Energy and Natural Resources. Hearings held.",
-  "latest_action_date": "2026-12-09",
+  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "1052",
   "origin_chamber": "Senate",
   "title": "A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, and for other purposes.",
@@ -159557,13 +159557,13 @@
  "119-s-1784": {
   "congress": 119,
   "introduced_date": "2025-05-15",
-  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
-  "latest_action_date": "2026-12-17",
+  "latest_action": "Message on Senate action sent to the House.",
+  "latest_action_date": "2026-12-18",
   "number": "1784",
   "origin_chamber": "Senate",
   "title": "MAPS Act",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-1785": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1785?format=json",
@@ -159590,8 +159590,8 @@
  "119-s-1787": {
   "congress": 119,
   "introduced_date": "2025-05-15",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 480.",
-  "latest_action_date": "2026-07-23",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "1787",
   "origin_chamber": "Senate",
   "title": "Dolores River National Conservation Area and Special Management Area Act",
@@ -160883,7 +160883,7 @@
   "origin_chamber": "Senate",
   "title": "Crime Victims Fund Stabilization Act of 2025",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-1893": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1893?format=json",
@@ -161273,13 +161273,13 @@
  "119-s-1924": {
   "congress": 119,
   "introduced_date": "2025-06-02",
-  "latest_action": "Passed Senate with an amendment by Voice Vote.",
-  "latest_action_date": "2026-12-17",
+  "latest_action": "Message on Senate action sent to the House.",
+  "latest_action_date": "2026-12-18",
   "number": "1924",
   "origin_chamber": "Senate",
   "title": "Improving Mental Health Access for Students Act",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-1925": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1925?format=json",
@@ -171993,7 +171993,7 @@
   "origin_chamber": "Senate",
   "title": "RESPECT Act of 2026",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-2808": {
   "congress": 119,
@@ -172601,15 +172601,15 @@
   "update_date": "2026-05-12"
  },
  "119-s-2858": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/2858?format=json",
   "congress": 119,
+  "introduced_date": "2025-09-18",
   "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
   "latest_action_date": "2025-09-18",
   "number": "2858",
   "origin_chamber": "Senate",
   "title": "SHINE for Autumn Act of 2025",
   "type": "S",
-  "update_date": "2026-05-14"
+  "update_date": "2026-12-19"
  },
  "119-s-2859": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2859?format=json",
@@ -173291,7 +173291,7 @@
   "origin_chamber": "Senate",
   "title": "Protecting Students with Disabilities Act",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-2914": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2914?format=json",
@@ -173797,7 +173797,7 @@
   "origin_chamber": "Senate",
   "title": "Forced Abortion Prevention and Accountability Act",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-2956": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2956?format=json",
@@ -179693,7 +179693,7 @@
   "origin_chamber": "Senate",
   "title": "Metastatic Breast Cancer Access to Care Act",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-3443": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3443?format=json",
@@ -181750,7 +181750,7 @@
   "origin_chamber": "Senate",
   "title": "Multiemployer Plan Relief Act",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-3616": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3616?format=json",
@@ -181973,15 +181973,15 @@
   "update_date": "2026-12-12"
  },
  "119-s-3634": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/3634?format=json",
   "congress": 119,
+  "introduced_date": "2026-01-14",
   "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
   "latest_action_date": "2026-01-14",
   "number": "3634",
   "origin_chamber": "Senate",
   "title": "AWARE Act of 2026",
   "type": "S",
-  "update_date": "2026-02-09"
+  "update_date": "2026-12-19"
  },
  "119-s-3635": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3635?format=json",
@@ -182707,7 +182707,7 @@
   "origin_chamber": "Senate",
   "title": "Maximizing Transportation Efficiency Act",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-3695": {
   "congress": 119,
@@ -183015,7 +183015,7 @@
   "origin_chamber": "Senate",
   "title": "National Law Enforcement Officers Remembrance, Support, and Community Outreach Act.",
   "type": "S",
-  "update_date": "2026-12-15"
+  "update_date": "2026-12-19"
  },
  "119-s-372": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/372?format=json",
@@ -187750,8 +187750,8 @@
  "119-s-4110": {
   "congress": 119,
   "introduced_date": "2026-03-17",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 529.",
-  "latest_action_date": "2026-07-28",
+  "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "4110",
   "origin_chamber": "Senate",
   "title": "EMPOWER for Health Act",
@@ -187759,15 +187759,15 @@
   "update_date": "2026-12-19"
  },
  "119-s-4111": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4111?format=json",
   "congress": 119,
+  "introduced_date": "2026-03-17",
   "latest_action": "Read twice and referred to the Committee on Finance.",
   "latest_action_date": "2026-03-17",
   "number": "4111",
   "origin_chamber": "Senate",
   "title": "Big Oil Windfall Profits Tax Act",
   "type": "S",
-  "update_date": "2026-05-13"
+  "update_date": "2026-12-19"
  },
  "119-s-4112": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4112?format=json",
@@ -188694,15 +188694,15 @@
   "update_date": "2026-04-23"
  },
  "119-s-4189": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4189?format=json",
   "congress": 119,
+  "introduced_date": "2026-03-25",
   "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 552.",
   "latest_action_date": "2026-08-07",
   "number": "4189",
   "origin_chamber": "Senate",
   "title": "INSULIN Act of 2026",
   "type": "S",
-  "update_date": "2026-08-12"
+  "update_date": "2026-12-19"
  },
  "119-s-419": {
   "congress": 119,
@@ -190286,7 +190286,7 @@
   "origin_chamber": "Senate",
   "title": "Breast Cancer Stamp Reauthorization Act",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-4319": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4319?format=json",
@@ -191738,7 +191738,7 @@
   "origin_chamber": "Senate",
   "title": "Puppy Protection Act of 2026",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-4438": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4438?format=json",
@@ -196682,8 +196682,8 @@
  "119-s-4846": {
   "congress": 119,
   "introduced_date": "2026-06-22",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 708.",
-  "latest_action_date": "2026-11-12",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "4846",
   "origin_chamber": "Senate",
   "title": "TAAP Act",
@@ -197725,15 +197725,15 @@
   "update_date": "2026-12-11"
  },
  "119-s-4933": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4933?format=json",
   "congress": 119,
+  "introduced_date": "2026-06-24",
   "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
   "latest_action_date": "2026-06-24",
   "number": "4933",
   "origin_chamber": "Senate",
   "title": "Defenders of Bataan and Corregidor Congressional Gold Medal Act",
   "type": "S",
-  "update_date": "2026-10-02"
+  "update_date": "2026-12-19"
  },
  "119-s-4934": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4934?format=json",
@@ -199009,7 +199009,7 @@
   "origin_chamber": "Senate",
   "title": "MediKids Act",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-19"
  },
  "119-s-5038": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5038?format=json",
@@ -199482,7 +199482,7 @@
   "origin_chamber": "Senate",
   "title": "Supreme Court Biennial Appointments and Term Limits Act of 2026",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-5077": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5077?format=json",
@@ -200923,7 +200923,7 @@
   "origin_chamber": "Senate",
   "title": "Judicial Space and Facilities Management Effectiveness Act of 2026",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-5195": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5195?format=json",
@@ -201500,8 +201500,8 @@
  "119-s-5241": {
   "congress": 119,
   "introduced_date": "2026-08-04",
-  "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-  "latest_action_date": "2026-08-04",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "5241",
   "origin_chamber": "Senate",
   "title": "A bill to designate the facility of the United States Postal Service located at 200 1st Avenue Southeast in Austin, Minnesota, as the \"John Madden Memorial Post Office\".",
@@ -201841,8 +201841,8 @@
  "119-s-527": {
   "congress": 119,
   "introduced_date": "2025-02-11",
-  "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 42.",
-  "latest_action_date": "2025-04-10",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "527",
   "origin_chamber": "Senate",
   "title": "Prescription Pricing for the People Act of 2025",
@@ -203634,8 +203634,8 @@
  "119-s-5416": {
   "congress": 119,
   "introduced_date": "2026-09-16",
-  "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-  "latest_action_date": "2026-09-16",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "5416",
   "origin_chamber": "Senate",
   "title": "A bill to designate the facility of the United States Postal Service located at 901 Lake Street in Oak Park, Illinois, as the \"Detective Allan Reddins Post Office Building\".",
@@ -205172,15 +205172,15 @@
   "update_date": "2026-10-16"
  },
  "119-s-5542": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/5542?format=json",
   "congress": 119,
+  "introduced_date": "2026-09-24",
   "latest_action": "Read twice and referred to the Committee on Armed Services.",
   "latest_action_date": "2026-09-24",
   "number": "5542",
   "origin_chamber": "Senate",
   "title": "Military Officer Promotion Integrity Act of 2026",
   "type": "S",
-  "update_date": "2026-10-14"
+  "update_date": "2026-12-19"
  },
  "119-s-5543": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5543?format=json",
@@ -205983,7 +205983,7 @@
   "origin_chamber": "Senate",
   "title": "Secure Rural Schools Reauthorization Act of 2026",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-5609": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5609?format=json",
@@ -208078,8 +208078,8 @@
  "119-s-5780": {
   "congress": 119,
   "introduced_date": "2026-11-19",
-  "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-  "latest_action_date": "2026-11-19",
+  "latest_action": "Passed Senate without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "5780",
   "origin_chamber": "Senate",
   "title": "A bill to designate the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the \"Officer Blake A. Reynolds Post Office Building\".",
@@ -209624,7 +209624,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to restore, reaffirm, and reconcile environmental justice and civil rights, and for other purposes.",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-19"
  },
  "119-s-5907": {
   "congress": 119,
@@ -210108,7 +210108,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to award a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit.",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-5947": {
   "congress": 119,
@@ -211285,7 +211285,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to prohibit targeted advertising by advertisers and advertising facilitators, and for other purposes.",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-6042": {
   "congress": 119,
@@ -211494,7 +211494,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to amend the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 and an Act to provide for reconciliation pursuant to title II of H. Con. Res. 14 (Public Law 119-21) to provide certain benefits to noncitizens, and for other purposes.",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-606": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/606?format=json",
@@ -211540,6 +211540,83 @@
   "type": "S",
   "update_date": "2026-12-18"
  },
+ "119-s-6063": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Veterans' Affairs.",
+  "latest_action_date": "2026-12-18",
+  "number": "6063",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend title 38, United States Code, to expand eligibility for care from the Department of Veterans Affairs to include members of the reserve components of the Armed Forces, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6064": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Veterans' Affairs.",
+  "latest_action_date": "2026-12-18",
+  "number": "6064",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend title 38, United States Code, to expand entitlement of veterans to care from the Department of Veterans Affairs and to guarantee health care benefits for veterans enrolled in the patient enrollment system of the Department, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6065": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "latest_action_date": "2026-12-18",
+  "number": "6065",
+  "origin_chamber": "Senate",
+  "title": "A bill to require the Secretary of Health and Human Services, acting through the Assistant Secretary for Strategic Preparedness and Response, to use advance market commitments and offtake agreements to support biotechnology, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6066": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
+  "latest_action_date": "2026-12-18",
+  "number": "6066",
+  "origin_chamber": "Senate",
+  "title": "A bill to require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6067": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Indian Affairs.",
+  "latest_action_date": "2026-12-18",
+  "number": "6067",
+  "origin_chamber": "Senate",
+  "title": "A bill to ensure progress toward the fulfillment by the Federal Government of its trust and treaty obligations to Native Americans and Tribal governments, to ensure funding for programs for Native Americans and Tribal governments, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6068": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "latest_action_date": "2026-12-18",
+  "number": "6068",
+  "origin_chamber": "Senate",
+  "title": "A bill to provide for the standardization and consistent review of patient experience data in the process for approval of new drugs, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6069": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Finance.",
+  "latest_action_date": "2026-12-18",
+  "number": "6069",
+  "origin_chamber": "Senate",
+  "title": "A bill to ban stock trading for certain senior Government officials, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
  "119-s-607": {
   "congress": 119,
   "introduced_date": "2025-02-18",
@@ -211551,6 +211628,116 @@
   "type": "S",
   "update_date": "2026-10-29"
  },
+ "119-s-6070": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+  "latest_action_date": "2026-12-18",
+  "number": "6070",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend title 28, United States Code, to limit terms of justices of the Supreme Court.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6071": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "latest_action_date": "2026-12-18",
+  "number": "6071",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend the Consumer Product Safety Act to direct the Consumer Product Safety Commission to establish consumer product safety standards for firearm locks, safes, and other similar secure storage devices, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6072": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "latest_action_date": "2026-12-18",
+  "number": "6072",
+  "origin_chamber": "Senate",
+  "title": "A bill to establish a competitive grant program to support out-of-school-time youth workforce readiness programs, providing employability skills development, career exploration, employment readiness training, mentoring, work-based learning, and workforce opportunities for eligible youth.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6073": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "latest_action_date": "2026-12-18",
+  "number": "6073",
+  "origin_chamber": "Senate",
+  "title": "A bill to award career pathways innovation grants to local educational agencies and consortia of local educational agencies, to provide technical assistance within the Office of Career, Technical, and Adult Education to administer the grants and support the local educational agencies with the preparation of grant applications and management of grant funds, to amend the Higher Education Act of 1965 to support community college and industry partnerships, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6074": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "latest_action_date": "2026-12-18",
+  "number": "6074",
+  "origin_chamber": "Senate",
+  "title": "A bill to provide grants to States, Indian Tribes, and Tribal organizations for activities to increase the availability of child care options and to support the child care workforce, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6075": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+  "latest_action_date": "2026-12-18",
+  "number": "6075",
+  "origin_chamber": "Senate",
+  "title": "A bill to reauthorize the Cybersecurity Act of 2015.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6076": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-18",
+  "number": "6076",
+  "origin_chamber": "Senate",
+  "title": "A bill to authorize the multiyear procurement of the Joint Direct Attack Munition (JDAM).",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6077": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-18",
+  "number": "6077",
+  "origin_chamber": "Senate",
+  "title": "A bill to require the Secretary of Defense to increase the limitation on the combined sum of purchase orders for technical assistance for public participation in defense environmental restoration activities, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6078": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+  "latest_action_date": "2026-12-18",
+  "number": "6078",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend title 39, United States Code, to provide that the United States Postal Service may provide certain basic financial services, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6079": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-18",
+  "number": "6079",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend title 10, United States Code, to require the provision of notice to certain entities regarding updates made to the public dashboard of the Department of Defense on remediation of perfluoroalkyl and polyfluoroalkyl substances, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
  "119-s-608": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/608?format=json",
   "congress": 119,
@@ -211561,6 +211748,72 @@
   "title": "IRS MATH Act of 2025",
   "type": "S",
   "update_date": "2026-03-31"
+ },
+ "119-s-6080": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_action_date": "2026-12-18",
+  "number": "6080",
+  "origin_chamber": "Senate",
+  "title": "A bill to require the Secretary of Defense to initiate certain removal actions with respect to perfluoroalkyl and polyfluoroalkyl substances, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6081": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "latest_action_date": "2026-12-18",
+  "number": "6081",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend the Federal Reserve Act to provide reforms to the Federal Reserve System, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6082": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Finance.",
+  "latest_action_date": "2026-12-18",
+  "number": "6082",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend the Internal Revenue Code of 1986 to expand and modify employer educational assistance programs, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6083": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Read twice and referred to the Committee on Environment and Public Works.",
+  "latest_action_date": "2026-12-18",
+  "number": "6083",
+  "origin_chamber": "Senate",
+  "title": "A bill to amend the Pittman-Robertson Wildlife Restoration Act to make supplemental funds available for management of fish and wildlife species of greatest conservation need as determined by State fish and wildlife agencies, and for other purposes.",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6084": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
+  "number": "6084",
+  "origin_chamber": "Senate",
+  "title": "Space Ready Let's Go Act",
+  "type": "S",
+  "update_date": "2026-12-19"
+ },
+ "119-s-6085": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
+  "number": "6085",
+  "origin_chamber": "Senate",
+  "title": "NDO Fairness Act",
+  "type": "S",
+  "update_date": "2026-12-19"
  },
  "119-s-609": {
   "congress": 119,
@@ -215388,7 +215641,7 @@
   "origin_chamber": "Senate",
   "title": "Credit for Caring Act of 2025",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-s-926": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/926?format=json",
@@ -216697,7 +216950,7 @@
   "origin_chamber": "Senate",
   "title": "A concurrent resolution expressing the sense of Congress that tax-exempt fraternal benefit societies have historically provided and continue to provide critical benefits to the people and communities of the United States.",
   "type": "SCONRES",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-19"
  },
  "119-sconres-7": {
   "api_url": "https://api.congress.gov/v3/bill/119/sconres/7?format=json",
@@ -219228,6 +219481,39 @@
   "title": "A resolution recognizing Sakada Day and commemorating the 120th anniversary of the arrival of the first Filipino plantation workers in Hawaii.",
   "type": "SRES",
   "update_date": "2026-12-18"
+ },
+ "119-sres-1004": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Referred to the Committee on Rules and Administration.",
+  "latest_action_date": "2026-12-18",
+  "number": "1004",
+  "origin_chamber": "Senate",
+  "title": "A resolution to provide for the approval of final regulations relating to Federal service labor-management relations that are applicable to the Senate and the employees of the Senate, and that were issued by the Office of Compliance, now known as the Office of Congressional Workplace Rights, on August 19, 1996, and for other purposes.",
+  "type": "SRES",
+  "update_date": "2026-12-19"
+ },
+ "119-sres-1005": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
+  "number": "1005",
+  "origin_chamber": "Senate",
+  "title": "A resolution commending and congratulating the Golden State Valkyries for winning the 2026 Women's National Basketball Association Finals.",
+  "type": "SRES",
+  "update_date": "2026-12-19"
+ },
+ "119-sres-1006": {
+  "congress": 119,
+  "introduced_date": "2026-12-18",
+  "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
+  "number": "1006",
+  "origin_chamber": "Senate",
+  "title": "A resolution congratulating Adams State University's men's and women's cross country teams for winning the 2026 National Collegiate Athletic Association Division II Cross Country Championships.",
+  "type": "SRES",
+  "update_date": "2026-12-19"
  },
  "119-sres-101": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/101?format=json",
@@ -229902,13 +230188,13 @@
  "119-sres-983": {
   "congress": 119,
   "introduced_date": "2026-12-03",
-  "latest_action": "Referred to the Committee on Armed Services. (text: CR S5979)",
-  "latest_action_date": "2026-12-03",
+  "latest_action": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
+  "latest_action_date": "2026-12-18",
   "number": "983",
   "origin_chamber": "Senate",
   "title": "A resolution remembering the December 6, 2019, terrorist attack at Naval Air Station Pensacola and commemorating those who lost their lives, and those who were injured, in the line of duty.",
   "type": "SRES",
-  "update_date": "2026-12-09"
+  "update_date": "2026-12-19"
  },
  "119-sres-984": {
   "congress": 119,
