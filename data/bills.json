@@ -88770,15 +88770,15 @@
   "update_date": "2026-12-16"
  },
  "119-hr-6522": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/6522?format=json",
   "congress": 119,
+  "introduced_date": "2025-12-09",
   "latest_action": "Referred to the Subcommittee on Health.",
   "latest_action_date": "2026-01-05",
   "number": "6522",
   "origin_chamber": "House",
   "title": "CARING for Our Veterans Health Act of 2025",
   "type": "HR",
-  "update_date": "2026-01-09"
+  "update_date": "2026-12-20"
  },
  "119-hr-6523": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6523?format=json",
@@ -90362,7 +90362,7 @@
   "origin_chamber": "House",
   "title": "U.S. Vets of the FAS Act",
   "type": "HR",
-  "update_date": "2026-12-04"
+  "update_date": "2026-12-20"
  },
  "119-hr-6653": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6653?format=json",
@@ -143913,15 +143913,15 @@
   "update_date": "2026-07-19"
  },
  "119-hres-5": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/5?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-03",
   "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
   "latest_action_date": "2025-01-03",
   "number": "5",
   "origin_chamber": "House",
   "title": "Adopting the Rules of the House of Representatives for the One Hundred Nineteenth Congress, and for other purposes.",
   "type": "HRES",
-  "update_date": "2026-09-29"
+  "update_date": "2026-12-20"
  },
  "119-hres-50": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/50?format=json",
