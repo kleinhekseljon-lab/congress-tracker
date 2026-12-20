@@ -22501,9 +22501,9 @@
   "latest_action_date": "2026-12-16",
   "number": "11515",
   "origin_chamber": "House",
-  "title": "To require monthly reports on the conduct of immigration officers be published and submitted to Congress.",
+  "title": "ICE and CBP Offices of Professional Responsibility Transparency Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-20"
  },
  "119-hr-11516": {
   "congress": 119,
@@ -22545,9 +22545,9 @@
   "latest_action_date": "2026-12-16",
   "number": "11519",
   "origin_chamber": "House",
-  "title": "To amend the Internal Revenue Code of 1986 to allow parents pursuing a higher education degree to take the tax credit for expenses for household and dependent care services.",
+  "title": "Tax Credit for Student Parents Act",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-20"
  },
  "119-hr-1152": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1152?format=json",
@@ -22578,9 +22578,9 @@
   "latest_action_date": "2026-12-16",
   "number": "11521",
   "origin_chamber": "House",
-  "title": "To amend the Internal Revenue Code of 1986 to include homeschool expenses as qualified elementary or secondary education expenses for purposes of the qualified elementary and secondary education scholarships credit.",
+  "title": "Alternative Education Opportunity Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-20"
  },
  "119-hr-11522": {
   "congress": 119,
@@ -43392,7 +43392,7 @@
   "origin_chamber": "House",
   "title": "PLAN for Broadband Act",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-20"
  },
  "119-hr-2806": {
   "congress": 119,
@@ -49860,7 +49860,7 @@
   "origin_chamber": "House",
   "title": "USCP Empowerment Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-20"
  },
  "119-hr-3335": {
   "congress": 119,
@@ -84928,7 +84928,7 @@
   "origin_chamber": "House",
   "title": "Chip EQUIP Act",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-20"
  },
  "119-hr-6208": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6208?format=json",
@@ -95004,7 +95004,7 @@
   "origin_chamber": "House",
   "title": "Making National Parks Safer Act",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-20"
  },
  "119-hr-7032": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7032?format=json",
@@ -97721,7 +97721,7 @@
   "origin_chamber": "House",
   "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-20"
  },
  "119-hr-7255": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7255?format=json",
@@ -110624,7 +110624,7 @@
   "origin_chamber": "House",
   "title": "Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-20"
  },
  "119-hr-8310": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8310?format=json",
@@ -111834,7 +111834,7 @@
   "origin_chamber": "House",
   "title": "Post-Disaster Protection Act",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-20"
  },
  "119-hr-841": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/841?format=json",
@@ -128620,7 +128620,7 @@
   "origin_chamber": "House",
   "title": "South Dakota Water Feasibility Studies Act",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-20"
  },
  "119-hr-9786": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9786?format=json",
@@ -151432,9 +151432,9 @@
   "latest_action_date": "2026-12-16",
   "number": "1116",
   "origin_chamber": "Senate",
-  "title": "Ensuring Veterans\u2019 Final Resting Place Act of 2025",
+  "title": "Ensuring Veterans\u2019 Final Resting Place Act of 2026",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-20"
  },
  "119-s-1117": {
   "congress": 119,
@@ -165954,7 +165954,7 @@
   "origin_chamber": "Senate",
   "title": "Veteran Burial Timeliness and Death Certificate Accountability Act",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-20"
  },
  "119-s-231": {
   "congress": 119,
@@ -166251,7 +166251,7 @@
   "origin_chamber": "Senate",
   "title": "Health Records Enhancement Act",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-20"
  },
  "119-s-2334": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2334?format=json",
@@ -218490,7 +218490,7 @@
   "origin_chamber": "Senate",
   "title": "A joint resolution providing for the appointment of Rachel Brand, James F. Dicke II, Hope Eccles, and Christine Udvar-Hazy, and the reappointment of Denise O'Leary and Franklin D. Raines, as citizen regents of the Board of Regents of the Smithsonian Institution.",
   "type": "SJRES",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-20"
  },
  "119-sjres-23": {
   "api_url": "https://api.congress.gov/v3/bill/119/sjres/23?format=json",
@@ -219469,7 +219469,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution congratulating the Oregon State University men's soccer team for winning its first National Collegiate Athletic Association Division I Men's Soccer National Championship.",
   "type": "SRES",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-20"
  },
  "119-sres-1003": {
   "congress": 119,
@@ -219480,7 +219480,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution recognizing Sakada Day and commemorating the 120th anniversary of the arrival of the first Filipino plantation workers in Hawaii.",
   "type": "SRES",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-20"
  },
  "119-sres-1004": {
   "congress": 119,
