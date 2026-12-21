@@ -19192,7 +19192,7 @@
   "origin_chamber": "House",
   "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
   "type": "HR",
-  "update_date": "2026-12-19"
+  "update_date": "2026-12-21"
  },
  "119-hr-11245": {
   "congress": 119,
@@ -19951,7 +19951,7 @@
   "origin_chamber": "House",
   "title": "Artificial Light At Night Act",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-21"
  },
  "119-hr-11307": {
   "congress": 119,
@@ -20105,7 +20105,7 @@
   "origin_chamber": "House",
   "title": "Get Toxic Substances Out of Schools Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-21"
  },
  "119-hr-1132": {
   "congress": 119,
@@ -20435,7 +20435,7 @@
   "origin_chamber": "House",
   "title": "D.C. Violent Crime Accountability Act",
   "type": "HR",
-  "update_date": "2026-12-19"
+  "update_date": "2026-12-21"
  },
  "119-hr-11347": {
   "congress": 119,
@@ -21634,7 +21634,7 @@
   "origin_chamber": "House",
   "title": "Keeping Guns from High-Risk Individuals Act",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-21"
  },
  "119-hr-11445": {
   "congress": 119,
@@ -114122,7 +114122,7 @@
   "origin_chamber": "House",
   "title": "Air Traffic Situational Awareness Enhancement Act",
   "type": "HR",
-  "update_date": "2026-12-20"
+  "update_date": "2026-12-21"
  },
  "119-hr-8598": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8598?format=json",
@@ -133342,15 +133342,15 @@
   "update_date": "2026-09-19"
  },
  "119-hres-1171": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/1171?format=json",
   "congress": 119,
+  "introduced_date": "2026-04-14",
   "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
   "latest_action_date": "2026-04-14",
   "number": "1171",
   "origin_chamber": "House",
   "title": "Supporting the designation of the week of April 20 through April 24, 2026, as \"National Home Visiting Week\".",
   "type": "HRES",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-21"
  },
  "119-hres-1172": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/1172?format=json",
@@ -134211,15 +134211,15 @@
   "update_date": "2026-11-23"
  },
  "119-hres-1242": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/1242?format=json",
   "congress": 119,
+  "introduced_date": "2026-04-30",
   "latest_action": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2026-04-30",
   "number": "1242",
   "origin_chamber": "House",
   "title": "Supporting the first Friday of May as \"National Space Day\" in recognition of the significant positive impact the aerospace community has and will continue to have on the United States of America.",
   "type": "HRES",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-21"
  },
  "119-hres-1243": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/1243?format=json",
@@ -143550,15 +143550,15 @@
   "update_date": "2026-07-19"
  },
  "119-hres-47": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/47?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-15",
   "latest_action": "Referred to the House Committee on Education and Workforce.",
   "latest_action_date": "2025-01-15",
   "number": "47",
   "origin_chamber": "House",
   "title": "Concerning the National Collegiate Athletic Association policy for eligibility in women's sports.",
   "type": "HRES",
-  "update_date": "2026-09-28"
+  "update_date": "2026-12-21"
  },
  "119-hres-470": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/470?format=json",
@@ -143759,15 +143759,15 @@
   "update_date": "2026-01-08"
  },
  "119-hres-487": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/487?format=json",
   "congress": 119,
+  "introduced_date": "2025-06-06",
   "latest_action": "Referred to the Committee on Education and Workforce, and in addition to the Committees on the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2025-06-06",
   "number": "487",
   "origin_chamber": "House",
   "title": "Expressing the sense of the House of Representatives that fatherhood is essential to the development of all children, and that the increased involvement of fathers in the home will lead to economic prosperity, educational excellence, and improved social mobility for children across all racial and ethnic groups.",
   "type": "HRES",
-  "update_date": "2025-07-21"
+  "update_date": "2026-12-21"
  },
  "119-hres-488": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/488?format=json",
@@ -179132,7 +179132,7 @@
   "origin_chamber": "Senate",
   "title": "SAFE Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-21"
  },
  "119-s-3395": {
   "congress": 119,
@@ -179176,7 +179176,7 @@
   "origin_chamber": "Senate",
   "title": "Stop Sextortion Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-21"
  },
  "119-s-3399": {
   "congress": 119,
@@ -195978,7 +195978,7 @@
  "119-s-4784": {
   "congress": 119,
   "introduced_date": "2026-06-15",
-  "latest_action": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+  "latest_action": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote.",
   "latest_action_date": "2026-12-20",
   "number": "4784",
   "origin_chamber": "Senate",
@@ -208656,7 +208656,7 @@
   "origin_chamber": "Senate",
   "title": "James T. Woods Community Safety Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-21"
  },
  "119-s-5824": {
   "congress": 119,
@@ -209371,7 +209371,7 @@
   "origin_chamber": "Senate",
   "title": "American Manufacturing Revitalization Exchange Program Act of 2026",
   "type": "S",
-  "update_date": "2026-12-15"
+  "update_date": "2026-12-21"
  },
  "119-s-5883": {
   "congress": 119,
@@ -209393,7 +209393,7 @@
   "origin_chamber": "Senate",
   "title": "Justice for Ukrainian Children Act",
   "type": "S",
-  "update_date": "2026-12-15"
+  "update_date": "2026-12-21"
  },
  "119-s-5885": {
   "congress": 119,
@@ -211054,7 +211054,7 @@
   "origin_chamber": "Senate",
   "title": "James T. Woods Act",
   "type": "S",
-  "update_date": "2026-12-19"
+  "update_date": "2026-12-21"
  },
  "119-s-602": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/602?format=json",
@@ -219546,7 +219546,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution designating November 17, 2026, as \"National Jackie the Bald Eagle Day\".",
   "type": "SRES",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-21"
  },
  "119-sres-1001": {
   "congress": 119,
@@ -220693,15 +220693,15 @@
   "update_date": "2026-08-10"
  },
  "119-sres-184": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/184?format=json",
   "congress": 119,
+  "introduced_date": "2025-04-29",
   "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2643; text: CR S2668-2669)",
   "latest_action_date": "2025-04-29",
   "number": "184",
   "origin_chamber": "Senate",
   "title": "A resolution expressing support for the designation of April 2025 as \"National Child Abuse Prevention Month\", and the goals and ideals of National Child Abuse Prevention Month.",
   "type": "SRES",
-  "update_date": "2026-05-18"
+  "update_date": "2026-12-21"
  },
  "119-sres-185": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/185?format=json",
@@ -221507,15 +221507,15 @@
   "update_date": "2026-08-10"
  },
  "119-sres-250": {
-  "api_url": "https://api.congress.gov/v3/bill/119/sres/250?format=json",
   "congress": 119,
+  "introduced_date": "2025-05-22",
   "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S3141; text: CR S3122-3123)",
   "latest_action_date": "2025-05-22",
   "number": "250",
   "origin_chamber": "Senate",
   "title": "A resolution recognizing National Foster Care Month as an opportunity to raise awareness about the challenges of children in the foster care system, and encouraging Congress to implement policies to improve the lives of children in the foster care system.",
   "type": "SRES",
-  "update_date": "2026-06-04"
+  "update_date": "2026-12-21"
  },
  "119-sres-251": {
   "api_url": "https://api.congress.gov/v3/bill/119/sres/251?format=json",
@@ -227719,7 +227719,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution recognizing the strategic importance of the Arctic region and supporting continued congressional engagement with Arctic allies and partners.",
   "type": "SRES",
-  "update_date": "2026-12-20"
+  "update_date": "2026-12-21"
  },
  "119-sres-764": {
   "congress": 119,
