@@ -25083,8 +25083,8 @@
   "agency_slugs": [
    "federal-communications-commission"
   ],
-  "comments_close_on": "2027-03-22",
-  "effective_on": "2027-02-19",
+  "comments_close_on": "2027-02-19",
+  "effective_on": null,
   "published": "2026-12-21",
   "significant": false,
   "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
@@ -25099,8 +25099,8 @@
   "agency_slugs": [
    "federal-communications-commission"
   ],
-  "comments_close_on": "2027-02-19",
-  "effective_on": "2027-01-20",
+  "comments_close_on": "2027-01-20",
+  "effective_on": null,
   "published": "2026-12-21",
   "significant": false,
   "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
