@@ -24607,7 +24607,7 @@
    "transportation-department",
    "federal-aviation-administration"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-02-01",
   "effective_on": "2026-12-23",
   "published": "2026-12-18",
   "significant": false,
@@ -24907,7 +24907,7 @@
    "treasury-department",
    "internal-revenue-service"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-01-19",
   "effective_on": null,
   "published": "2026-12-18",
   "significant": false,
@@ -25152,7 +25152,7 @@
    "energy-department"
   ],
   "comments_close_on": null,
-  "effective_on": "2025-05-16",
+  "effective_on": "2027-06-21",
   "published": "2026-12-22",
   "significant": false,
   "title": "Rescinding Regulations Related to Nondiscrimination in Federally Assisted Programs or Activities (General Provisions)",
@@ -25168,7 +25168,7 @@
    "energy-department"
   ],
   "comments_close_on": null,
-  "effective_on": "2025-05-16",
+  "effective_on": "2027-06-21",
   "published": "2026-12-22",
   "significant": false,
   "title": "Rescinding Regulations Related to Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance",
@@ -25184,7 +25184,7 @@
    "energy-department"
   ],
   "comments_close_on": null,
-  "effective_on": "2025-05-16",
+  "effective_on": "2027-06-21",
   "published": "2026-12-22",
   "significant": true,
   "title": "Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
@@ -25200,7 +25200,7 @@
    "energy-department"
   ],
   "comments_close_on": null,
-  "effective_on": "2025-05-16",
+  "effective_on": "2027-06-21",
   "published": "2026-12-22",
   "significant": false,
   "title": "Rescinding New Construction Requirements Related to Nondiscrimination in Federally Assisted Programs or Activities",
@@ -25431,7 +25431,7 @@
    "commerce-department",
    "national-oceanic-and-atmospheric-administration"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-01-06",
   "effective_on": "2027-01-01",
   "published": "2026-12-22",
   "significant": false,
@@ -25467,7 +25467,7 @@
    "health-and-human-services-department",
    "food-and-drug-administration"
   ],
-  "comments_close_on": "2027-01-21",
+  "comments_close_on": null,
   "effective_on": "2027-02-22",
   "published": "2026-12-22",
   "significant": false,
@@ -25521,7 +25521,7 @@
    "commerce-department",
    "national-oceanic-and-atmospheric-administration"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-01-06",
   "effective_on": "2027-01-01",
   "published": "2026-12-22",
   "significant": false,
@@ -25540,7 +25540,7 @@
    "industry-and-security-bureau"
   ],
   "comments_close_on": null,
-  "effective_on": "2027-01-05",
+  "effective_on": "2027-01-21",
   "published": "2026-12-22",
   "significant": false,
   "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
