@@ -8613,15 +8613,15 @@
   "update_date": "2026-10-02"
  },
  "119-hr-10378": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/10378?format=json",
   "congress": 119,
+  "introduced_date": "2026-09-15",
   "latest_action": "Referred to the House Committee on the Judiciary.",
   "latest_action_date": "2026-09-15",
   "number": "10378",
   "origin_chamber": "House",
   "title": "Problem Solvers TRUST Act",
   "type": "HR",
-  "update_date": "2026-09-22"
+  "update_date": "2026-12-24"
  },
  "119-hr-10379": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/10379?format=json",
@@ -118753,7 +118753,7 @@
   "origin_chamber": "House",
   "title": "To designate the facility of the United States Postal Service located at 86\u2013014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
   "type": "HR",
-  "update_date": "2026-12-23"
+  "update_date": "2026-12-24"
  },
  "119-hr-8946": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8946?format=json",
@@ -122152,7 +122152,7 @@
   "origin_chamber": "House",
   "title": "Drain the Swamp Act",
   "type": "HR",
-  "update_date": "2026-12-22"
+  "update_date": "2026-12-24"
  },
  "119-hr-9223": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9223?format=json",
@@ -205169,7 +205169,7 @@
   "origin_chamber": "Senate",
   "title": "Safe and Fair Elections Act of 2026",
   "type": "S",
-  "update_date": "2026-12-23"
+  "update_date": "2026-12-24"
  },
  "119-s-5506": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5506?format=json",
@@ -215311,7 +215311,7 @@
   "origin_chamber": "Senate",
   "title": "Hershel \u2018Woody' Williams National Medal of Honor Monument Location Act",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-24"
  },
  "119-s-859": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/859?format=json",

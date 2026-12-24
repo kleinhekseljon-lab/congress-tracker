@@ -25787,6 +25787,24 @@
   "type": "Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26197/procedures-for-chemical-risk-evaluation-under-the-toxic-substances-control-act-tsca"
  },
+ "2026-26198": {
+  "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain Airbus Helicopters Model H160-B helicopters. This AD was prompted by a report of a deviation from the helicopter's flight path, specifically an unintended loss of height, during flight tests. This AD requires revising the existing rotorcraft flight manual (RFM) for the helicopter to incorporate a pilot limitation requiring manual (hands- on) flying when using the assisted takeoff mode in one-engine inoperative (OEI) conditions after the takeoff decision point (TDP). The FAA is issuing this AD to address the unsafe condition on these products.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-12",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Airworthiness Directives; Airbus Helicopters",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26198/airworthiness-directives-airbus-helicopters"
+ },
  "2026-26199": {
   "abstract": "The Department of Health and Human Services, Administration for Children and Families further amends the Native American Programs Act regulations to streamline the part.",
   "agencies": [
@@ -26042,6 +26060,312 @@
   "title": "Airworthiness Directives; ATR-GIE Avions de Transport R\u00e9gional Airplanes",
   "type": "Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26231/airworthiness-directives-atr-gie-avions-de-transport-rgional-airplanes"
+ },
+ "2026-26287": {
+  "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain The Boeing Company Model 757-200 series airplanes. This AD was prompted by reported crack findings on airplanes with scimitar blended winglets. This AD requires a maintenance records check for existing repairs, inspections of the outboard lower wing skin for cracks, and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-12",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Airworthiness Directives; The Boeing Company Airplanes",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes"
+ },
+ "2026-26288": {
+  "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is approving the regional haze State implementation plan (SIP) revision submitted by the State of Oklahoma on August 9, 2022 (Oklahoma's 2022 SIP submission), to satisfy applicable requirements under the CAA and the EPA's Regional Haze Rule (RHR) for the program's second implementation (planning) period. Oklahoma's SIP submission addresses the requirement that States must periodically revise their long-term strategies for making reasonable progress towards the national goal of preventing any future, and remedying any existing, anthropogenic impairment of visibility, including regional haze, in mandatory Class I Federal areas. The SIP submission also addresses other applicable requirements for the second implementation period of the regional haze program. The EPA is taking this action pursuant to the CAA.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-27",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Approval and Promulgation of Air Quality Implementation Plans; Oklahoma; Regional Haze State Implementation Plan for the Second Implementation Period",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26288/approval-and-promulgation-of-air-quality-implementation-plans-oklahoma-regional-haze-state"
+ },
+ "2026-26289": {
+  "abstract": "The Environmental Protection Agency (EPA) is approving both a redesignation request and State implementation plan (SIP) revision submitted on September 19, 2025, by the Pennsylvania Department of Environmental Protection (PADEP). PADEP requested that the EPA redesignate the Warren, Pennsylvania nonattainment area to attainment for the 2010 1-hour primary sulfur dioxide (SO<INF>2</INF>) national ambient air quality standard (NAAQS), while the SIP revision included PADEP's maintenance plan for the 2010 1-hour primary SO<INF>2</INF> standard for the Warren Area. Furthermore, Pennsylvania requested that the EPA correct source-specific requirements for United Refining Company within the Pennsylvania SIP that were previously included in error. The EPA is approving this redesignation of the Warren Area from nonattainment to attainment for the 2010 SO<INF>2</INF> NAAQS and the revisions to the Pennsylvania SIP in accordance with the requirements of the Clean Air Act (CAA).",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-27",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Air Plan Approval; Pennsylvania; Redesignation of the Warren County Nonattainment Area to Attainment and Approval of the Area's Maintenance Plan for the 2010 1-Hour Primary Sulfur Dioxide National Ambient Air Quality Standard",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26289/air-plan-approval-pennsylvania-redesignation-of-the-warren-county-nonattainment-area-to-attainment"
+ },
+ "2026-26292": {
+  "abstract": "The Environmental Protection Agency (EPA) is providing notice of and is codifying approval of the negative declaration submitted by the Maryland Department of the Environment (MDE) on April 17, 2026. The negative declaration submitted by MDE certifies that there are no existing other solid waste incinerators (OSWI) subject to the Clean Air Act (CAA) within the jurisdiction of Maryland.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-27",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Maryland; Negative Declaration for Existing Other Solid Waste Incinerators",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26292/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants"
+ },
+ "2026-26293": {
+  "abstract": "The Environmental Protection Agency (EPA) is providing notice of and is codifying approval of the negative declaration submitted by the District of Columbia Department of Energy and Environment (DCDOEE) on May 21, 2026. The negative declaration submitted by DCDOEE certifies that there are no existing other solid waste incinerators (OSWI) subject to the Clean Air Act (CAA) within the jurisdiction of the District of Columbia.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-27",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; District of Columbia; Negative Declaration for Existing Other Solid Waste Incinerators",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26293/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants"
+ },
+ "2026-26294": {
+  "abstract": "OSHA is proposing to add an additional controlled negative pressure (CNP) REDON quantitative fit testing protocol to its Respiratory Protection standard (29 CFR 1910.134). Employers in the general industry, maritime industry, and construction industry would be able to use this new protocol. The proposed protocol is a variation of the existing OSHA-accepted CNP REDON protocol. The proposed protocol modifies the existing CNP REDON protocol by eliminating the 30 second wait periods before the first two test exercises (facing forward and bending over), reducing the test duration by one minute. The proposed protocol would additionally make the second redonning of the respirator optional, potentially further reducing the test duration by the time required to perform the second redonning. Although OSHA is proposing the second redonning step as optional, OSHA is also considering retaining the second redonning step as a required exercise in any final protocol. If approved, the shortened REDON protocol would be an alternative to the existing quantitative fit testing protocols already listed in Part I.C of Appendix A of the Respiratory Protection standard. The agency requests comment on all aspects of the proposed rule.",
+  "agencies": [
+   "Labor Department",
+   "Occupational Safety and Health Administration"
+  ],
+  "agency_slugs": [
+   "labor-department",
+   "occupational-safety-and-health-administration"
+  ],
+  "comments_close_on": "2027-02-26",
+  "effective_on": null,
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard"
+ },
+ "2026-26297": {
+  "abstract": "NMFS approves and implements the 2027 Atlantic herring specifications and approves and projects the 2028-2031 specifications, including river herring and shad catch caps, as recommended by the New England Fishery Management Council. This action is necessary to respond to updated scientific information from the 2026 management track stock assessment and to achieve the goals and objectives of the Atlantic Herring Fishery Management Plan, including preventing overfishing, helping rebuild an overfished stock, and achieving optimum yield on a continuing basis, consistent with the best scientific information available.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": "2027-01-12",
+  "effective_on": "2026-12-28",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Magnuson-Stevens Act Provisions; Fisheries of the Northeastern United States; 2027-2031 Atlantic Herring Fishery Specifications",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26297/magnuson-stevens-act-provisions-fisheries-of-the-northeastern-united-states-2027-2031-atlantic"
+ },
+ "2026-26312": {
+  "abstract": "This document corrects the contact information to a proposed rule published in the Federal Register of December 1, 2026, regarding Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": null,
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement; Correction",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26312/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management"
+ },
+ "2026-26317": {
+  "abstract": "In this document, the Federal Communications Commission (Commission) revises its Schedule of Application Fees to adjust for increases in the Consumer Price Index (CPI).",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-27",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Schedule of Application Fees",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26317/schedule-of-application-fees"
+ },
+ "2026-26323": {
+  "abstract": "The Environmental Protection Agency (EPA or the Agency) is approving the Alabama coal combustion residuals (CCR) permit program under the Resource Conservation and Recovery Act (RCRA). After reviewing the CCR permit program application submitted by the Alabama Department of Environmental Management (ADEM), EPA has determined that Alabama's partial CCR permit program meets the standard for approval under RCRA. Alabama's CCR permit program will operate in lieu of the Federal CCR program with the exception of the specific provisions noted below.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-27",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Alabama: Approval of State Coal Combustion Residuals Permit Program",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26323/alabama-approval-of-state-coal-combustion-residuals-permit-program"
+ },
+ "2026-26331": {
+  "abstract": "In this document, the Federal Communications Commission (Commission or FCC) adopts rules to strengthen the integrity and security of its equipment authorization program by limiting recognition of FCC-accredited test laboratories, telecommunications certification bodies (TCBs), and laboratory accreditation bodies to entities located in the United States or in economies with reciprocal agreements with the United States. The Commission finds that growing reliance on testing conducted in non-reciprocal economies raises concerns regarding oversight, accountability, national security, intellectual property protection, and supply chain resilience. The Commission also adopts a transition period ending December 1, 2028, for affected test laboratories. The transition is intended to allow manufacturers to qualify alternative laboratories and eligible laboratories to expand capacity. Equipment authorizations granted before the transition date will remain valid.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-02-26",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
+ },
+ "2026-26338": {
+  "abstract": "By this final rule, NMFS removes an outdated regulatory requirement that commercial and recreational fishermen have a descending device or a venting tool on the vessel and ready for use when fishing for federally managed reef fish species in the Gulf of America (Gulf) exclusive economic zone. That regulatory requirement expired January 14, 2026, and thus is no longer in effect. This final rule is necessary to ensure that the regulations remain accurate and up to date and to minimize the risk of public confusion. This final rule does not alter any substantive requirement or restriction currently in effect.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-28",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Reef Fish Fishery of the Gulf of America; Removing Outdated Regulatory Requirements Regarding Descending Devices and Venting Tools",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26338/reef-fish-fishery-of-the-gulf-of-america-removing-outdated-regulatory-requirements-regarding"
+ },
+ "2026-26340": {
+  "abstract": "PHMSA is amending the Hazardous Materials Regulations (HMR) to maintain alignment with the latest international standards. These amendments update certain proper shipping names, hazard classes, packing groups, special provisions, packaging authorizations, air transport quantity limitations, and vessel stowage requirements. PHMSA is also withdrawing the related Notice of Enforcement Policy Regarding International Standards because this final rule makes the document unnecessary.",
+  "agencies": [
+   "Transportation Department",
+   "Pipeline and Hazardous Materials Safety Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "pipeline-and-hazardous-materials-safety-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-27",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Hazardous Materials: Harmonization With International Standards",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards"
+ },
+ "2026-26346": {
+  "abstract": "NMFS announces 2027 specifications for the Atlantic mackerel, chub mackerel, Illex squid, summer flounder, scup, black sea bass, bluefish, and golden tilefish fisheries. The implementing regulations for each fishery management plan require us to publish specifications for the upcoming fishing year. This action confirms previously published specifications for each species. The specifications are intended to establish allowable harvest levels at the start of the 2027 fishing year that will prevent overfishing, consistent with the most recent scientific information.",
+  "agencies": [
+   "Commerce Department",
+   "National Oceanic and Atmospheric Administration"
+  ],
+  "agency_slugs": [
+   "commerce-department",
+   "national-oceanic-and-atmospheric-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-01",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Fisheries of the Northeastern United States; 2027 Mid-Atlantic Joint Specifications Confirmation",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26346/fisheries-of-the-northeastern-united-states-2027-mid-atlantic-joint-specifications-confirmation"
+ },
+ "2026-26347": {
+  "abstract": "This action corrects a final rule published by the FAA in the Federal Register on October 6, 2026, establishing Class E airspace at OSF St Francis Medical Center Heliport, Peoria, IL. Specifically, this action corrects an inaccurate statement in the preamble made by the FAA in response to comments.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-10-06",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Establishment of Class E Airspace; Peoria, IL",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26347/establishment-of-class-e-airspace-peoria-il"
+ },
+ "2026-26356": {
+  "abstract": "FHWA withdraws its January 30, 2024 notice of proposed rulemaking (NPRM), which proposed to revise FHWA's regulations governing the procurement, management, and administration of engineering- and design-related services on FHWA-funded projects. FHWA will reflect this withdrawal in the next Unified Agenda of Regulatory and Deregulatory Actions (Unified Agenda).",
+  "agencies": [
+   "Transportation Department",
+   "Federal Highway Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-highway-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": null,
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Procurement, Management, and Administration of Engineering and Design Related Services; Withdrawal",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26356/procurement-management-and-administration-of-engineering-and-design-related-services-withdrawal"
+ },
+ "2026-26357": {
+  "abstract": "The Federal Communications Commission is correcting a proposed rule document that was published in the Federal Register on December 21, 2026. The document contained errors in the DATES section, as detailed below.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-28",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz) FNPRM; Correction",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26357/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz-fnprm-correction"
+ },
+ "2026-26380": {
+  "abstract": "In this document, the Federal Communications Commission (FCC or Commission) adopted a Fourth Notice of Proposed Rulemaking that seeks comment on a proposed framework to deauthorize unlicensed part 15 operations in the correctional facility context and on mechanisms to authorize the deployment of jamming solutions on unlicensed spectrum. To further develop the record, the Commission also seeks comment on application of jamming solutions to satellite communications. Finally, the Commission seeks comment on potential adjustments to wireless provider networks to provide additional safeguards for the implementation of jamming solutions, possible additional solutions provider compliance or monitoring obligations to protect authorized users, including public safety users, as well as an approach whereby the Commission would establish \"quiet zones\" in and around certain correctional facilities.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": "2027-03-29",
+  "effective_on": "2027-02-26",
+  "published": "2026-12-28",
+  "significant": false,
+  "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional"
  },
  "C1-2026-10036": {
   "abstract": "",
