@@ -2934,7 +2934,7 @@
   "origin_chamber": "House",
   "title": "Proposing an amendment to the Constitution of the United States giving Congress power to regulate campaign contributions for Federal elections.",
   "type": "HJRES",
-  "update_date": "2026-11-12"
+  "update_date": "2026-12-25"
  },
  "119-hjres-222": {
   "congress": 119,
@@ -8087,8 +8087,8 @@
  "119-hr-10334": {
   "congress": 119,
   "introduced_date": "2026-09-10",
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.",
-  "latest_action_date": "2026-09-16",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 828.",
+  "latest_action_date": "2026-12-24",
   "number": "10334",
   "origin_chamber": "House",
   "title": "EFIN Verification Act of 2026",
@@ -8962,7 +8962,7 @@
   "origin_chamber": "House",
   "title": "Kylie\u2019s Voices for Childhood Cancer Act",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-25"
  },
  "119-hr-10406": {
   "congress": 119,
@@ -10285,15 +10285,15 @@
   "update_date": "2026-10-16"
  },
  "119-hr-10514": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/10514?format=json",
   "congress": 119,
+  "introduced_date": "2026-09-21",
   "latest_action": "Referred to the House Committee on Transportation and Infrastructure.",
   "latest_action_date": "2026-09-21",
   "number": "10514",
   "origin_chamber": "House",
   "title": "Disaster Relief Fairness Act of 2026",
   "type": "HR",
-  "update_date": "2026-10-05"
+  "update_date": "2026-12-25"
  },
  "119-hr-10515": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/10515?format=json",
@@ -13417,7 +13417,7 @@
   "origin_chamber": "House",
   "title": "340B Rebate Model Delay Act",
   "type": "HR",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-25"
  },
  "119-hr-10771": {
   "congress": 119,
@@ -22239,7 +22239,7 @@
   "origin_chamber": "House",
   "title": "Buy Green Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-22"
+  "update_date": "2026-12-25"
  },
  "119-hr-11494": {
   "congress": 119,
@@ -23693,6 +23693,94 @@
   "type": "HR",
   "update_date": "2026-12-22"
  },
+ "119-hr-11612": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Veterans' Affairs.",
+  "latest_action_date": "2026-12-24",
+  "number": "11612",
+  "origin_chamber": "House",
+  "title": "To direct the Secretary of Veterans Affairs to establish and maintain national, evidence-based clinical standards for testosterone therapy for veterans who are women, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
+ "119-hr-11613": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Ways and Means.",
+  "latest_action_date": "2026-12-24",
+  "number": "11613",
+  "origin_chamber": "House",
+  "title": "To amend the Internal Revenue Code of 1986 to impose an additional 1,000 percent excise tax on the sale of large capacity ammunition feeding devices and semiautomatic assault weapons, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
+ "119-hr-11614": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Energy and Commerce.",
+  "latest_action_date": "2026-12-24",
+  "number": "11614",
+  "origin_chamber": "House",
+  "title": "To direct the Secretary of Health and Human Services, for the purpose of addressing public health crises, to require the manufacturers of covered products to develop, maintain, and update a plan to mitigate the effects of such products on public health, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
+ "119-hr-11615": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Education and Workforce.",
+  "latest_action_date": "2026-12-24",
+  "number": "11615",
+  "origin_chamber": "House",
+  "title": "To support the behavioral needs of students and youth, invest in the school-based behavioral health workforce, and ensure access to mental health and substance use disorder benefits.",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
+ "119-hr-11616": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Energy and Commerce.",
+  "latest_action_date": "2026-12-24",
+  "number": "11616",
+  "origin_chamber": "House",
+  "title": "Drive Down Your Bill Act",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
+ "119-hr-11617": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Transportation and Infrastructure.",
+  "latest_action_date": "2026-12-24",
+  "number": "11617",
+  "origin_chamber": "House",
+  "title": "Mandatory Groundstop Transparency Act",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
+ "119-hr-11618": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on the Judiciary.",
+  "latest_action_date": "2026-12-24",
+  "number": "11618",
+  "origin_chamber": "House",
+  "title": "PLATE Act",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
+ "119-hr-11619": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Financial Services.",
+  "latest_action_date": "2026-12-24",
+  "number": "11619",
+  "origin_chamber": "House",
+  "title": "PAID Act",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
  "119-hr-1162": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1162?format=json",
   "congress": 119,
@@ -23703,6 +23791,50 @@
   "title": "Medicaid Primary Care Improvement Act",
   "type": "HR",
   "update_date": "2026-01-21"
+ },
+ "119-hr-11620": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Ways and Means.",
+  "latest_action_date": "2026-12-24",
+  "number": "11620",
+  "origin_chamber": "House",
+  "title": "To amend the Internal Revenue Code of 1986 to provide an above-the-line deduction for flood insurance premiums.",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
+ "119-hr-11621": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Natural Resources.",
+  "latest_action_date": "2026-12-24",
+  "number": "11621",
+  "origin_chamber": "House",
+  "title": "To amend the National Environmental Policy Act of 1969 and the Bipartisan American Affordability and Jobs Act of 2026 to ensure that immigration detention, processing, and housing facilities are subject to environmental review, to prohibit the use of categorical exclusions for such facilities, to preserve judicial review of Federal authorizations relating to such facilities, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
+ "119-hr-11622": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Permanent Select Committee on Intelligence.",
+  "latest_action_date": "2026-12-24",
+  "number": "11622",
+  "origin_chamber": "House",
+  "title": "Identifying Vulnerabilities in Surveillance Technologies Act",
+  "type": "HR",
+  "update_date": "2026-12-25"
+ },
+ "119-hr-11623": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Veterans' Affairs.",
+  "latest_action_date": "2026-12-24",
+  "number": "11623",
+  "origin_chamber": "House",
+  "title": "To direct the Secretary of Veterans Affairs to establish a pilot program to provide appropriate emergency backup power equipment to certain veterans, and for other purposes.",
+  "type": "HR",
+  "update_date": "2026-12-25"
  },
  "119-hr-1163": {
   "congress": 119,
@@ -34658,7 +34790,7 @@
   "origin_chamber": "House",
   "title": "To prohibit the issuance of licenses for the exportation of certain defense articles to the United Arab Emirates, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-11-12"
+  "update_date": "2026-12-25"
  },
  "119-hr-206": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/206?format=json",
@@ -48149,13 +48281,13 @@
  "119-hr-3164": {
   "congress": 119,
   "introduced_date": "2025-05-01",
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by Voice Vote.",
-  "latest_action_date": "2026-05-21",
+  "latest_action": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-952, Part I.",
+  "latest_action_date": "2026-12-24",
   "number": "3164",
   "origin_chamber": "House",
   "title": "Ensuring Community Access to Pharmacist Services Act",
   "type": "HR",
-  "update_date": "2026-12-22"
+  "update_date": "2026-12-25"
  },
  "119-hr-3165": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3165?format=json",
@@ -65931,7 +66063,7 @@
   "origin_chamber": "House",
   "title": "To amend title 18, United States Code, to include rioting in the definition of racketeering activity.",
   "type": "HR",
-  "update_date": "2026-12-15"
+  "update_date": "2026-12-25"
  },
  "119-hr-4621": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4621?format=json",
@@ -70466,15 +70598,15 @@
   "update_date": "2025-12-03"
  },
  "119-hr-4993": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4993?format=json",
   "congress": 119,
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 41 - 0.",
-  "latest_action_date": "2025-12-10",
+  "introduced_date": "2025-08-19",
+  "latest_action": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-950, Part I.",
+  "latest_action_date": "2026-12-24",
   "number": "4993",
   "origin_chamber": "House",
   "title": "Joe Fiandra Access to Home Infusion Act of 2025",
   "type": "HR",
-  "update_date": "2026-07-29"
+  "update_date": "2026-12-25"
  },
  "119-hr-4994": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4994?format=json",
@@ -74910,15 +75042,15 @@
   "update_date": "2026-12-09"
  },
  "119-hr-5356": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/5356?format=json",
   "congress": 119,
+  "introduced_date": "2025-09-15",
   "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, Transportation and Infrastructure, Financial Services, Education and Workforce, Natural Resources, and the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2025-09-15",
   "number": "5356",
   "origin_chamber": "House",
   "title": "National Infrastructure Bank Act of 2025",
   "type": "HR",
-  "update_date": "2026-09-25"
+  "update_date": "2026-12-25"
  },
  "119-hr-5357": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5357?format=json",
@@ -105674,7 +105806,7 @@
   "origin_chamber": "House",
   "title": "POINTS Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-25"
  },
  "119-hr-7876": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7876?format=json",
@@ -115233,7 +115365,7 @@
   "origin_chamber": "House",
   "title": "Campus Lifeline Act of 2026",
   "type": "HR",
-  "update_date": "2026-10-23"
+  "update_date": "2026-12-25"
  },
  "119-hr-8658": {
   "congress": 119,
@@ -117887,15 +118019,15 @@
   "update_date": "2026-09-19"
  },
  "119-hr-8875": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/8875?format=json",
   "congress": 119,
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 28 - 13.",
-  "latest_action_date": "2026-05-21",
+  "introduced_date": "2026-05-19",
+  "latest_action": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-951, Part I.",
+  "latest_action_date": "2026-12-24",
   "number": "8875",
   "origin_chamber": "House",
   "title": "Improving Home Dialysis Act of 2026",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-25"
  },
  "119-hr-8876": {
   "congress": 119,
@@ -129558,37 +129690,37 @@
   "update_date": "2026-09-01"
  },
  "119-hr-9831": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9831?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-22",
   "latest_action": "Referred to the House Committee on Energy and Commerce.",
   "latest_action_date": "2026-07-22",
   "number": "9831",
   "origin_chamber": "House",
   "title": "Medicaid Dental Benefit Act of 2026",
   "type": "HR",
-  "update_date": "2026-09-03"
+  "update_date": "2026-12-25"
  },
  "119-hr-9832": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9832?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-22",
   "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latest_action_date": "2026-07-22",
   "number": "9832",
   "origin_chamber": "House",
   "title": "Medicare Dental Benefit Act of 2026",
   "type": "HR",
-  "update_date": "2026-10-05"
+  "update_date": "2026-12-25"
  },
  "119-hr-9833": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9833?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-22",
   "latest_action": "Referred to the House Committee on Energy and Commerce.",
   "latest_action_date": "2026-07-22",
   "number": "9833",
   "origin_chamber": "House",
   "title": "Ensuring Kids Have Access to Medically Necessary Dental Care Act",
   "type": "HR",
-  "update_date": "2026-09-03"
+  "update_date": "2026-12-25"
  },
  "119-hr-9834": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9834?format=json",
@@ -130493,15 +130625,15 @@
   "update_date": "2026-08-06"
  },
  "119-hr-9908": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9908?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-23",
   "latest_action": "Referred to the House Committee on Energy and Commerce.",
   "latest_action_date": "2026-07-23",
   "number": "9908",
   "origin_chamber": "House",
   "title": "Rural Hospital Cybersecurity Enhancement Act",
   "type": "HR",
-  "update_date": "2026-08-10"
+  "update_date": "2026-12-25"
  },
  "119-hr-9909": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9909?format=json",
@@ -140314,6 +140446,17 @@
   "title": "Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States.",
   "type": "HRES",
   "update_date": "2026-12-23"
+ },
+ "119-hres-1711": {
+  "congress": 119,
+  "introduced_date": "2026-12-24",
+  "latest_action": "Referred to the House Committee on Foreign Affairs.",
+  "latest_action_date": "2026-12-24",
+  "number": "1711",
+  "origin_chamber": "House",
+  "title": "Original Resolution urging the President of the United States and the United Nations to give peace a chance by recognizing the Palestinian nation's right to exist as a sovereign nation-state, with borders to be negotiated, and to support Palestine's admission to the United Nations as a full member state with voting rights.",
+  "type": "HRES",
+  "update_date": "2026-12-25"
  },
  "119-hres-172": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/172?format=json",
