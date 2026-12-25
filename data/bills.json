@@ -131604,15 +131604,15 @@
   "update_date": "2026-12-08"
  },
  "119-hres-1": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hres/1?format=json",
   "congress": 119,
+  "introduced_date": "2025-01-03",
   "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
   "latest_action_date": "2025-01-03",
   "number": "1",
   "origin_chamber": "House",
   "title": "Electing officers of the House of Representatives.",
   "type": "HRES",
-  "update_date": "2026-09-29"
+  "update_date": "2026-12-25"
  },
  "119-hres-10": {
   "api_url": "https://api.congress.gov/v3/bill/119/hres/10?format=json",
