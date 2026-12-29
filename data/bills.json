@@ -22160,9 +22160,9 @@
   "latest_action_date": "2026-12-16",
   "number": "11487",
   "origin_chamber": "House",
-  "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+  "title": "SAFE GRID Act",
   "type": "HR",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-29"
  },
  "119-hr-11488": {
   "congress": 119,
@@ -23835,6 +23835,17 @@
   "title": "To direct the Secretary of Veterans Affairs to establish a pilot program to provide appropriate emergency backup power equipment to certain veterans, and for other purposes.",
   "type": "HR",
   "update_date": "2026-12-25"
+ },
+ "119-hr-11624": {
+  "congress": 119,
+  "introduced_date": "2026-12-28",
+  "latest_action": "Referred to the House Committee on Transportation and Infrastructure.",
+  "latest_action_date": "2026-12-28",
+  "number": "11624",
+  "origin_chamber": "House",
+  "title": "To amend title 49, United States Code, to make improvements to operations at Ronald Reagan Washington National Airport.",
+  "type": "HR",
+  "update_date": "2026-12-29"
  },
  "119-hr-1163": {
   "congress": 119,
@@ -28624,13 +28635,13 @@
  "119-hr-1555": {
   "congress": 119,
   "introduced_date": "2025-02-25",
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 21 - 16.",
-  "latest_action_date": "2026-09-15",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 832.",
+  "latest_action_date": "2026-12-28",
   "number": "1555",
   "origin_chamber": "House",
   "title": "Bureau of Land Management Mineral Spacing Act",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-29"
  },
  "119-hr-1556": {
   "congress": 119,
@@ -31737,13 +31748,13 @@
  "119-hr-181": {
   "congress": 119,
   "introduced_date": "2025-01-03",
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 21 - 17.",
-  "latest_action_date": "2026-09-15",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 830.",
+  "latest_action_date": "2026-12-28",
   "number": "181",
   "origin_chamber": "House",
   "title": "To amend the Endangered Species Act of 1973 to provide that artificially propagated animals shall be treated the same under that Act as naturally propagated animals, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-11-25"
+  "update_date": "2026-12-29"
  },
  "119-hr-1810": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1810?format=json",
@@ -35120,7 +35131,7 @@
   "origin_chamber": "House",
   "title": "Rights for the TSA Workforce Act",
   "type": "HR",
-  "update_date": "2026-11-18"
+  "update_date": "2026-12-29"
  },
  "119-hr-2087": {
   "congress": 119,
@@ -37853,13 +37864,13 @@
  "119-hr-231": {
   "congress": 119,
   "introduced_date": "2025-01-07",
-  "latest_action": "Ordered to be Reported (Amended) by Unanimous Consent.",
-  "latest_action_date": "2025-02-12",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 831.",
+  "latest_action_date": "2026-12-28",
   "number": "231",
   "origin_chamber": "House",
   "title": "Colorado River Basin System Conservation Extension Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-10"
+  "update_date": "2026-12-29"
  },
  "119-hr-2310": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2310?format=json",
@@ -43810,7 +43821,7 @@
   "origin_chamber": "House",
   "title": "Closing the Bump Stock Loophole Act of 2025",
   "type": "HR",
-  "update_date": "2026-10-30"
+  "update_date": "2026-12-29"
  },
  "119-hr-28": {
   "congress": 119,
@@ -53022,13 +53033,13 @@
  "119-hr-3553": {
   "congress": 119,
   "introduced_date": "2025-05-21",
-  "latest_action": "Ordered to be Reported (Amended) by Unanimous Consent.",
-  "latest_action_date": "2026-03-05",
+  "latest_action": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-958, Part I.",
+  "latest_action_date": "2026-12-28",
   "number": "3553",
   "origin_chamber": "House",
   "title": "BRUSH Fires Act",
   "type": "HR",
-  "update_date": "2026-12-15"
+  "update_date": "2026-12-29"
  },
  "119-hr-3554": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3554?format=json",
@@ -59686,15 +59697,15 @@
   "update_date": "2025-07-17"
  },
  "119-hr-4099": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4099?format=json",
   "congress": 119,
+  "introduced_date": "2025-06-24",
   "latest_action": "Referred to the House Committee on Energy and Commerce.",
   "latest_action_date": "2025-06-24",
   "number": "4099",
   "origin_chamber": "House",
   "title": "Ensuring Women\u2019s Right to Reproductive Freedom Act",
   "type": "HR",
-  "update_date": "2026-09-01"
+  "update_date": "2026-12-29"
  },
  "119-hr-41": {
   "congress": 119,
@@ -61600,15 +61611,15 @@
   "update_date": "2025-07-24"
  },
  "119-hr-4255": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4255?format=json",
   "congress": 119,
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 23 - 13.",
-  "latest_action_date": "2026-01-22",
+  "introduced_date": "2025-06-30",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 833.",
+  "latest_action_date": "2026-12-28",
   "number": "4255",
   "origin_chamber": "House",
   "title": "Enhancing Safety for Animals Act of 2025",
   "type": "HR",
-  "update_date": "2026-01-23"
+  "update_date": "2026-12-29"
  },
  "119-hr-4256": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4256?format=json",
@@ -62029,15 +62040,15 @@
   "update_date": "2026-10-16"
  },
  "119-hr-4290": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4290?format=json",
   "congress": 119,
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
-  "latest_action_date": "2026-04-21",
+  "introduced_date": "2025-07-02",
+  "latest_action": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-960, Part I.",
+  "latest_action_date": "2026-12-28",
   "number": "4290",
   "origin_chamber": "House",
   "title": "Downwinder Commemoration Act of 2025",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-29"
  },
  "119-hr-4291": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4291?format=json",
@@ -66671,15 +66682,15 @@
   "update_date": "2026-07-18"
  },
  "119-hr-4671": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/4671?format=json",
   "congress": 119,
-  "latest_action": "Ordered to be Reported by Unanimous Consent.",
-  "latest_action_date": "2026-02-11",
+  "introduced_date": "2025-07-23",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 834.",
+  "latest_action_date": "2026-12-28",
   "number": "4671",
   "origin_chamber": "House",
   "title": "Ensuring Casualty Assistance for our Firefighters Act",
   "type": "HR",
-  "update_date": "2026-08-25"
+  "update_date": "2026-12-29"
  },
  "119-hr-4672": {
   "congress": 119,
@@ -76758,15 +76769,15 @@
   "update_date": "2026-01-15"
  },
  "119-hr-5497": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/5497?format=json",
   "congress": 119,
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 20 - 17.",
-  "latest_action_date": "2026-02-11",
+  "introduced_date": "2025-09-18",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 835.",
+  "latest_action_date": "2026-12-28",
   "number": "5497",
   "origin_chamber": "House",
   "title": "Apostle Islands National Park and Preserve Act",
   "type": "HR",
-  "update_date": "2026-06-15"
+  "update_date": "2026-12-29"
  },
  "119-hr-5498": {
   "congress": 119,
@@ -79796,13 +79807,13 @@
  "119-hr-5745": {
   "congress": 119,
   "introduced_date": "2025-10-14",
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 22 - 16.",
-  "latest_action_date": "2026-09-15",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 836.",
+  "latest_action_date": "2026-12-28",
   "number": "5745",
   "origin_chamber": "House",
   "title": "Marine Fisheries Habitat Protection Act",
   "type": "HR",
-  "update_date": "2026-10-30"
+  "update_date": "2026-12-29"
  },
  "119-hr-5746": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5746?format=json",
@@ -85967,13 +85978,13 @@
  "119-hr-6251": {
   "congress": 119,
   "introduced_date": "2025-11-21",
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",
-  "latest_action_date": "2026-07-15",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 837.",
+  "latest_action_date": "2026-12-28",
   "number": "6251",
   "origin_chamber": "House",
-  "title": "To amend the Marine Mammal Protection Act of 1972 to allow importation of polar bear trophies taken in sport hunts in Canada before the date the polar bear was determined to be a threatened species under the Endangered Species Act of 1973.",
+  "title": "Polar Bear Conservation and Fairness Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-07"
+  "update_date": "2026-12-29"
  },
  "119-hr-6252": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6252?format=json",
@@ -98397,13 +98408,13 @@
  "119-hr-7269": {
   "congress": 119,
   "introduced_date": "2026-01-27",
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
-  "latest_action_date": "2026-11-18",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 838.",
+  "latest_action_date": "2026-12-28",
   "number": "7269",
   "origin_chamber": "House",
   "title": "Helping Our People Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-29"
  },
  "119-hr-727": {
   "congress": 119,
@@ -100806,13 +100817,13 @@
  "119-hr-7466": {
   "congress": 119,
   "introduced_date": "2026-02-10",
-  "latest_action": "Ordered to be Reported by Unanimous Consent.",
-  "latest_action_date": "2026-11-18",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 839.",
+  "latest_action_date": "2026-12-28",
   "number": "7466",
   "origin_chamber": "House",
   "title": "SAFE CATTLE Act",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-29"
  },
  "119-hr-7467": {
   "congress": 119,
@@ -101615,7 +101626,7 @@
   "origin_chamber": "House",
   "title": "Healthy Families Act",
   "type": "HR",
-  "update_date": "2026-11-10"
+  "update_date": "2026-12-29"
  },
  "119-hr-7532": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7532?format=json",
@@ -117975,15 +117986,15 @@
   "update_date": "2026-09-30"
  },
  "119-hr-8871": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/8871?format=json",
   "congress": 119,
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 25 - 19.",
-  "latest_action_date": "2026-05-21",
+  "introduced_date": "2026-05-19",
+  "latest_action": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-953, Part I.",
+  "latest_action_date": "2026-12-28",
   "number": "8871",
   "origin_chamber": "House",
   "title": "DME Scammer Prevention Act of 2026",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2026-12-29"
  },
  "119-hr-8872": {
   "congress": 119,
@@ -118989,13 +119000,13 @@
  "119-hr-8954": {
   "congress": 119,
   "introduced_date": "2026-05-21",
-  "latest_action": "Ordered to be Reported by Unanimous Consent.",
-  "latest_action_date": "2026-11-18",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 840.",
+  "latest_action_date": "2026-12-28",
   "number": "8954",
   "origin_chamber": "House",
   "title": "Tribal Regulatory Reform Implementation Act of 2026",
   "type": "HR",
-  "update_date": "2026-11-20"
+  "update_date": "2026-12-29"
  },
  "119-hr-8955": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8955?format=json",
@@ -125270,13 +125281,13 @@
  "119-hr-9468": {
   "congress": 119,
   "introduced_date": "2026-06-25",
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.",
-  "latest_action_date": "2026-07-15",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 844.",
+  "latest_action_date": "2026-12-28",
   "number": "9468",
   "origin_chamber": "House",
   "title": "STAR Act",
   "type": "HR",
-  "update_date": "2026-11-17"
+  "update_date": "2026-12-29"
  },
  "119-hr-9469": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9469?format=json",
@@ -125719,15 +125730,15 @@
   "update_date": "2026-12-18"
  },
  "119-hr-9504": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9504?format=json",
   "congress": 119,
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 25 - 15.",
-  "latest_action_date": "2026-07-01",
+  "introduced_date": "2026-06-29",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 829.",
+  "latest_action_date": "2026-12-28",
   "number": "9504",
   "origin_chamber": "House",
   "title": "Tax Exempt Hospital Transparency Act",
   "type": "HR",
-  "update_date": "2026-10-07"
+  "update_date": "2026-12-29"
  },
  "119-hr-9505": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9505?format=json",
@@ -126755,13 +126766,13 @@
  "119-hr-9590": {
   "congress": 119,
   "introduced_date": "2026-07-02",
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
-  "latest_action_date": "2026-11-18",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 841.",
+  "latest_action_date": "2026-12-28",
   "number": "9590",
   "origin_chamber": "House",
   "title": "SAFE for Manatees Act",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-29"
  },
  "119-hr-9591": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9591?format=json",
@@ -127138,15 +127149,15 @@
   "update_date": "2026-08-01"
  },
  "119-hr-9621": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/9621?format=json",
   "congress": 119,
-  "latest_action": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",
-  "latest_action_date": "2026-09-15",
+  "introduced_date": "2026-07-09",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 842.",
+  "latest_action_date": "2026-12-28",
   "number": "9621",
   "origin_chamber": "House",
   "title": "Northwest Endangered Salmon Predation Prevention Act of 2026",
   "type": "HR",
-  "update_date": "2026-09-17"
+  "update_date": "2026-12-29"
  },
  "119-hr-9622": {
   "congress": 119,
@@ -129043,13 +129054,13 @@
  "119-hr-9779": {
   "congress": 119,
   "introduced_date": "2026-07-20",
-  "latest_action": "Ordered to be Reported (Amended) by Unanimous Consent.",
-  "latest_action_date": "2026-11-18",
+  "latest_action": "Placed on the Union Calendar, Calendar No. 843.",
+  "latest_action_date": "2026-12-28",
   "number": "9779",
   "origin_chamber": "House",
   "title": "Hands Off Our Boca Chica Beach Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-01"
+  "update_date": "2026-12-29"
  },
  "119-hr-978": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/978?format=json",
@@ -186045,8 +186056,8 @@
  "119-s-3923": {
   "congress": 119,
   "introduced_date": "2026-02-25",
-  "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-  "latest_action_date": "2026-12-21",
+  "latest_action": "Presented to President.",
+  "latest_action_date": "2026-12-28",
   "number": "3923",
   "origin_chamber": "Senate",
   "title": "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
@@ -210172,9 +210183,9 @@
   "latest_action_date": "2026-12-10",
   "number": "5903",
   "origin_chamber": "Senate",
-  "title": "A bill to direct the Secretary of Veterans Affairs to establish a pilot program to use four-dimensional functional lung imaging software product to identify respiratory disorders and lung disease in veterans, and for other purposes.",
+  "title": "AIR CARE for Vets Act of 2026",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-29"
  },
  "119-s-5904": {
   "congress": 119,
@@ -210601,9 +210612,9 @@
   "latest_action_date": "2026-12-11",
   "number": "5939",
   "origin_chamber": "Senate",
-  "title": "A bill to reform the use of solitary confinement and other forms of restrictive housing in the Bureau of Prisons and the United States Marshals Service, and for other purposes.",
+  "title": "Solitary Confinement Reform Act",
   "type": "S",
-  "update_date": "2026-12-14"
+  "update_date": "2026-12-29"
  },
  "119-s-594": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/594?format=json",
@@ -210821,9 +210832,9 @@
   "latest_action_date": "2026-12-15",
   "number": "5957",
   "origin_chamber": "Senate",
-  "title": "A bill to improve the Federal judiciary.",
+  "title": "Judicial Improvements and Technical Corrections Act of 2026",
   "type": "S",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-29"
  },
  "119-s-5958": {
   "congress": 119,
@@ -211052,9 +211063,9 @@
   "latest_action_date": "2026-12-15",
   "number": "5976",
   "origin_chamber": "Senate",
-  "title": "A bill to provide for regulatory tailoring and capital access.",
+  "title": "Regulatory Tailoring and Capital Access Act",
   "type": "S",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-29"
  },
  "119-s-5977": {
   "congress": 119,
@@ -211107,9 +211118,9 @@
   "latest_action_date": "2026-12-16",
   "number": "5980",
   "origin_chamber": "Senate",
-  "title": "A bill to amend the definition of youth offender in the District of Columbia, and for other purposes.",
+  "title": "DC Violent Crime Accountability Act",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-29"
  },
  "119-s-5981": {
   "congress": 119,
@@ -211393,9 +211404,9 @@
   "latest_action_date": "2026-12-16",
   "number": "6002",
   "origin_chamber": "Senate",
-  "title": "A bill to support and fund the Federal procurement of clean energy products, and for other purposes.",
+  "title": "Buy Green Act of 2026",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-29"
  },
  "119-s-6003": {
   "congress": 119,
@@ -211558,9 +211569,9 @@
   "latest_action_date": "2026-12-16",
   "number": "6016",
   "origin_chamber": "Senate",
-  "title": "A bill to amend the Federal Food, Drug, and Cosmetic Act to prohibit the listing for trading, accepting for clearing, or otherwise offering to the public by or through a registered entity of certain agreements, contracts, swaps, or transactions the settlement of which is based on the outcome or timing of a clinical investigation or covered submission, and for other purposes.",
+  "title": "No Betting on Patients Act",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-29"
  },
  "119-s-6017": {
   "congress": 119,
