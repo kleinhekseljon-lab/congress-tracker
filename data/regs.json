@@ -25797,7 +25797,7 @@
    "transportation-department",
    "federal-aviation-administration"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-02-11",
   "effective_on": "2027-01-12",
   "published": "2026-12-28",
   "significant": false,
@@ -26071,7 +26071,7 @@
    "transportation-department",
    "federal-aviation-administration"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-02-11",
   "effective_on": "2027-01-12",
   "published": "2026-12-28",
   "significant": false,
@@ -26310,7 +26310,7 @@
    "federal-aviation-administration"
   ],
   "comments_close_on": null,
-  "effective_on": "2026-10-06",
+  "effective_on": "2026-12-24",
   "published": "2026-12-28",
   "significant": false,
   "title": "Establishment of Class E Airspace; Peoria, IL",
@@ -26359,8 +26359,8 @@
   "agency_slugs": [
    "federal-communications-commission"
   ],
-  "comments_close_on": "2027-03-29",
-  "effective_on": "2027-02-26",
+  "comments_close_on": "2027-02-26",
+  "effective_on": null,
   "published": "2026-12-28",
   "significant": false,
   "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
