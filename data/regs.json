@@ -26709,6 +26709,148 @@
   "type": "Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26495/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit"
  },
+ "2026-26516": {
+  "abstract": "The OCC is issuing a final rule to establish revised procedures and policies for appeals of material supervisory determinations by OCC-supervised entities. The rule will codify the OCC's processes into a regulation rather than guidance and will make structural and substantive changes to the process for consideration of appeals, including establishing an Appeals Board to decide appealed matters and shifting the Ombudsman into the role of a neutral facilitator of appeals and a guard against retaliation and agency misconduct. The changes reflect the OCC's experience administering the bank appeals process and are intended to enhance the independence and efficiency of the appeals function.",
+  "agencies": [
+   "Treasury Department",
+   "Comptroller of the Currency"
+  ],
+  "agency_slugs": [
+   "treasury-department",
+   "comptroller-of-the-currency"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-03-01",
+  "published": "2026-12-30",
+  "significant": false,
+  "title": "Bank Appeals Process",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26516/bank-appeals-process"
+ },
+ "2026-26548": {
+  "abstract": "The Department of the Treasury (Treasury) is issuing a final rule to implement section 4(c) of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act by establishing broad- based principles for determining when a State-level regulatory regime is substantially similar to the Federal regulatory framework. In addition, this final rule includes a related transitional safe harbor under section 3 of the GENIUS Act to ensure that certain existing State-licensed issuers can continue operations without disruption for up to 12 months while the State substantial similarity certification process is underway.",
+  "agencies": [
+   "Treasury Department"
+  ],
+  "agency_slugs": [
+   "treasury-department"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-30",
+  "published": "2026-12-30",
+  "significant": false,
+  "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is"
+ },
+ "2026-26549": {
+  "abstract": "FSIS is establishing January 1, 2030, as the uniform compliance date for new meat and poultry product labeling regulations that will be issued between January 1, 2027, and December 31, 2028. FSIS periodically announces uniform compliance dates for new meat and poultry product labeling regulations to minimize the economic impact of label changes.",
+  "agencies": [
+   "Agriculture Department",
+   "Food Safety and Inspection Service"
+  ],
+  "agency_slugs": [
+   "agriculture-department",
+   "food-safety-and-inspection-service"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-30",
+  "published": "2026-12-30",
+  "significant": false,
+  "title": "Uniform Compliance Date for Food Labeling Regulations",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26549/uniform-compliance-date-for-food-labeling-regulations"
+ },
+ "2026-26555": {
+  "abstract": "The Food and Drug Administration (FDA or we) is announcing that we have filed a food additive petition, submitted by Kemin Industries, Inc., proposing that we amend our food additive regulations to provide for the safe use of Peroxypropionic acid solution as a chemical preservative in poultry feed and feed ingredients.",
+  "agencies": [
+   "Health and Human Services Department",
+   "Food and Drug Administration"
+  ],
+  "agency_slugs": [
+   "health-and-human-services-department",
+   "food-and-drug-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": null,
+  "published": "2026-12-30",
+  "significant": false,
+  "title": "Kemin Industries, Inc., Filing of Food Additive Petition (Animal Use)",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26555/kemin-industries-inc-filing-of-food-additive-petition-animal-use"
+ },
+ "2026-26556": {
+  "abstract": "This document contains proposed regulations regarding the source of gross income from the sale or exchange of certain inventory property attributable to a foreign office or fixed place of business for purposes of the foreign tax credit limitation. The proposed regulations would affect taxpayers that claim the foreign tax credit and sell or exchange certain inventory property outside the United States using a foreign office or fixed place of business.",
+  "agencies": [
+   "Treasury Department",
+   "Internal Revenue Service"
+  ],
+  "agency_slugs": [
+   "treasury-department",
+   "internal-revenue-service"
+  ],
+  "comments_close_on": null,
+  "effective_on": null,
+  "published": "2026-12-30",
+  "significant": false,
+  "title": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax"
+ },
+ "2026-26568": {
+  "abstract": "This document contains proposed regulations that would revise existing information reporting regulations to require public charities that serve as a fiscal sponsor to one or more charitable projects to report their fiscal sponsorship activities on annual information returns required to be filed with the IRS. These proposed regulations would affect public charities that serve as fiscal sponsors and the organizations and individuals that organize and carry out fiscally sponsored projects. This document also provides notice of a public hearing on the proposed regulations.",
+  "agencies": [
+   "Treasury Department",
+   "Internal Revenue Service"
+  ],
+  "agency_slugs": [
+   "treasury-department",
+   "internal-revenue-service"
+  ],
+  "comments_close_on": "2027-03-01",
+  "effective_on": null,
+  "published": "2026-12-30",
+  "significant": false,
+  "title": "Form 990 Fiscal Sponsorship Reporting",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting"
+ },
+ "2026-26571": {
+  "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all General Electric Company GE Aerospace (GE) Model GE Passport 20-17BB1A, GE Passport 20-18BB1A, GE Passport 20-19BB1A, and GE Passport 20-19BB1B engines. This proposed AD was prompted by a report of inadequate creep properties of the high-pressure turbine (HPT) rotor interstage seal, which could lead to release of parts from the engine. This proposed AD would require revising the airworthiness limitations section (ALS) of the existing line (engine) maintenance manual (LMM) and the operator's existing approved maintenance program or inspection program, as applicable, to incorporate a reduced life limit for the HPT rotor interstage seal. The FAA is proposing this AD to address the unsafe condition on these products.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": "2027-02-16",
+  "effective_on": null,
+  "published": "2026-12-30",
+  "significant": false,
+  "title": "Airworthiness Directives; General Electric Company GE Aerospace Engines",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26571/airworthiness-directives-general-electric-company-ge-aerospace-engines"
+ },
+ "2026-26575": {
+  "abstract": "This document contains final regulations relating to the Trump accounts contribution pilot program under which the Trump accounts of eligible children can receive one-time $1,000 pilot program contributions upon election. The final regulations provide rules for the time and manner for making an election and guidance on the effect of a processed election. The final regulations affect eligible children and individuals who make elections with respect to those eligible children.",
+  "agencies": [
+   "Treasury Department",
+   "Internal Revenue Service"
+  ],
+  "agency_slugs": [
+   "treasury-department",
+   "internal-revenue-service"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-03-01",
+  "published": "2026-12-30",
+  "significant": false,
+  "title": "Trump Accounts Contribution Pilot Program",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26575/trump-accounts-contribution-pilot-program"
+ },
  "C1-2026-10036": {
   "abstract": "",
   "agencies": [
