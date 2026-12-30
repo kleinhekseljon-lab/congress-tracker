@@ -26351,6 +26351,22 @@
   "type": "Proposed Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26357/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz-fnprm-correction"
  },
+ "2026-26378": {
+  "abstract": "In this document, the Federal Communications Commission (Commission) revises the Audible Crawl Rule, which requires video programming providers and distributors to make visual but non-textual emergency information provided during non-newscast programming accessible via a secondary audio stream. The revised rule provides that the accessibility requirement is met if a textual crawl provides emergency information duplicative of or equivalent to the visual but non-textual emergency information, so long as the textual crawl is also conveyed aurally.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-28",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Accessible Emergency Information, and Apparatus Requirements for Emergency Information and Video Description: Implementation of the Twenty-First Century Communications and Video Accessibility Act of 2010",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26378/accessible-emergency-information-and-apparatus-requirements-for-emergency-information-and-video"
+ },
  "2026-26380": {
   "abstract": "In this document, the Federal Communications Commission (FCC or Commission) adopted a Fourth Notice of Proposed Rulemaking that seeks comment on a proposed framework to deauthorize unlicensed part 15 operations in the correctional facility context and on mechanisms to authorize the deployment of jamming solutions on unlicensed spectrum. To further develop the record, the Commission also seeks comment on application of jamming solutions to satellite communications. Finally, the Commission seeks comment on potential adjustments to wireless provider networks to provide additional safeguards for the implementation of jamming solutions, possible additional solutions provider compliance or monitoring obligations to protect authorized users, including public safety users, as well as an approach whereby the Commission would establish \"quiet zones\" in and around certain correctional facilities.",
   "agencies": [
@@ -26366,6 +26382,332 @@
   "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
   "type": "Proposed Rule",
   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional"
+ },
+ "2026-26381": {
+  "abstract": "In this document, the Federal Communications Commission (FCC or Commission) adopts a Third Report and Order (Order) that increases the availability of technical options for corrections officials by legalizing non-federal operation of radio frequency jamming solutions in the narrow context of correctional facilities, in compliance with applicable congressional statutes. The Commission facilitates corrections officials' efforts to protect innocent individuals from the ever-growing criminal activity perpetrated by inmates' use of contraband wireless devices, making available another potential tool to combat this ongoing threat.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-03-01",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26381/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional"
+ },
+ "2026-26384": {
+  "abstract": "This final rule extends to June 15 the annual report deadline for most part 192-regulated gas pipeline operators and the National Pipeline Mapping System (NPMS) information submission deadline for gas transmission and liquefied natural gas facility operators.",
+  "agencies": [
+   "Transportation Department",
+   "Pipeline and Hazardous Materials Safety Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "pipeline-and-hazardous-materials-safety-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-28",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Pipeline Safety: Adjust Annual Report Deadlines",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26384/pipeline-safety-adjust-annual-report-deadlines"
+ },
+ "2026-26389": {
+  "abstract": "This document contains final regulations under section 250 of the Internal Revenue Code (Code) that provide guidance on certain income of a domestic corporation that is excluded from the determination of deduction eligible income. This category of income consists of income and gain from the sale or other disposition of intangible property and any other property of a type that is subject to depreciation, amortization, or depletion. The final regulations affect domestic corporations with foreign-derived deduction eligible income.",
+  "agencies": [
+   "Treasury Department",
+   "Internal Revenue Service"
+  ],
+  "agency_slugs": [
+   "treasury-department",
+   "internal-revenue-service"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-03-01",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Application of Section 250(b)(3)(A)(i)(VII) to Sales or Other Dispositions of Property",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26389/application-of-section-250b3aivii-to-sales-or-other-dispositions-of-property"
+ },
+ "2026-26391": {
+  "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain Acro Aircraft Seating Limited Series 9 passenger seats. This AD was prompted by reports of seatback pivot bolts found to have loosened over time. This AD requires repetitive inspections of seat back bolts for correct torque and retorque as applicable, repetitively making sure the bolt position paint mark is clear and lined up, and modification of all affected seats. The FAA is issuing this AD to address the unsafe condition on these products.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-13",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Airworthiness Directives; Acro Aircraft Seating Limited Seats",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26391/airworthiness-directives-acro-aircraft-seating-limited-seats"
+ },
+ "2026-26392": {
+  "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain The Boeing Company Model 737-700 and -800 series airplanes. This AD was prompted by a determination that existing inspections are inadequate to detect potential skin cracking on airplanes with an internal doubler modification configuration. This AD requires repetitive post-modification high frequency eddy current (HFEC) and medium frequency eddy current (MFEC) inspections of the fuselage skin for any crack and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-13",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Airworthiness Directives; The Boeing Company Airplanes",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26392/airworthiness-directives-the-boeing-company-airplanes"
+ },
+ "2026-26393": {
+  "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain The Boeing Company Model 747-8 series airplanes. This AD was prompted by a report of cracks in the fuselage skin lap splice at the upper fastener row between certain stations at certain stringers. This AD requires performing repetitive external surface high frequency eddy current (HFEC) inspections of the upper fastener row of the fuselage skin lap splice for any crack and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-02-02",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Airworthiness Directives; The Boeing Company Airplanes",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26393/airworthiness-directives-the-boeing-company-airplanes"
+ },
+ "2026-26394": {
+  "abstract": "The FAA proposes to supersede Airworthiness Directive (AD) 2025-07-05, which applies to certain Airbus SAS Model A350-941 and - 1041 airplanes. AD 2025-07-05 requires an inspection of the affected parts (forward (FWD) cargo door surrounding (CDS) piano hinges 2 and 3), and applicable corrective actions. Since the FAA issued AD 2025-07- 05, findings of sheared fasteners on FWD and AFT CDS at the lower flanges of piano hinges 2 and 3 were reported, which led to identification of additional areas which may be affected by the same unsafe condition and a determination that all Model A350-941 and -1041 airplanes must be inspected. This proposed AD would continue to require the actions in AD 2025-07-05 and would require the inspection to be repetitive and performed on additional affected parts and on additional airplanes. The FAA is proposing this AD to address the unsafe condition on these products.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": "2027-02-12",
+  "effective_on": null,
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Airworthiness Directives; Airbus SAS Airplanes",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26394/airworthiness-directives-airbus-sas-airplanes"
+ },
+ "2026-26449": {
+  "abstract": "The FAA is adopting a new airworthiness directive (AD) for certain Bell Textron Canada Limited (Bell) Model 429 helicopters. This AD was prompted by a report of a main rotor blade (MRB) contacting the tail rotor driveshaft cover during hover maneuvers. This AD requires replacing an affected cyclic stick stop assembly with a new cyclic stick stop assembly. The FAA is issuing this AD to address the unsafe condition on these products.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-13",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26449/airworthiness-directives-bell-textron-canada-limited-helicopters"
+ },
+ "2026-26453": {
+  "abstract": "Pursuant to the Executive order of August 26, 2026, Declaring a National Emergency to Secure the United States Bulk-Power System, the U.S. Department of Energy (DOE or the Department) proposes procedures to identify and review certain transactions involving foreign-produced bulk-power system electric equipment, including foreign-produced associated articles that directly perform or materially govern the protection, control, configuration, remote access, updating, safety, availability, restoration, or recovery functions of identifiable bulk- power system electric equipment, and, where warranted, prohibit a transaction or authorize it by license subject to mitigation. The proposed rule would establish procedures for determining Covered Foreign Entities; reviewing transactions initiated after August 26, 2026; protecting sensitive information; and enforcing Final Determinations, licenses, and mitigation requirements. The proposed framework is targeted and risk-based and would take into consideration bulk-power system reliability and safety, continuity of essential service, the availability of secure replacements, and supply-chain constraints.",
+  "agencies": [
+   "Energy Department"
+  ],
+  "agency_slugs": [
+   "energy-department"
+  ],
+  "comments_close_on": "2027-03-01",
+  "effective_on": null,
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Securing the United States Bulk-Power System",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system"
+ },
+ "2026-26455": {
+  "abstract": "This rule establishes, amends, suspends, or removes Standard Instrument Approach Procedures (SIAPS) and associated Takeoff Minimums and Obstacle Departure procedures (ODPs) for operations at certain airports. These regulatory actions are needed because of the adoption of new or revised criteria, or because of changes occurring in the National Airspace System, such as the commissioning of new navigational facilities, adding new obstacles, or changing air traffic requirements. These changes are designed to provide safe and efficient use of the navigable airspace and to promote safe flight operations under instrument flight rules at the affected airports.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Aviation Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-aviation-administration"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-29",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26455/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures"
+ },
+ "2026-26458": {
+  "abstract": "The U.S. Environmental Protection Agency (EPA) is amending certain compliance provisions and test procedures related to model year (MY) 2027 and later heavy-duty highway engines. These amendments include changes to the regulatory useful life periods and the emission- related warranty periods as well as clarifications and corrections for certain regulatory compliance provisions, including provisions adopted in January 2023 as well as in other provisions adopted in earlier rules, to support the MYs 2027 and later program for heavy-duty highway engines and vehicles. The EPA is also making nonconformance penalties (NCPs) available to manufacturers of medium heavy-duty engines (Medium HDE) and heavy heavy-duty engines (Heavy HDE) beginning in MY 2027. In addition, the EPA is amending the requirements for selective catalytic reduction (SCR) system inducements for newly manufactured diesel-fueled highway engines and vehicles (i.e., light- and medium-duty vehicles and heavy-duty engines) and nonroad engines and equipment.",
+  "agencies": [
+   "Environmental Protection Agency"
+  ],
+  "agency_slugs": [
+   "environmental-protection-agency"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-03-01",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and"
+ },
+ "2026-26467": {
+  "abstract": "In a supplemental notice of proposed rulemaking (SNPRM) published in the Federal Register on December 10, 2026, FMCSA presented revised proposals focusing on improving transparency in the chain-of- custody of each brokered load and more efficient regulation of parties under FMCSA jurisdiction who perform broker services in the trucking industry. The SNPRM contained an error in the For Further Information Contact section.",
+  "agencies": [
+   "Transportation Department",
+   "Federal Motor Carrier Safety Administration"
+  ],
+  "agency_slugs": [
+   "transportation-department",
+   "federal-motor-carrier-safety-administration"
+  ],
+  "comments_close_on": "2027-02-08",
+  "effective_on": "2026-12-29",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Transparency in Property Broker Transactions; Correction",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26467/transparency-in-property-broker-transactions-correction"
+ },
+ "2026-26468": {
+  "abstract": "Since 2021, the Department of Labor (Department) has not provided generally-applicable regulations addressing joint employer status under the Fair Labor Standards Act (FLSA or Act). In this final rule, the Department advises how to determine joint employer status under the FLSA and codifies these regulations in Part 791 of Title 29, where its joint employer regulations were located prior to 2021. The rule establishes distinct analyses for vertical and horizontal joint employment, as well as a provision identifying certain business models and business practices that by themselves do not make joint employer status more or less likely. Additionally, this rule amends provisions in its regulations implementing the Family and Medical Leave Act (FMLA) and Migrant and Seasonal Agricultural Worker Protection Act (MSPA) to provide that joint employer status under those laws is determined using the same analysis applicable under the FLSA, as the FMLA and MSPA both incorporate the FLSA's relevant employment definitions. The Department expects that this rule will promote more consistent enforcement, help workers better understand their rights and available remedies, reduce compliance and litigation costs, encourage beneficial business practices, and promote greater uniformity in the analysis applied by courts.",
+  "agencies": [
+   "Labor Department"
+  ],
+  "agency_slugs": [
+   "labor-department"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-03-01",
+  "published": "2026-12-29",
+  "significant": true,
+  "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant"
+ },
+ "2026-26473": {
+  "abstract": "In this document, the Federal Communications Commission (Commission) adopts rules regarding direct access to numbers by providers of interconnected Voice over Internet Protocol (VoIP) services. Protecting national security interests is a top priority for the Commission and the rules adopted in this Fourth Report and Order are an important next step in the Commission's efforts to secure the nation's numbering resources against bad actors.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2027-01-28",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Numbering Policies for Modern Communications",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26473/numbering-policies-for-modern-communications"
+ },
+ "2026-26474": {
+  "abstract": "In this document, the Federal Communications Commission (Commission) proposes rules regarding direct access to numbers by providers of interconnected Voice over internet Protocol (VoIP) services. Protecting national security interests is a top priority for the Commission. These proposals aim to strengthen our direct access rules with important robocalling and national security-focused certifications and disclosures, as well as administrative proposals to clarify the Wireline Competition Bureau's (Bureau) application review and oversight authority to improve transparency and ensure that all VoIP numbering authorizations continue to serve the public interest.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": "2027-03-01",
+  "effective_on": "2027-01-28",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Numbering Policies for Modern Communications",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26474/numbering-policies-for-modern-communications"
+ },
+ "2026-26475": {
+  "abstract": "The Federal Communications Commission (Commission or FCC) seeks comment on measures to strengthen its equipment authorization program. The proposals would require Legal Entity Identifiers (LEIs) for Test Labs, Telecommunications Certification Bodies, and laboratory accreditation bodies. They would also broaden participation restrictions, including for entities linked to foreign adversaries; expand sources for identifying prohibited entities; address common- ownership conflicts; and improve post-market surveillance. Other proposals would require equipment authorized through the Supplier's Declaration of Conformity (SDoC) process to be tested in the United States or Reciprocal Economies, promote testing and certification in those jurisdictions, protect intellectual property, and modernize the Equipment Authorization System (EAS) through better data analytics and information sharing. The Commission tentatively concludes that LEIs would impose negligible costs, improve ownership verification and compliance, and align its rules with domestic and international standards. It seeks comment on all proposals.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": "2027-03-01",
+  "effective_on": "2027-01-28",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26475/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
+ },
+ "2026-26492": {
+  "abstract": "In this document, the Commission refreshes the record of WT Docket No. 25-217 to seek comment on whether and how the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) informs the outcome of the Federal Communications Commission's (Commission's) Further Notice of Proposed Rulemaking (FNPRM) and ongoing rulemaking proceeding that considers changes to the agency's National Historic Preservation Act (NHPA) framework.",
+  "agencies": [
+   "Federal Communications Commission"
+  ],
+  "agency_slugs": [
+   "federal-communications-commission"
+  ],
+  "comments_close_on": "2027-01-14",
+  "effective_on": null,
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation",
+  "type": "Proposed Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26492/wireless-telecommunications-bureau-refreshes-the-record-on-potential-nhpa-reforms-following-the"
+ },
+ "2026-26494": {
+  "abstract": "This document contains final regulations regarding the transition rule for dividends that modifies the application of section 951(a)(2)(B) of the Internal Revenue Code (Code) for certain taxable years of foreign corporations beginning before January 1, 2026. The final regulations affect a United States shareholder's calculation of its pro rata share of a controlled foreign corporation's subpart F income and tested items in connection with certain dividends paid by the controlled foreign corporation.",
+  "agencies": [
+   "Treasury Department",
+   "Internal Revenue Service"
+  ],
+  "agency_slugs": [
+   "treasury-department",
+   "internal-revenue-service"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-29",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Transition Rule for Applying Section 951(a)(2)(B)",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26494/transition-rule-for-applying-section-951a2b"
+ },
+ "2026-26495": {
+  "abstract": "This document contains final regulations that relate to the allocation of foreign taxes of foreign corporations affected by the repeal of the one-month deferral election and to the disallowance of foreign tax credits on certain distributions of previously taxed earnings and profits. The final regulations affect taxpayers that operate in foreign countries through certain foreign corporations and taxpayers that claim the foreign tax credit.",
+  "agencies": [
+   "Treasury Department",
+   "Internal Revenue Service"
+  ],
+  "agency_slugs": [
+   "treasury-department",
+   "internal-revenue-service"
+  ],
+  "comments_close_on": null,
+  "effective_on": "2026-12-29",
+  "published": "2026-12-29",
+  "significant": false,
+  "title": "Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance",
+  "type": "Rule",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26495/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit"
  },
  "C1-2026-10036": {
   "abstract": "",
