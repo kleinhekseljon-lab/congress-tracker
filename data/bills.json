@@ -15760,7 +15760,7 @@
   "origin_chamber": "House",
   "title": "Safe Wade Perjury Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-23"
+  "update_date": "2026-12-29"
  },
  "119-hr-10964": {
   "congress": 119,
@@ -17630,7 +17630,7 @@
   "origin_chamber": "House",
   "title": "Fuel Freedom Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-21"
+  "update_date": "2026-12-29"
  },
  "119-hr-11116": {
   "congress": 119,
@@ -19203,7 +19203,7 @@
   "origin_chamber": "House",
   "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
   "type": "HR",
-  "update_date": "2026-12-28"
+  "update_date": "2026-12-29"
  },
  "119-hr-11245": {
   "congress": 119,
@@ -19522,7 +19522,7 @@
   "origin_chamber": "House",
   "title": "Farm, Food, and National Security Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-28"
+  "update_date": "2026-12-29"
  },
  "119-hr-11271": {
   "congress": 119,
@@ -20270,7 +20270,7 @@
   "origin_chamber": "House",
   "title": "Federal Public Defense Commission Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-29"
  },
  "119-hr-11332": {
   "congress": 119,
@@ -20391,7 +20391,7 @@
   "origin_chamber": "House",
   "title": "Home by 30 Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-19"
+  "update_date": "2026-12-29"
  },
  "119-hr-11342": {
   "congress": 119,
@@ -21084,7 +21084,7 @@
   "origin_chamber": "House",
   "title": "Marijuana Misdemeanor Expungement Act",
   "type": "HR",
-  "update_date": "2026-12-25"
+  "update_date": "2026-12-29"
  },
  "119-hr-114": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/114?format=json",
@@ -22184,7 +22184,7 @@
   "origin_chamber": "House",
   "title": "BUILD GREEN Infrastructure and Jobs Act",
   "type": "HR",
-  "update_date": "2026-12-25"
+  "update_date": "2026-12-29"
  },
  "119-hr-1149": {
   "congress": 119,
@@ -22580,7 +22580,7 @@
   "origin_chamber": "House",
   "title": "Empty Cells to Community Assets Act",
   "type": "HR",
-  "update_date": "2026-12-23"
+  "update_date": "2026-12-29"
  },
  "119-hr-11521": {
   "congress": 119,
@@ -23240,7 +23240,7 @@
   "origin_chamber": "House",
   "title": "Guaranteeing Universal Access to Cybersecurity Act",
   "type": "HR",
-  "update_date": "2026-12-24"
+  "update_date": "2026-12-29"
  },
  "119-hr-11576": {
   "congress": 119,
@@ -23284,7 +23284,7 @@
   "origin_chamber": "House",
   "title": "Epstein Files Victim and Witness Protection Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-25"
+  "update_date": "2026-12-29"
  },
  "119-hr-1158": {
   "congress": 119,
@@ -23581,7 +23581,7 @@
   "origin_chamber": "House",
   "title": "Gun Violence Prevention and Community Safety Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-22"
+  "update_date": "2026-12-29"
  },
  "119-hr-11603": {
   "congress": 119,
@@ -23768,7 +23768,7 @@
   "origin_chamber": "House",
   "title": "PLATE Act",
   "type": "HR",
-  "update_date": "2026-12-25"
+  "update_date": "2026-12-29"
  },
  "119-hr-11619": {
   "congress": 119,
@@ -33635,7 +33635,7 @@
   "origin_chamber": "House",
   "title": "Las Cruces Bataan Memorial Clinic Act",
   "type": "HR",
-  "update_date": "2026-12-28"
+  "update_date": "2026-12-29"
  },
  "119-hr-1965": {
   "congress": 119,
@@ -47528,7 +47528,7 @@
   "origin_chamber": "House",
   "title": "CHILD Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-28"
+  "update_date": "2026-12-29"
  },
  "119-hr-3101": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3101?format=json",
@@ -47704,7 +47704,7 @@
   "origin_chamber": "House",
   "title": "Assault Weapons Ban of 2025",
   "type": "HR",
-  "update_date": "2026-12-15"
+  "update_date": "2026-12-29"
  },
  "119-hr-3116": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3116?format=json",
@@ -59870,7 +59870,7 @@
   "origin_chamber": "House",
   "title": "MASS Act",
   "type": "HR",
-  "update_date": "2026-12-15"
+  "update_date": "2026-12-29"
  },
  "119-hr-4112": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4112?format=json",
@@ -61586,7 +61586,7 @@
   "origin_chamber": "House",
   "title": "Extreme Risk Protection Order Expansion Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-15"
+  "update_date": "2026-12-29"
  },
  "119-hr-4253": {
   "congress": 119,
@@ -151214,7 +151214,7 @@
   "origin_chamber": "Senate",
   "title": "Forest Conservation Easement Program Act of 2025",
   "type": "S",
-  "update_date": "2026-11-19"
+  "update_date": "2026-12-29"
  },
  "119-s-1051": {
   "congress": 119,
@@ -157069,15 +157069,15 @@
   "update_date": "2025-12-06"
  },
  "119-s-1531": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/1531?format=json",
   "congress": 119,
+  "introduced_date": "2025-04-30",
   "latest_action": "Read twice and referred to the Committee on the Judiciary.",
   "latest_action_date": "2025-04-30",
   "number": "1531",
   "origin_chamber": "Senate",
   "title": "Assault Weapons Ban of 2025",
   "type": "S",
-  "update_date": "2026-08-10"
+  "update_date": "2026-12-29"
  },
  "119-s-1532": {
   "congress": 119,
@@ -164659,15 +164659,15 @@
   "update_date": "2026-12-17"
  },
  "119-s-2156": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/2156?format=json",
   "congress": 119,
+  "introduced_date": "2025-06-24",
   "latest_action": "Read twice and referred to the Committee on the Judiciary.",
   "latest_action_date": "2025-06-24",
   "number": "2156",
   "origin_chamber": "Senate",
   "title": "MASS Act",
   "type": "S",
-  "update_date": "2026-10-01"
+  "update_date": "2026-12-29"
  },
  "119-s-2157": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2157?format=json",
@@ -195492,15 +195492,15 @@
   "update_date": "2026-07-01"
  },
  "119-s-4699": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4699?format=json",
   "congress": 119,
+  "introduced_date": "2026-06-08",
   "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
   "latest_action_date": "2026-06-08",
   "number": "4699",
   "origin_chamber": "Senate",
   "title": "Guaranteeing Universal Access to Cybersecurity Act",
   "type": "S",
-  "update_date": "2026-06-29"
+  "update_date": "2026-12-29"
  },
  "119-s-47": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/47?format=json",
@@ -210108,7 +210108,7 @@
   "origin_chamber": "Senate",
   "title": "Home by 30 Act of 2026",
   "type": "S",
-  "update_date": "2026-12-23"
+  "update_date": "2026-12-29"
  },
  "119-s-5899": {
   "congress": 119,
@@ -210196,7 +210196,7 @@
   "origin_chamber": "Senate",
   "title": "Federal Public Defense Commission Act of 2026",
   "type": "S",
-  "update_date": "2026-12-24"
+  "update_date": "2026-12-29"
  },
  "119-s-5905": {
   "congress": 119,
@@ -211186,7 +211186,7 @@
   "origin_chamber": "Senate",
   "title": "First Brought Act",
   "type": "S",
-  "update_date": "2026-12-23"
+  "update_date": "2026-12-29"
  },
  "119-s-5987": {
   "congress": 119,
@@ -215831,15 +215831,15 @@
   "update_date": "2026-12-17"
  },
  "119-s-889": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/889?format=json",
   "congress": 119,
+  "introduced_date": "2025-03-06",
   "latest_action": "Read twice and referred to the Committee on the Judiciary.",
   "latest_action_date": "2025-03-06",
   "number": "889",
   "origin_chamber": "Senate",
   "title": "Extreme Risk Protection Order Expansion Act of 2025",
   "type": "S",
-  "update_date": "2026-08-10"
+  "update_date": "2026-12-29"
  },
  "119-s-89": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/89?format=json",
@@ -230568,7 +230568,7 @@
   "origin_chamber": "Senate",
   "title": "A resolution recognizing the service and sacrifice of women veterans.",
   "type": "SRES",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-29"
  },
  "119-sres-955": {
   "congress": 119,
