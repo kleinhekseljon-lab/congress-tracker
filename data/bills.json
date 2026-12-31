@@ -7741,7 +7741,7 @@
   "origin_chamber": "House",
   "title": "Strengthening Oversight in Public Buildings Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-22"
+  "update_date": "2026-12-31"
  },
  "119-hr-10306": {
   "congress": 119,
@@ -43656,7 +43656,7 @@
   "origin_chamber": "House",
   "title": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
   "type": "HR",
-  "update_date": "2026-12-30"
+  "update_date": "2026-12-31"
  },
  "119-hr-2786": {
   "congress": 119,
@@ -49783,7 +49783,7 @@
   "origin_chamber": "House",
   "title": "Mammoth Cave National Park Boundary Adjustment Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-25"
+  "update_date": "2026-12-31"
  },
  "119-hr-3287": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3287?format=json",
@@ -78592,7 +78592,7 @@
   "origin_chamber": "House",
   "title": "Pray Safe Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-28"
+  "update_date": "2026-12-31"
  },
  "119-hr-5646": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5646?format=json",
@@ -93519,7 +93519,7 @@
   "origin_chamber": "House",
   "title": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
   "type": "HR",
-  "update_date": "2026-12-30"
+  "update_date": "2026-12-31"
  },
  "119-hr-687": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/687?format=json",
@@ -94732,15 +94732,15 @@
   "update_date": "2026-08-28"
  },
  "119-hr-6969": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/6969?format=json",
   "congress": 119,
+  "introduced_date": "2026-01-07",
   "latest_action": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
   "latest_action_date": "2026-05-20",
   "number": "6969",
   "origin_chamber": "House",
   "title": "Rural Investment for Producers and the Environment (RIPE) Act of 2026",
   "type": "HR",
-  "update_date": "2026-05-22"
+  "update_date": "2026-12-31"
  },
  "119-hr-697": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/697?format=json",
@@ -95521,7 +95521,7 @@
   "origin_chamber": "House",
   "title": "Making National Parks Safer Act",
   "type": "HR",
-  "update_date": "2026-12-23"
+  "update_date": "2026-12-31"
  },
  "119-hr-7032": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7032?format=json",
@@ -105905,7 +105905,7 @@
   "origin_chamber": "House",
   "title": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico.",
   "type": "HR",
-  "update_date": "2026-12-22"
+  "update_date": "2026-12-31"
  },
  "119-hr-7883": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7883?format=json",
@@ -110723,7 +110723,7 @@
   "origin_chamber": "House",
   "title": "Quindaro Townsite National Historic Landmark Act",
   "type": "HR",
-  "update_date": "2026-12-22"
+  "update_date": "2026-12-31"
  },
  "119-hr-8277": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8277?format=json",
@@ -112351,7 +112351,7 @@
   "origin_chamber": "House",
   "title": "Post-Disaster Protection Act",
   "type": "HR",
-  "update_date": "2026-12-23"
+  "update_date": "2026-12-31"
  },
  "119-hr-841": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/841?format=json",
@@ -114023,7 +114023,7 @@
   "origin_chamber": "House",
   "title": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
   "type": "HR",
-  "update_date": "2026-12-22"
+  "update_date": "2026-12-31"
  },
  "119-hr-8547": {
   "congress": 119,
@@ -155020,7 +155020,7 @@
   "origin_chamber": "Senate",
   "title": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
   "type": "S",
-  "update_date": "2026-12-11"
+  "update_date": "2026-12-31"
  },
  "119-s-1364": {
   "congress": 119,
@@ -158796,15 +158796,15 @@
   "update_date": "2025-12-10"
  },
  "119-s-1674": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/1674?format=json",
   "congress": 119,
+  "introduced_date": "2025-05-08",
   "latest_action": "Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held.",
   "latest_action_date": "2026-07-21",
   "number": "1674",
   "origin_chamber": "Senate",
   "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025",
   "type": "S",
-  "update_date": "2026-09-08"
+  "update_date": "2026-12-31"
  },
  "119-s-1676": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1676?format=json",
@@ -173698,7 +173698,7 @@
   "origin_chamber": "Senate",
   "title": "Making National Parks Safer Act",
   "type": "S",
-  "update_date": "2026-12-16"
+  "update_date": "2026-12-31"
  },
  "119-s-2900": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2900?format=json",
@@ -191477,15 +191477,15 @@
   "update_date": "2026-06-24"
  },
  "119-s-4368": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4368?format=json",
   "congress": 119,
+  "introduced_date": "2026-04-22",
   "latest_action": "Committee on Indian Affairs. Hearings held.",
   "latest_action_date": "2026-07-29",
   "number": "4368",
   "origin_chamber": "Senate",
   "title": "Agua Caliente Band of Cahuilla Indians Water Rights Settlement Act",
   "type": "S",
-  "update_date": "2026-08-19"
+  "update_date": "2026-12-31"
  },
  "119-s-4369": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4369?format=json",
@@ -192082,15 +192082,15 @@
   "update_date": "2026-05-18"
  },
  "119-s-4417": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/4417?format=json",
   "congress": 119,
+  "introduced_date": "2026-04-28",
   "latest_action": "Committee on Indian Affairs. Hearings held.",
   "latest_action_date": "2026-07-29",
   "number": "4417",
   "origin_chamber": "Senate",
   "title": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
   "type": "S",
-  "update_date": "2026-09-11"
+  "update_date": "2026-12-31"
  },
  "119-s-4418": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4418?format=json",
@@ -200717,15 +200717,15 @@
   "update_date": "2026-08-10"
  },
  "119-s-5129": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/5129?format=json",
   "congress": 119,
+  "introduced_date": "2026-07-23",
   "latest_action": "Read twice and referred to the Committee on the Judiciary.",
   "latest_action_date": "2026-07-23",
   "number": "5129",
   "origin_chamber": "Senate",
   "title": "PROTECT Act of 2026",
   "type": "S",
-  "update_date": "2026-08-11"
+  "update_date": "2026-12-31"
  },
  "119-s-513": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/513?format=json",
@@ -211096,9 +211096,9 @@
   "latest_action_date": "2026-12-16",
   "number": "5979",
   "origin_chamber": "Senate",
-  "title": "A bill to authorize the collection of supplemental payments to increase congressional investments in medical research, and for other purposes.",
+  "title": "Medical Innovation Act of 2026",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-31"
  },
  "119-s-598": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/598?format=json",
@@ -211393,9 +211393,9 @@
   "latest_action_date": "2026-12-16",
   "number": "6001",
   "origin_chamber": "Senate",
-  "title": "A bill to establish a green transportation infrastructure grant program, and for other purposes.",
+  "title": "BUILD GREEN Infrastructure and Jobs Act",
   "type": "S",
-  "update_date": "2026-12-17"
+  "update_date": "2026-12-31"
  },
  "119-s-6002": {
   "congress": 119,
@@ -211943,9 +211943,9 @@
   "latest_action_date": "2026-12-17",
   "number": "6047",
   "origin_chamber": "Senate",
-  "title": "A bill to increase and ensure the adequacy of the human blood and blood component supply of the United States.",
+  "title": "ABCD Act",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-31"
  },
  "119-s-6048": {
   "congress": 119,
@@ -211998,9 +211998,9 @@
   "latest_action_date": "2026-12-17",
   "number": "6051",
   "origin_chamber": "Senate",
-  "title": "A bill to amend title 38, United States Code, to provide presumptive benefits to nuclear weapons technicians who served in the Armed Forces during the Cold War period, and for other purposes.",
+  "title": "Cold War Nuclear Weapons Technician Veteran Act of 2026",
   "type": "S",
-  "update_date": "2026-12-18"
+  "update_date": "2026-12-31"
  },
  "119-s-6052": {
   "congress": 119,
