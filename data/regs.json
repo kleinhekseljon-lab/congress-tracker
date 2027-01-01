@@ -26445,7 +26445,7 @@
    "transportation-department",
    "federal-aviation-administration"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-02-12",
   "effective_on": "2027-01-13",
   "published": "2026-12-29",
   "significant": false,
@@ -26463,7 +26463,7 @@
    "transportation-department",
    "federal-aviation-administration"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-02-12",
   "effective_on": "2027-01-13",
   "published": "2026-12-29",
   "significant": false,
@@ -26517,7 +26517,7 @@
    "transportation-department",
    "federal-aviation-administration"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-02-12",
   "effective_on": "2027-01-13",
   "published": "2026-12-29",
   "significant": false,
@@ -26633,8 +26633,8 @@
   "agency_slugs": [
    "federal-communications-commission"
   ],
-  "comments_close_on": "2027-03-01",
-  "effective_on": "2027-01-28",
+  "comments_close_on": "2027-01-28",
+  "effective_on": null,
   "published": "2026-12-29",
   "significant": false,
   "title": "Numbering Policies for Modern Communications",
@@ -26649,8 +26649,8 @@
   "agency_slugs": [
    "federal-communications-commission"
   ],
-  "comments_close_on": "2027-03-01",
-  "effective_on": "2027-01-28",
+  "comments_close_on": "2027-01-28",
+  "effective_on": null,
   "published": "2026-12-29",
   "significant": false,
   "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
@@ -26753,7 +26753,7 @@
    "agriculture-department",
    "food-safety-and-inspection-service"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-01-29",
   "effective_on": "2026-12-30",
   "published": "2026-12-30",
   "significant": false,
@@ -26789,7 +26789,7 @@
    "treasury-department",
    "internal-revenue-service"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-03-01",
   "effective_on": null,
   "published": "2026-12-30",
   "significant": false,
@@ -26861,7 +26861,7 @@
    "treasury-department",
    "internal-revenue-service"
   ],
-  "comments_close_on": null,
+  "comments_close_on": "2027-03-01",
   "effective_on": null,
   "published": "2026-12-31",
   "significant": false,
