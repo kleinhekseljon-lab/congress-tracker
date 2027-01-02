@@ -3077,7 +3077,7 @@
   "origin_chamber": "House",
   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
   "type": "HJRES",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hjres-26": {
   "congress": 119,
@@ -3484,7 +3484,7 @@
   "origin_chamber": "House",
   "title": "Disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
   "type": "HJRES",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hjres-6": {
   "congress": 119,
@@ -7422,7 +7422,7 @@
   "origin_chamber": "House",
   "title": "Protection of Women in Olympic and Amateur Sports Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-10280": {
   "congress": 119,
@@ -23911,7 +23911,7 @@
   "origin_chamber": "House",
   "title": "Prove It Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-11630": {
   "congress": 119,
@@ -25528,7 +25528,7 @@
   "origin_chamber": "House",
   "title": "To remove restrictions from a parcel of land in Paducah, Kentucky.",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1277": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1277?format=json",
@@ -26078,7 +26078,7 @@
   "origin_chamber": "House",
   "title": "Modern Worker Security Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1321": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1321?format=json",
@@ -26353,7 +26353,7 @@
   "origin_chamber": "House",
   "title": "Federal Broadband Deployment Tracking Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1344": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1344?format=json",
@@ -26386,7 +26386,7 @@
   "origin_chamber": "House",
   "title": "To amend the Clean Air Act with respect to the ethanol waiver for Reid Vapor Pressure under that Act, and for other purposes.",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1347": {
   "congress": 119,
@@ -27662,7 +27662,7 @@
   "origin_chamber": "House",
   "title": "OFAC Licensure for Investigators Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1451": {
   "congress": 119,
@@ -27882,7 +27882,7 @@
   "origin_chamber": "House",
   "title": "Senior Security Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-147": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/147?format=json",
@@ -28388,7 +28388,7 @@
   "origin_chamber": "House",
   "title": "Equal Representation Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1510": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1510?format=json",
@@ -28586,7 +28586,7 @@
   "origin_chamber": "House",
   "title": "NORRA of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1527": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1527?format=json",
@@ -28861,7 +28861,7 @@
   "origin_chamber": "House",
   "title": "China Financial Threat Mitigation Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-155": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/155?format=json",
@@ -29202,7 +29202,7 @@
   "origin_chamber": "House",
   "title": "Stop Fentanyl Money Laundering Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1578": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1578?format=json",
@@ -29334,7 +29334,7 @@
   "origin_chamber": "House",
   "title": "Facilitating DIGITAL Applications Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1589": {
   "congress": 119,
@@ -29521,7 +29521,7 @@
   "origin_chamber": "House",
   "title": "Financial Privacy Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1603": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1603?format=json",
@@ -29752,7 +29752,7 @@
   "origin_chamber": "House",
   "title": "Entrepreneurs with Disabilities Reporting Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1622": {
   "congress": 119,
@@ -29906,7 +29906,7 @@
   "origin_chamber": "House",
   "title": "ThinkDIFFERENTLY About Disability Employment Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1635": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1635?format=json",
@@ -29983,7 +29983,7 @@
   "origin_chamber": "House",
   "title": "HEIRS Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1641": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1641?format=json",
@@ -30005,7 +30005,7 @@
   "origin_chamber": "House",
   "title": "Connecting Small Businesses with Career and Technical Education Graduates Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1643": {
   "congress": 119,
@@ -30269,7 +30269,7 @@
   "origin_chamber": "House",
   "title": "Deploying American Blockchains Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1665": {
   "congress": 119,
@@ -30280,7 +30280,7 @@
   "origin_chamber": "House",
   "title": "DIGITAL Applications Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1666": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1666?format=json",
@@ -30478,7 +30478,7 @@
   "origin_chamber": "House",
   "title": "Expediting Federal Broadband Deployment Reviews Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1682": {
   "congress": 119,
@@ -31435,7 +31435,7 @@
   "origin_chamber": "House",
   "title": "No Immigration Benefits for Hamas Terrorists Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1760": {
   "congress": 119,
@@ -31490,7 +31490,7 @@
   "origin_chamber": "House",
   "title": "Aligning SEC Regulations for the World Bank\u2019s International Development Association Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1765": {
   "congress": 119,
@@ -31787,7 +31787,7 @@
   "origin_chamber": "House",
   "title": "Promptly Ending Political Prosecutions and Executive Retaliation Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-179": {
   "congress": 119,
@@ -31985,7 +31985,7 @@
   "origin_chamber": "House",
   "title": "7(a) Loan Agent Oversight Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1805": {
   "congress": 119,
@@ -32128,7 +32128,7 @@
   "origin_chamber": "House",
   "title": "WOSB Accountability Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1817": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1817?format=json",
@@ -33382,7 +33382,7 @@
   "origin_chamber": "House",
   "title": "Anti-CBDC Surveillance State Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-192": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/192?format=json",
@@ -33745,7 +33745,7 @@
   "origin_chamber": "House",
   "title": "Unlocking our Domestic LNG Potential Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-195": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/195?format=json",
@@ -33855,7 +33855,7 @@
   "origin_chamber": "House",
   "title": "Deporting Fraudsters Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1959": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1959?format=json",
@@ -33998,7 +33998,7 @@
   "origin_chamber": "House",
   "title": "Lake Winnibigoshish Land Exchange Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-1970": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1970?format=json",
@@ -34713,7 +34713,7 @@
   "origin_chamber": "House",
   "title": "Returning SBA to Main Street Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2028": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2028?format=json",
@@ -35263,7 +35263,7 @@
   "origin_chamber": "House",
   "title": "To require the Federal Energy Regulatory Commission to extend the time period during which licensees are required to commence construction of certain hydropower projects.",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2073": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2073?format=json",
@@ -35549,7 +35549,7 @@
   "origin_chamber": "House",
   "title": "Protecting Our Nation\u2019s Capital Emergency Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2097": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2097?format=json",
@@ -35978,7 +35978,7 @@
   "origin_chamber": "House",
   "title": "Tribal Trust Land Homeownership Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2131": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2131?format=json",
@@ -36242,7 +36242,7 @@
   "origin_chamber": "House",
   "title": "AI PLAN Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2153": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2153?format=json",
@@ -36319,7 +36319,7 @@
   "origin_chamber": "House",
   "title": "Count the Crimes to Cut Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-216": {
   "congress": 119,
@@ -36682,7 +36682,7 @@
   "origin_chamber": "House",
   "title": "To modernize Federal firearms laws to account for advancements in technology and less-than-lethal weapons, and for other purposes.",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-219": {
   "congress": 119,
@@ -37430,7 +37430,7 @@
   "origin_chamber": "House",
   "title": "HUD Transparency Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2250": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2250?format=json",
@@ -37672,7 +37672,7 @@
   "origin_chamber": "House",
   "title": "Clergy Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2270": {
   "congress": 119,
@@ -37925,7 +37925,7 @@
   "origin_chamber": "House",
   "title": "World War II Women's Memorial Location Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2291": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2291?format=json",
@@ -37958,7 +37958,7 @@
   "origin_chamber": "House",
   "title": "Cormorant Relief Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2294": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2294?format=json",
@@ -38024,7 +38024,7 @@
   "origin_chamber": "House",
   "title": "Ensuring Workers Get PAID Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-23": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/23?format=json",
@@ -38200,7 +38200,7 @@
   "origin_chamber": "House",
   "title": "Tipped Employee Protection Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2313": {
   "congress": 119,
@@ -38618,7 +38618,7 @@
   "origin_chamber": "House",
   "title": "Bipartisan American Affordability and Jobs Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2348": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2348?format=json",
@@ -39069,7 +39069,7 @@
   "origin_chamber": "House",
   "title": "Financial Technology Protection Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2385": {
   "congress": 119,
@@ -39113,7 +39113,7 @@
   "origin_chamber": "House",
   "title": "Lower Elwha Klallam Tribe Project Lands Restoration Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2389": {
   "congress": 119,
@@ -39278,7 +39278,7 @@
   "origin_chamber": "House",
   "title": "Pit River Land Transfer Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2401": {
   "congress": 119,
@@ -39773,7 +39773,7 @@
   "origin_chamber": "House",
   "title": "Improving Disclosure for Investors Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2442": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2442?format=json",
@@ -40213,7 +40213,7 @@
   "origin_chamber": "House",
   "title": "Financial Exploitation Prevention Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2479": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2479?format=json",
@@ -40400,7 +40400,7 @@
   "origin_chamber": "House",
   "title": "Improving Care in Rural America Reauthorization Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2494": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2494?format=json",
@@ -40829,7 +40829,7 @@
   "origin_chamber": "House",
   "title": "Association Health Plans Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2529": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2529?format=json",
@@ -41159,7 +41159,7 @@
   "origin_chamber": "House",
   "title": "Freedom of Association in Higher Education Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2556": {
   "congress": 119,
@@ -41357,7 +41357,7 @@
   "origin_chamber": "House",
   "title": "Self-Insurance Protection Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2572": {
   "congress": 119,
@@ -41709,7 +41709,7 @@
   "origin_chamber": "House",
   "title": "No Tax Dollars for Terrorists Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2600": {
   "congress": 119,
@@ -41819,7 +41819,7 @@
   "origin_chamber": "House",
   "title": "Undersea Cable Protection Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2610": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2610?format=json",
@@ -42952,7 +42952,7 @@
   "origin_chamber": "House",
   "title": "FIRM Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2703": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2703?format=json",
@@ -44195,7 +44195,7 @@
   "origin_chamber": "House",
   "title": "Protecting Small Business Competitions Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2805": {
   "congress": 119,
@@ -44470,7 +44470,7 @@
   "origin_chamber": "House",
   "title": "To provide for the equitable settlement of certain Indian land disputes regarding land in Illinois, and for other purposes.",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2828": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2828?format=json",
@@ -44789,7 +44789,7 @@
   "origin_chamber": "House",
   "title": "Combating Organized Retail Crime Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2854": {
   "congress": 119,
@@ -44877,7 +44877,7 @@
   "origin_chamber": "House",
   "title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2861": {
   "congress": 119,
@@ -44998,7 +44998,7 @@
   "origin_chamber": "House",
   "title": "Working Families Flexibility Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2871": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2871?format=json",
@@ -46153,7 +46153,7 @@
   "origin_chamber": "House",
   "title": "Small Business Regulatory Reduction Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-2966": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2966?format=json",
@@ -46780,7 +46780,7 @@
   "origin_chamber": "House",
   "title": "National Coal Council Reestablishment Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3016": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3016?format=json",
@@ -47352,7 +47352,7 @@
   "origin_chamber": "House",
   "title": "Promoting Cross-border Energy Infrastructure Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3063": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3063?format=json",
@@ -48716,7 +48716,7 @@
   "origin_chamber": "House",
   "title": "Made in America Manufacturing Finance Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3175": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3175?format=json",
@@ -48870,7 +48870,7 @@
   "origin_chamber": "House",
   "title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3188": {
   "congress": 119,
@@ -48914,7 +48914,7 @@
   "origin_chamber": "House",
   "title": "BRAVE Burma Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3191": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3191?format=json",
@@ -49409,7 +49409,7 @@
   "origin_chamber": "House",
   "title": "Financial Institution Regulatory Tailoring Enhancement Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3231": {
   "congress": 119,
@@ -50289,7 +50289,7 @@
   "origin_chamber": "House",
   "title": "Healthy Start Reauthorization Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3303": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3303?format=json",
@@ -50542,7 +50542,7 @@
   "origin_chamber": "House",
   "title": "Helping Startups Continue To Grow Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3324": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3324?format=json",
@@ -50729,7 +50729,7 @@
   "origin_chamber": "House",
   "title": "Equal Opportunity for All Investors Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-334": {
   "congress": 119,
@@ -50751,7 +50751,7 @@
   "origin_chamber": "House",
   "title": "Modernizing Access to Our Public Oceans Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3341": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3341?format=json",
@@ -50839,7 +50839,7 @@
   "origin_chamber": "House",
   "title": "Accredited Investor Definition Review Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3349": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3349?format=json",
@@ -50883,7 +50883,7 @@
   "origin_chamber": "House",
   "title": "Improving Access to Small Business Information Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3352": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3352?format=json",
@@ -50949,7 +50949,7 @@
   "origin_chamber": "House",
   "title": "Enhancing Multi-Class Share Disclosures Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3358": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3358?format=json",
@@ -51213,7 +51213,7 @@
   "origin_chamber": "House",
   "title": "HUMPS Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-338": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/338?format=json",
@@ -51235,7 +51235,7 @@
   "origin_chamber": "House",
   "title": "TAILOR Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3381": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3381?format=json",
@@ -51257,7 +51257,7 @@
   "origin_chamber": "House",
   "title": "Small Entity Update Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3383": {
   "congress": 119,
@@ -51268,7 +51268,7 @@
   "origin_chamber": "House",
   "title": "Incentivizing New Ventures and Economic Strength Through Capital Formation Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3384": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3384?format=json",
@@ -51411,7 +51411,7 @@
   "origin_chamber": "House",
   "title": "Middle Market IPO Cost Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3396": {
   "congress": 119,
@@ -52379,7 +52379,7 @@
   "origin_chamber": "House",
   "title": "Federal Mechanical Insulation Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3475": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3475?format=json",
@@ -52500,7 +52500,7 @@
   "origin_chamber": "House",
   "title": "Business Owners Protection Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3485": {
   "congress": 119,
@@ -54249,7 +54249,7 @@
   "origin_chamber": "House",
   "title": "State Planning for Reliability and Affordability Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3629": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3629?format=json",
@@ -54304,7 +54304,7 @@
   "origin_chamber": "House",
   "title": "Power Plant Reliability Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3633": {
   "congress": 119,
@@ -54458,7 +54458,7 @@
   "origin_chamber": "House",
   "title": "ACCESS Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3646": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3646?format=json",
@@ -54733,7 +54733,7 @@
   "origin_chamber": "House",
   "title": "Improving Interagency Coordination for Pipeline Reviews Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3669": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3669?format=json",
@@ -54788,7 +54788,7 @@
   "origin_chamber": "House",
   "title": "Securities Research Modernization Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3673": {
   "congress": 119,
@@ -54799,7 +54799,7 @@
   "origin_chamber": "House",
   "title": "Small Business Investor Capital Access Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3674": {
   "congress": 119,
@@ -55327,7 +55327,7 @@
   "origin_chamber": "House",
   "title": "Systemic Risk Authority Transparency Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3717": {
   "congress": 119,
@@ -56735,7 +56735,7 @@
   "origin_chamber": "House",
   "title": "Florida Safe Seas Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3832": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3832?format=json",
@@ -57043,7 +57043,7 @@
   "origin_chamber": "House",
   "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3858": {
   "congress": 119,
@@ -58022,7 +58022,7 @@
   "origin_chamber": "House",
   "title": "Wabeno Economic Development Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-3938": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/3938?format=json",
@@ -58286,7 +58286,7 @@
   "origin_chamber": "House",
   "title": "Protecting Private Job Creators Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-396": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/396?format=json",
@@ -60013,7 +60013,7 @@
   "origin_chamber": "House",
   "title": "Unrecognized Southeast Alaska Native Communities Recognition and Compensation Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-410": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/410?format=json",
@@ -60398,7 +60398,7 @@
   "origin_chamber": "House",
   "title": "Small Business Relief Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4131": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4131?format=json",
@@ -60893,7 +60893,7 @@
   "origin_chamber": "House",
   "title": "SEED Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4172": {
   "congress": 119,
@@ -61476,7 +61476,7 @@
   "origin_chamber": "House",
   "title": "National Wildlife Refuge System Invasive Species Strike Team Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-422": {
   "congress": 119,
@@ -61707,7 +61707,7 @@
   "origin_chamber": "House",
   "title": "DLARA",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4239": {
   "congress": 119,
@@ -61762,7 +61762,7 @@
   "origin_chamber": "House",
   "title": "Innovate Less Lethal to De-Escalate Tax Modernization Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4243": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4243?format=json",
@@ -62268,7 +62268,7 @@
   "origin_chamber": "House",
   "title": "Small Cemetery Conveyance Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4285": {
   "congress": 119,
@@ -62279,7 +62279,7 @@
   "origin_chamber": "House",
   "title": "STARS Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4286": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4286?format=json",
@@ -63027,7 +63027,7 @@
   "origin_chamber": "House",
   "title": "PEACE Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4347": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4347?format=json",
@@ -63071,7 +63071,7 @@
   "origin_chamber": "House",
   "title": "Direct Hire To Fight Fires",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4350": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4350?format=json",
@@ -63269,7 +63269,7 @@
   "origin_chamber": "House",
   "title": "Save Local Business Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4367": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4367?format=json",
@@ -63973,7 +63973,7 @@
   "origin_chamber": "House",
   "title": "No New Burma Funds Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4424": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4424?format=json",
@@ -64457,7 +64457,7 @@
   "origin_chamber": "House",
   "title": "To amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993.",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4464": {
   "congress": 119,
@@ -65447,7 +65447,7 @@
   "origin_chamber": "House",
   "title": "American Access to Banking Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4545": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4545?format=json",
@@ -65524,7 +65524,7 @@
   "origin_chamber": "House",
   "title": "United States Grain Standards Reauthorization Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4551": {
   "congress": 119,
@@ -66041,7 +66041,7 @@
   "origin_chamber": "House",
   "title": "SHOWER Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4594": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4594?format=json",
@@ -66415,7 +66415,7 @@
   "origin_chamber": "House",
   "title": "Muhammad Ali American Boxing Revival Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4625": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4625?format=json",
@@ -66437,7 +66437,7 @@
   "origin_chamber": "House",
   "title": "Home Appliance Protection and Affordability Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4627": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4627?format=json",
@@ -66580,7 +66580,7 @@
   "origin_chamber": "House",
   "title": "Federal Working Animal Protection Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4639": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4639?format=json",
@@ -68307,7 +68307,7 @@
   "origin_chamber": "House",
   "title": "Promoting New Bank Formation Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4780": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4780?format=json",
@@ -68494,7 +68494,7 @@
   "origin_chamber": "House",
   "title": "Protect Economic and Academic Freedom Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-4796": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/4796?format=json",
@@ -73257,7 +73257,7 @@
   "origin_chamber": "House",
   "title": "Affordable HOMES Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5185": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5185?format=json",
@@ -73884,7 +73884,7 @@
   "origin_chamber": "House",
   "title": "Skills-Based Federal Contracting Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5236": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5236?format=json",
@@ -74269,7 +74269,7 @@
   "origin_chamber": "House",
   "title": "American Franchise Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5268": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5268?format=json",
@@ -74379,7 +74379,7 @@
   "origin_chamber": "House",
   "title": "Community Bank LIFT Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5277": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5277?format=json",
@@ -74423,7 +74423,7 @@
   "origin_chamber": "House",
   "title": "Post-Disaster Reforestation and Restoration Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5280": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5280?format=json",
@@ -75094,7 +75094,7 @@
   "origin_chamber": "House",
   "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5335": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5335?format=json",
@@ -75215,7 +75215,7 @@
   "origin_chamber": "House",
   "title": "Kleptocracy Asset Recovery Rewards Program Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5345": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5345?format=json",
@@ -75237,7 +75237,7 @@
   "origin_chamber": "House",
   "title": "Fair and Accountable IRS Reviews Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5347": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5347?format=json",
@@ -75270,7 +75270,7 @@
   "origin_chamber": "House",
   "title": "TAS Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-535": {
   "congress": 119,
@@ -75479,7 +75479,7 @@
   "origin_chamber": "House",
   "title": "Doug LaMalfa Federal Disaster Tax Relief Certainty Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5367": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5367?format=json",
@@ -76128,7 +76128,7 @@
   "origin_chamber": "House",
   "title": "Enhancing Administrative Reviews for Broadband Deployment Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-542": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/542?format=json",
@@ -77085,7 +77085,7 @@
   "origin_chamber": "House",
   "title": "Small Business Health Options Awareness Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5499": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5499?format=json",
@@ -77844,7 +77844,7 @@
   "origin_chamber": "House",
   "title": "Protecting Access for Hunters and Anglers Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5560": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5560?format=json",
@@ -80506,7 +80506,7 @@
   "origin_chamber": "House",
   "title": "Improving SBA Engagement on Employee Ownership Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5779": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5779?format=json",
@@ -80627,7 +80627,7 @@
   "origin_chamber": "House",
   "title": "504 Program Risk Oversight Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5789": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5789?format=json",
@@ -82134,7 +82134,7 @@
   "origin_chamber": "House",
   "title": "To authorize leases of up to 99 years for land held in trust for federally recognized Indian Tribes.",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-5911": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/5911?format=json",
@@ -87238,7 +87238,7 @@
   "origin_chamber": "House",
   "title": "TAKE IT DOWN Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6330": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6330?format=json",
@@ -87997,7 +87997,7 @@
   "origin_chamber": "House",
   "title": "Home School Graduation Recognition Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6393": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6393?format=json",
@@ -88481,7 +88481,7 @@
   "origin_chamber": "House",
   "title": "New Opportunities for Business Ownership and Self-Sufficiency Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6432": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6432?format=json",
@@ -89251,7 +89251,7 @@
   "origin_chamber": "House",
   "title": "Taxpayer Notification and Privacy Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6496": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6496?format=json",
@@ -89284,7 +89284,7 @@
   "origin_chamber": "House",
   "title": "Student Financial Clarity Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6499": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6499?format=json",
@@ -89350,7 +89350,7 @@
   "origin_chamber": "House",
   "title": "College Financial Aid Clarity Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6503": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6503?format=json",
@@ -89394,7 +89394,7 @@
   "origin_chamber": "House",
   "title": "Taxpayer Due Process Enhancement Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6507": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6507?format=json",
@@ -89823,7 +89823,7 @@
   "origin_chamber": "House",
   "title": "Regulation A+ Improvement Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6542": {
   "congress": 119,
@@ -91990,7 +91990,7 @@
   "origin_chamber": "House",
   "title": "James T. Woods Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-672": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/672?format=json",
@@ -93101,7 +93101,7 @@
   "origin_chamber": "House",
   "title": "To amend the Act of August 9, 1955 (commonly known as the \u201cLong-Term Leasing Act\u201d), to authorize leases of up to 99 years for land in the Mashpee Wampanoag Tribe Reservation and land held in trust for the Wampanoag Tribe of Gay Head (Aquinnah), and for other purposes",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6810": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6810?format=json",
@@ -94883,7 +94883,7 @@
   "origin_chamber": "House",
   "title": "BARCODE Efficiency Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6957": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6957?format=json",
@@ -95147,7 +95147,7 @@
   "origin_chamber": "House",
   "title": "Preserving Integrity in Immigration Benefits Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-6979": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/6979?format=json",
@@ -95532,7 +95532,7 @@
   "origin_chamber": "House",
   "title": "Stop Insider Trading Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7009": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7009?format=json",
@@ -96478,7 +96478,7 @@
   "origin_chamber": "House",
   "title": "Equitable Access to School Facilities Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7087": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7087?format=json",
@@ -96984,7 +96984,7 @@
   "origin_chamber": "House",
   "title": "Restoring the Secondary Trading Market Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7128": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7128?format=json",
@@ -98568,7 +98568,7 @@
   "origin_chamber": "House",
   "title": "SECURE Grid Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7258": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7258?format=json",
@@ -100262,7 +100262,7 @@
   "origin_chamber": "House",
   "title": "Native American Entrepreneurial Opportunity Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7397": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7397?format=json",
@@ -100339,7 +100339,7 @@
   "origin_chamber": "House",
   "title": "Small Business Lending Fraud Prevention Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7402": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7402?format=json",
@@ -101164,7 +101164,7 @@
   "origin_chamber": "House",
   "title": "Stop Chinese Fentanyl Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7470": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7470?format=json",
@@ -102352,7 +102352,7 @@
   "origin_chamber": "House",
   "title": "Farm, Food, and National Security Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7568": {
   "congress": 119,
@@ -102924,7 +102924,7 @@
   "origin_chamber": "House",
   "title": "ROTOR Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7614": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7614?format=json",
@@ -102979,7 +102979,7 @@
   "origin_chamber": "House",
   "title": "American Battlefield Protection Program Amendments Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7619": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7619?format=json",
@@ -103507,7 +103507,7 @@
   "origin_chamber": "House",
   "title": "Stop the Sexualization of Children Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7662": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7662?format=json",
@@ -103694,7 +103694,7 @@
   "origin_chamber": "House",
   "title": "Closing the Provider Fraud Gap Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7678": {
   "congress": 119,
@@ -104233,7 +104233,7 @@
   "origin_chamber": "House",
   "title": "Child Care Payment Integrity and Fraud Accountability Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7721": {
   "congress": 119,
@@ -104244,7 +104244,7 @@
   "origin_chamber": "House",
   "title": "CRACKDOWN Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7722": {
   "congress": 119,
@@ -104255,7 +104255,7 @@
   "origin_chamber": "House",
   "title": "Child Care Integrity Monitoring Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7723": {
   "congress": 119,
@@ -104266,7 +104266,7 @@
   "origin_chamber": "House",
   "title": "Safeguarding Taxpayer Dollars in Child Care Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7724": {
   "congress": 119,
@@ -104277,7 +104277,7 @@
   "origin_chamber": "House",
   "title": "No Waivers for Fraud Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7725": {
   "congress": 119,
@@ -104288,7 +104288,7 @@
   "origin_chamber": "House",
   "title": "Stop Child Care Fraud Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7726": {
   "congress": 119,
@@ -104299,7 +104299,7 @@
   "origin_chamber": "House",
   "title": "Stop Child Care Scams Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7727": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7727?format=json",
@@ -106048,7 +106048,7 @@
   "origin_chamber": "House",
   "title": "Plain Language in Contracting Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7870": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7870?format=json",
@@ -106279,7 +106279,7 @@
   "origin_chamber": "House",
   "title": "AWRC Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-789": {
   "congress": 119,
@@ -106290,7 +106290,7 @@
   "origin_chamber": "House",
   "title": "Transparency and Predictability in Small Business Opportunities Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7890": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7890?format=json",
@@ -106345,7 +106345,7 @@
   "origin_chamber": "House",
   "title": "Truman Scholarship Clean House Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-7895": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/7895?format=json",
@@ -109381,7 +109381,7 @@
   "origin_chamber": "House",
   "title": "Fair Credit Reporting Reseller Accuracy Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8142": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8142?format=json",
@@ -110822,7 +110822,7 @@
   "origin_chamber": "House",
   "title": "COVID Fraud Transparency Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8260": {
   "congress": 119,
@@ -111042,7 +111042,7 @@
   "origin_chamber": "House",
   "title": "Fostering the Use of Technology to Uphold Regulatory Effectiveness in Supervision Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8279": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8279?format=json",
@@ -111141,7 +111141,7 @@
   "origin_chamber": "House",
   "title": "Protecting Americans\u2019 Retirement Savings From Politics Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8287": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8287?format=json",
@@ -111471,7 +111471,7 @@
   "origin_chamber": "House",
   "title": "Fraud Prevention and Accountability Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8313": {
   "congress": 119,
@@ -112406,7 +112406,7 @@
   "origin_chamber": "House",
   "title": "No FED in West Texas Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8390": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8390?format=json",
@@ -113319,7 +113319,7 @@
   "origin_chamber": "House",
   "title": "Stopping Fraudulent Payments Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8465": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8465?format=json",
@@ -115849,7 +115849,7 @@
   "origin_chamber": "House",
   "title": "Bank Fraud Technology Advancement Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8672": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8672?format=json",
@@ -117433,7 +117433,7 @@
   "origin_chamber": "House",
   "title": "National Defense Authorization Act for Fiscal Year 2027",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8801": {
   "congress": 119,
@@ -117906,7 +117906,7 @@
   "origin_chamber": "House",
   "title": "To prohibit individuals who are not citizens of the United States from voting in elections in the District of Columbia and to repeal the Local Resident Voting Rights Amendment Act of 2022.",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8840": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8840?format=json",
@@ -118302,7 +118302,7 @@
   "origin_chamber": "House",
   "title": "Preventing Waste, Fraud, and Abuse in TANF Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8873": {
   "congress": 119,
@@ -118313,7 +118313,7 @@
   "origin_chamber": "House",
   "title": "Recover COVID Unemployment Fraud in Banks Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8874": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8874?format=json",
@@ -118379,7 +118379,7 @@
   "origin_chamber": "House",
   "title": "Oversight and Transparency for Small Business Certifications Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-888": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/888?format=json",
@@ -118401,7 +118401,7 @@
   "origin_chamber": "House",
   "title": "Small Business Cybersecurity Assistance Evaluation Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8881": {
   "congress": 119,
@@ -118412,7 +118412,7 @@
   "origin_chamber": "House",
   "title": "SBA Artificial Intelligence Utilization Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8882": {
   "congress": 119,
@@ -118423,7 +118423,7 @@
   "origin_chamber": "House",
   "title": "Main Street Competes Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8883": {
   "congress": 119,
@@ -118445,7 +118445,7 @@
   "origin_chamber": "House",
   "title": "Removing Barriers to Work for Disabled Americans Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-8885": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8885?format=json",
@@ -121701,7 +121701,7 @@
   "origin_chamber": "House",
   "title": "Small Business Technological Advancement Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-9150": {
   "congress": 119,
@@ -123923,7 +123923,7 @@
   "origin_chamber": "House",
   "title": "STOP Payments Fraud Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-9332": {
   "congress": 119,
@@ -124759,7 +124759,7 @@
   "origin_chamber": "House",
   "title": "FAIR Exams Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-9400": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9400?format=json",
@@ -124880,7 +124880,7 @@
   "origin_chamber": "House",
   "title": "Small LENDER Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-9410": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9410?format=json",
@@ -127685,7 +127685,7 @@
   "origin_chamber": "House",
   "title": "Earth MRI Reauthorization Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-9641": {
   "congress": 119,
@@ -128675,7 +128675,7 @@
   "origin_chamber": "House",
   "title": "Fair Treatment of Religious Organizations Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-9723": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9723?format=json",
@@ -129126,7 +129126,7 @@
   "origin_chamber": "House",
   "title": "1071 Repeal to Protect Small Business Lending Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-9760": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9760?format=json",
@@ -129269,7 +129269,7 @@
   "origin_chamber": "House",
   "title": "Stopping Foreign Influence in Elections Act of 2026",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-9772": {
   "congress": 119,
@@ -129280,7 +129280,7 @@
   "origin_chamber": "House",
   "title": "Foreign Funding Transparency Act",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-9773": {
   "congress": 119,
@@ -129489,7 +129489,7 @@
   "origin_chamber": "House",
   "title": "AM Radio for Every Vehicle Act of 2025",
   "type": "HR",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-hr-9790": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/9790?format=json",
@@ -151489,7 +151489,7 @@
   "origin_chamber": "Senate",
   "title": "Assisting Small Businesses Not Fraudsters Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1048": {
   "congress": 119,
@@ -152039,7 +152039,7 @@
   "origin_chamber": "Senate",
   "title": "Coordinated Support for Rural Small Businesses Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1094": {
   "congress": 119,
@@ -152094,7 +152094,7 @@
   "origin_chamber": "Senate",
   "title": "Opioid Overdose Data Collection Enhancement Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1099": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1099?format=json",
@@ -154107,7 +154107,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1263": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1263?format=json",
@@ -154415,7 +154415,7 @@
   "origin_chamber": "Senate",
   "title": "Finger Lakes National Heritage Area Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1289": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1289?format=json",
@@ -154767,7 +154767,7 @@
   "origin_chamber": "Senate",
   "title": "Strong Communities Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1317": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1317?format=json",
@@ -154833,7 +154833,7 @@
   "origin_chamber": "Senate",
   "title": "Moab UMTRA Project Transition Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1322": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1322?format=json",
@@ -155185,7 +155185,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to modify the boundaries of the Talladega National Forest, and for other purposes.",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1351": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1351?format=json",
@@ -155218,7 +155218,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1354": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1354?format=json",
@@ -155405,7 +155405,7 @@
   "origin_chamber": "Senate",
   "title": "Protecting Global Fisheries Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-137": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/137?format=json",
@@ -155493,7 +155493,7 @@
   "origin_chamber": "Senate",
   "title": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1377": {
   "congress": 119,
@@ -156549,7 +156549,7 @@
   "origin_chamber": "Senate",
   "title": "Fix Our Forests Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1463": {
   "congress": 119,
@@ -156560,7 +156560,7 @@
   "origin_chamber": "Senate",
   "title": "Finding ORE Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1464": {
   "congress": 119,
@@ -156736,7 +156736,7 @@
   "origin_chamber": "Senate",
   "title": "Countering Wrongful Detention Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1479": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1479?format=json",
@@ -157187,7 +157187,7 @@
   "origin_chamber": "Senate",
   "title": "Quinault Indian Nation Land Transfer Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1515": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1515?format=json",
@@ -157209,7 +157209,7 @@
   "origin_chamber": "Senate",
   "title": "Cahokia Mounds Mississippian Culture Study Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1517": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1517?format=json",
@@ -157528,7 +157528,7 @@
   "origin_chamber": "Senate",
   "title": "Uyghur Policy Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1543": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1543?format=json",
@@ -157682,7 +157682,7 @@
   "origin_chamber": "Senate",
   "title": "Made in America Manufacturing Finance Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1556": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1556?format=json",
@@ -157781,7 +157781,7 @@
   "origin_chamber": "Senate",
   "title": "Retired Law Enforcement Officers Continuing Service Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1564": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1564?format=json",
@@ -157891,7 +157891,7 @@
   "origin_chamber": "Senate",
   "title": "Federal Carjacking Enforcement Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1573": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1573?format=json",
@@ -157968,7 +157968,7 @@
   "origin_chamber": "Senate",
   "title": "PARTNER with ASEAN, CERN, and PIF Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-158": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/158?format=json",
@@ -158166,7 +158166,7 @@
   "origin_chamber": "Senate",
   "title": "Improving Police CARE Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1596": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1596?format=json",
@@ -158265,7 +158265,7 @@
   "origin_chamber": "Senate",
   "title": "Mathematical and Statistical Modeling Education Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1603": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1603?format=json",
@@ -158716,7 +158716,7 @@
   "origin_chamber": "Senate",
   "title": "Midnight Rules Relief Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1640": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1640?format=json",
@@ -159189,7 +159189,7 @@
   "origin_chamber": "Senate",
   "title": "Virginia Wilderness Additions Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1681": {
   "congress": 119,
@@ -159475,7 +159475,7 @@
   "origin_chamber": "Senate",
   "title": "Rural Small Business Resilience Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1704": {
   "congress": 119,
@@ -159816,7 +159816,7 @@
   "origin_chamber": "Senate",
   "title": "COUNTER Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1732": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1732?format=json",
@@ -159970,7 +159970,7 @@
   "origin_chamber": "Senate",
   "title": "PORCUPINE Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1745": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1745?format=json",
@@ -160410,7 +160410,7 @@
   "origin_chamber": "Senate",
   "title": "Mexico Security Assistance Accountability Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1781": {
   "congress": 119,
@@ -160652,7 +160652,7 @@
   "origin_chamber": "Senate",
   "title": "Protecting First Responders from Secondary Exposure Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1800": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1800?format=json",
@@ -160762,7 +160762,7 @@
   "origin_chamber": "Senate",
   "title": "Drone Espionage Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-181": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/181?format=json",
@@ -161004,7 +161004,7 @@
   "origin_chamber": "Senate",
   "title": "STOP CSAM Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-183": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/183?format=json",
@@ -161576,7 +161576,7 @@
   "origin_chamber": "Senate",
   "title": "Stratton Ridge Air Force Memorial Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1877": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1877?format=json",
@@ -161664,7 +161664,7 @@
   "origin_chamber": "Senate",
   "title": "DISRUPT Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1884": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1884?format=json",
@@ -162863,7 +162863,7 @@
   "origin_chamber": "Senate",
   "title": "Strategic Grazing to Reduce Risk of Wildfire Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-1982": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/1982?format=json",
@@ -163083,7 +163083,7 @@
   "origin_chamber": "Senate",
   "title": "Secure America Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-20": {
   "congress": 119,
@@ -163325,7 +163325,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to modify certain limitations and exclusions regarding defense articles and requirements regarding security assistance and sales with respect to the Republic of Cyprus.",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2019": {
   "congress": 119,
@@ -164348,7 +164348,7 @@
   "origin_chamber": "Senate",
   "title": "Ralph David Abernathy, Sr., National Historic Site Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2103": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2103?format=json",
@@ -165140,7 +165140,7 @@
   "origin_chamber": "Senate",
   "title": "Rural Hospital Cybersecurity Enhancement Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-217": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/217?format=json",
@@ -165767,7 +165767,7 @@
   "origin_chamber": "Senate",
   "title": "Whole Milk for Healthy Kids Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2220": {
   "congress": 119,
@@ -165954,7 +165954,7 @@
   "origin_chamber": "Senate",
   "title": "Diesel Emissions Reduction Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2236": {
   "congress": 119,
@@ -165965,7 +165965,7 @@
   "origin_chamber": "Senate",
   "title": "YALI Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2237": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2237?format=json",
@@ -166163,7 +166163,7 @@
   "origin_chamber": "Senate",
   "title": "Saving Lives and Taxpayer Dollars Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2253": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2253?format=json",
@@ -166680,7 +166680,7 @@
   "origin_chamber": "Senate",
   "title": "National Defense Authorization Act for Fiscal Year 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2297": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2297?format=json",
@@ -166757,7 +166757,7 @@
   "origin_chamber": "Senate",
   "title": "Improving Care in Rural America Reauthorization Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2302": {
   "congress": 119,
@@ -166966,7 +166966,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to designate the Federal building located at 300 West Congress Street in Tucson, Arizona, as the \"Raul M. Grijalva Federal Building\".",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-232": {
   "congress": 119,
@@ -167582,7 +167582,7 @@
   "origin_chamber": "Senate",
   "title": "Honoring Our Fallen Heroes Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2370": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2370?format=json",
@@ -167923,7 +167923,7 @@
   "origin_chamber": "Senate",
   "title": "Kay Hagan Tick Reauthorization Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2399": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2399?format=json",
@@ -168385,7 +168385,7 @@
   "origin_chamber": "Senate",
   "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2438": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2438?format=json",
@@ -168429,7 +168429,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2441": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2441?format=json",
@@ -169672,7 +169672,7 @@
   "origin_chamber": "Senate",
   "title": "GUARD Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2545": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2545?format=json",
@@ -169716,7 +169716,7 @@
   "origin_chamber": "Senate",
   "title": "Shawnee National Forest Conservation Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2549": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2549?format=json",
@@ -169749,7 +169749,7 @@
   "origin_chamber": "Senate",
   "title": "Critical Minerals Partnership Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2551": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2551?format=json",
@@ -170079,7 +170079,7 @@
   "origin_chamber": "Senate",
   "title": "Strengthening the Rule of Law in the Brazilian Amazon Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2579": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2579?format=json",
@@ -170673,7 +170673,7 @@
   "origin_chamber": "Senate",
   "title": "Strengthening United States Leadership at the IDB Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2627": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2627?format=json",
@@ -171047,7 +171047,7 @@
   "origin_chamber": "Senate",
   "title": "STOP China and Russia Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2658": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2658?format=json",
@@ -171817,7 +171817,7 @@
   "origin_chamber": "Senate",
   "title": "Protect Infant Formula from Contamination Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2720": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2720?format=json",
@@ -171850,7 +171850,7 @@
   "origin_chamber": "Senate",
   "title": "Taiwan Energy Security and Anti-Embargo Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2723": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2723?format=json",
@@ -171938,7 +171938,7 @@
   "origin_chamber": "Senate",
   "title": "Small Business Child Care Investment Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2730": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2730?format=json",
@@ -172422,7 +172422,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes.",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2770": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2770?format=json",
@@ -173643,7 +173643,7 @@
   "origin_chamber": "Senate",
   "title": "Marcella LeBeau Recognition Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2870": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2870?format=json",
@@ -173742,7 +173742,7 @@
   "origin_chamber": "Senate",
   "title": "Great Lakes Fishery Research Reauthorization Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2879": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2879?format=json",
@@ -173786,7 +173786,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2882": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2882?format=json",
@@ -174072,7 +174072,7 @@
   "origin_chamber": "Senate",
   "title": "SHADOW Fleet Sanctions Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2905": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2905?format=json",
@@ -174237,7 +174237,7 @@
   "origin_chamber": "Senate",
   "title": "REPO Implementation Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2919": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2919?format=json",
@@ -174633,7 +174633,7 @@
   "origin_chamber": "Senate",
   "title": "Scam Compound Accountability and Mobilization Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2951": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2951?format=json",
@@ -174754,7 +174754,7 @@
   "origin_chamber": "Senate",
   "title": "Deter PRC Aggression Against Taiwan Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2961": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2961?format=json",
@@ -174963,7 +174963,7 @@
   "origin_chamber": "Senate",
   "title": "Designating the Russian Federation as a State Sponsor of Terrorism Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2979": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/2979?format=json",
@@ -174985,7 +174985,7 @@
   "origin_chamber": "Senate",
   "title": "Returning SBA to Main Street Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-2980": {
   "congress": 119,
@@ -175249,7 +175249,7 @@
   "origin_chamber": "Senate",
   "title": "DLARA",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3000": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3000?format=json",
@@ -175304,7 +175304,7 @@
   "origin_chamber": "Senate",
   "title": "Upper Price River Watershed Project Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3005": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3005?format=json",
@@ -175381,7 +175381,7 @@
   "origin_chamber": "Senate",
   "title": "21st Century Dyslexia Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3011": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3011?format=json",
@@ -176404,7 +176404,7 @@
   "origin_chamber": "Senate",
   "title": "An original bill to require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3096": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3096?format=json",
@@ -177603,7 +177603,7 @@
   "origin_chamber": "Senate",
   "title": "Monterey Bay National Heritage Area Study Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3196": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3196?format=json",
@@ -178252,7 +178252,7 @@
   "origin_chamber": "Senate",
   "title": "Strategic Subsea Cables Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-325": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/325?format=json",
@@ -178989,7 +178989,7 @@
   "origin_chamber": "Senate",
   "title": "HALT Fentanyl Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3310": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3310?format=json",
@@ -179110,7 +179110,7 @@
   "origin_chamber": "Senate",
   "title": "Holocaust Education and Antisemitism Lessons Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3320": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3320?format=json",
@@ -180925,7 +180925,7 @@
   "origin_chamber": "Senate",
   "title": "Brownfields Reauthorization Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3470": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3470?format=json",
@@ -181200,7 +181200,7 @@
   "origin_chamber": "Senate",
   "title": "Carson City Public Land Correction Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3495": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3495?format=json",
@@ -181222,7 +181222,7 @@
   "origin_chamber": "Senate",
   "title": "United States Legal Gold and Mining Partnership Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3497": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3497?format=json",
@@ -181398,7 +181398,7 @@
   "origin_chamber": "Senate",
   "title": "STEWARD Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3510": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3510?format=json",
@@ -181783,7 +181783,7 @@
   "origin_chamber": "Senate",
   "title": "Upper Raritan River Watershed Wild and Scenic River Study Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3543": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3543?format=json",
@@ -182333,7 +182333,7 @@
   "origin_chamber": "Senate",
   "title": "RISE Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-359": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/359?format=json",
@@ -183389,7 +183389,7 @@
   "origin_chamber": "Senate",
   "title": "American Decade of Sports Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3677": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3677?format=json",
@@ -183972,7 +183972,7 @@
   "origin_chamber": "Senate",
   "title": "Western South Dakota Water Supply Project Feasibility Study Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3725": {
   "congress": 119,
@@ -183983,7 +183983,7 @@
   "origin_chamber": "Senate",
   "title": "Lewis and Clark Regional Water System Expansion Feasibility Study Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3726": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3726?format=json",
@@ -184104,7 +184104,7 @@
   "origin_chamber": "Senate",
   "title": "Dakota Mainstem Water Supply Project Feasibility Study Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3737": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3737?format=json",
@@ -184236,7 +184236,7 @@
   "origin_chamber": "Senate",
   "title": "Home School Graduation Recognition Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3748": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3748?format=json",
@@ -184841,7 +184841,7 @@
   "origin_chamber": "Senate",
   "title": "Safe Access to Cash Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3799": {
   "congress": 119,
@@ -186095,7 +186095,7 @@
   "origin_chamber": "Senate",
   "title": "BADGES for Native Communities Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3900": {
   "congress": 119,
@@ -186381,7 +186381,7 @@
   "origin_chamber": "Senate",
   "title": "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3924": {
   "congress": 119,
@@ -187107,7 +187107,7 @@
   "origin_chamber": "Senate",
   "title": "United States Commission on International Religious Freedom Reauthorization Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-3985": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/3985?format=json",
@@ -187426,7 +187426,7 @@
   "origin_chamber": "Senate",
   "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-401": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/401?format=json",
@@ -188493,7 +188493,7 @@
   "origin_chamber": "Senate",
   "title": "State-Based Education Loan Awareness Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4098": {
   "congress": 119,
@@ -189021,7 +189021,7 @@
   "origin_chamber": "Senate",
   "title": "ADS for Mental Health Services Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4140": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4140?format=json",
@@ -189626,7 +189626,7 @@
   "origin_chamber": "Senate",
   "title": "Reauthorizing Support and Treatment for Officers in Crisis Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4190": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4190?format=json",
@@ -190220,7 +190220,7 @@
   "origin_chamber": "Senate",
   "title": "Endless Mountains National Heritage Area Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4239": {
   "congress": 119,
@@ -190473,7 +190473,7 @@
   "origin_chamber": "Senate",
   "title": "Blue Skies for Taiwan Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-426": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/426?format=json",
@@ -193883,7 +193883,7 @@
   "origin_chamber": "Senate",
   "title": "Washington\u2019s Trail\u20141753 National Historic Trail Feasibility Study Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4539": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4539?format=json",
@@ -194279,7 +194279,7 @@
   "origin_chamber": "Senate",
   "title": "U.S. Tech PATH Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4571": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4571?format=json",
@@ -194356,7 +194356,7 @@
   "origin_chamber": "Senate",
   "title": "Reassessing the United States-Tanzania Bilateral Relationship Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4578": {
   "congress": 119,
@@ -194576,7 +194576,7 @@
   "origin_chamber": "Senate",
   "title": "Mullica River Watershed Wild and Scenic River Study Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4596": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4596?format=json",
@@ -194653,7 +194653,7 @@
   "origin_chamber": "Senate",
   "title": "South China Sea Strategy Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4601": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4601?format=json",
@@ -195423,7 +195423,7 @@
   "origin_chamber": "Senate",
   "title": "BANNED in Latin America Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4666": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4666?format=json",
@@ -195456,7 +195456,7 @@
   "origin_chamber": "Senate",
   "title": "Protect College Sports Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4669": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4669?format=json",
@@ -195929,7 +195929,7 @@
   "origin_chamber": "Senate",
   "title": "Arctic Security and Diplomacy Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4709": {
   "congress": 119,
@@ -195940,7 +195940,7 @@
   "origin_chamber": "Senate",
   "title": "UNLOCK AUKUS Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-471": {
   "congress": 119,
@@ -196116,7 +196116,7 @@
   "origin_chamber": "Senate",
   "title": "Eliminate PRC Organized Crime Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4724": {
   "congress": 119,
@@ -196853,7 +196853,7 @@
   "origin_chamber": "Senate",
   "title": "National Defense Authorization Act for Fiscal Year 2027",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4785": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4785?format=json",
@@ -197898,7 +197898,7 @@
   "origin_chamber": "Senate",
   "title": "Earth MRI Reauthorization Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4871": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4871?format=json",
@@ -199031,7 +199031,7 @@
   "origin_chamber": "Senate",
   "title": "Railroad Retirement Board Stability Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-4966": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/4966?format=json",
@@ -202760,7 +202760,7 @@
   "origin_chamber": "Senate",
   "title": "Prescription Pricing for the People Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-5270": {
   "congress": 119,
@@ -204223,7 +204223,7 @@
   "origin_chamber": "Senate",
   "title": "PROTECT Our Children Reauthorization Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-5390": {
   "congress": 119,
@@ -204839,7 +204839,7 @@
   "origin_chamber": "Senate",
   "title": "Mining Regulatory Clarity Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-5440": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5440?format=json",
@@ -204960,7 +204960,7 @@
   "origin_chamber": "Senate",
   "title": "Combating Illicit Xylazine Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-5450": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5450?format=json",
@@ -213045,7 +213045,7 @@
   "origin_chamber": "Senate",
   "title": "IHS Workforce Parity Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-633": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/633?format=json",
@@ -213111,7 +213111,7 @@
   "origin_chamber": "Senate",
   "title": "A bill to amend the Act of June 22, 1948.",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-639": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/639?format=json",
@@ -213606,7 +213606,7 @@
   "origin_chamber": "Senate",
   "title": "Complete COVID Collections Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-680": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/680?format=json",
@@ -213716,7 +213716,7 @@
   "origin_chamber": "Senate",
   "title": "Tule River Tribe Reserved Water Rights Settlement Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-69": {
   "congress": 119,
@@ -214090,7 +214090,7 @@
   "origin_chamber": "Senate",
   "title": "Tribal Forest Protection Act Amendments Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-72": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/72?format=json",
@@ -214299,7 +214299,7 @@
   "origin_chamber": "Senate",
   "title": "Lieutenant Osvaldo Albarati Stopping Prison Contraband Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-737": {
   "congress": 119,
@@ -214607,7 +214607,7 @@
   "origin_chamber": "Senate",
   "title": "Truth and Healing Commission on Indian Boarding School Policies Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-762": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/762?format=json",
@@ -214970,7 +214970,7 @@
   "origin_chamber": "Senate",
   "title": "Justice Thurgood Marshall School Affiliated Area Establishment Act of 2026",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-792": {
   "congress": 119,
@@ -215597,7 +215597,7 @@
   "origin_chamber": "Senate",
   "title": "No Hezbollah In Our Hemisphere Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-843": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/843?format=json",
@@ -215751,7 +215751,7 @@
   "origin_chamber": "Senate",
   "title": "Royalty Transparency Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-856": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/856?format=json",
@@ -215905,7 +215905,7 @@
   "origin_chamber": "Senate",
   "title": "MEGOBARI Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-869": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/869?format=json",
@@ -215960,7 +215960,7 @@
   "origin_chamber": "Senate",
   "title": "Stop Secret Spending Act of 2025",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-873": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/873?format=json",
@@ -215993,7 +215993,7 @@
   "origin_chamber": "Senate",
   "title": "FIRM Act",
   "type": "S",
-  "update_date": "2027-01-01"
+  "update_date": "2027-01-02"
  },
  "119-s-876": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/876?format=json",
