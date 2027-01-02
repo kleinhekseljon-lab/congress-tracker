@@ -19203,7 +19203,7 @@
   "origin_chamber": "House",
   "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
   "type": "HR",
-  "update_date": "2026-12-31"
+  "update_date": "2027-01-02"
  },
  "119-hr-11245": {
   "congress": 119,
@@ -21436,7 +21436,7 @@
   "origin_chamber": "House",
   "title": "Justice For Journalists Act",
   "type": "HR",
-  "update_date": "2026-12-22"
+  "update_date": "2027-01-02"
  },
  "119-hr-11428": {
   "congress": 119,
@@ -21788,7 +21788,7 @@
   "origin_chamber": "House",
   "title": "Protecting Home Deliveries Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-22"
+  "update_date": "2027-01-02"
  },
  "119-hr-11457": {
   "congress": 119,
@@ -22184,7 +22184,7 @@
   "origin_chamber": "House",
   "title": "BUILD GREEN Infrastructure and Jobs Act",
   "type": "HR",
-  "update_date": "2026-12-29"
+  "update_date": "2027-01-02"
  },
  "119-hr-1149": {
   "congress": 119,
@@ -22239,7 +22239,7 @@
   "origin_chamber": "House",
   "title": "Buy Green Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-25"
+  "update_date": "2027-01-02"
  },
  "119-hr-11494": {
   "congress": 119,
@@ -22679,7 +22679,7 @@
   "origin_chamber": "House",
   "title": "No Russian Agriculture and Energy Act",
   "type": "HR",
-  "update_date": "2026-12-23"
+  "update_date": "2027-01-02"
  },
  "119-hr-1153": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/1153?format=json",
@@ -22877,7 +22877,7 @@
   "origin_chamber": "House",
   "title": "Future Framework Act",
   "type": "HR",
-  "update_date": "2026-12-25"
+  "update_date": "2027-01-02"
  },
  "119-hr-11546": {
   "congress": 119,
@@ -23383,7 +23383,7 @@
   "origin_chamber": "House",
   "title": "National Oceans and Coastal Security Improvements Act of 2026",
   "type": "HR",
-  "update_date": "2026-12-31"
+  "update_date": "2027-01-02"
  },
  "119-hr-11588": {
   "congress": 119,
@@ -23570,7 +23570,7 @@
   "origin_chamber": "House",
   "title": "Blue Carbon Protection Act",
   "type": "HR",
-  "update_date": "2026-12-31"
+  "update_date": "2027-01-02"
  },
  "119-hr-11602": {
   "congress": 119,
@@ -28938,7 +28938,7 @@
   "origin_chamber": "House",
   "title": "Bureau of Land Management Mineral Spacing Act",
   "type": "HR",
-  "update_date": "2026-12-29"
+  "update_date": "2027-01-02"
  },
  "119-hr-1556": {
   "congress": 119,
@@ -45493,7 +45493,7 @@
   "origin_chamber": "House",
   "title": "Youth Workforce Readiness Act of 2025",
   "type": "HR",
-  "update_date": "2026-12-15"
+  "update_date": "2027-01-02"
  },
  "119-hr-2911": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/2911?format=json",
@@ -113344,15 +113344,15 @@
   "update_date": "2026-09-19"
  },
  "119-hr-8467": {
-  "api_url": "https://api.congress.gov/v3/bill/119/hr/8467?format=json",
   "congress": 119,
+  "introduced_date": "2026-04-23",
   "latest_action": "Received in the Senate.",
   "latest_action_date": "2026-06-11",
   "number": "8467",
   "origin_chamber": "House",
   "title": "ZOMBIE Act",
   "type": "HR",
-  "update_date": "2026-09-19"
+  "update_date": "2027-01-02"
  },
  "119-hr-8468": {
   "api_url": "https://api.congress.gov/v3/bill/119/hr/8468?format=json",
@@ -207647,15 +207647,15 @@
   "update_date": "2026-07-18"
  },
  "119-s-5670": {
-  "api_url": "https://api.congress.gov/v3/bill/119/s/5670?format=json",
   "congress": 119,
+  "introduced_date": "2026-09-30",
   "latest_action": "Read twice and referred to the Committee on Appropriations.",
   "latest_action_date": "2026-09-30",
   "number": "5670",
   "origin_chamber": "Senate",
   "title": "A bill to ensure the prudent obligation of budget authority, and for other purposes.",
   "type": "S",
-  "update_date": "2026-10-16"
+  "update_date": "2027-01-02"
  },
  "119-s-5671": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/5671?format=json",
@@ -210933,7 +210933,7 @@
   "origin_chamber": "Senate",
   "title": "Solitary Confinement Reform Act",
   "type": "S",
-  "update_date": "2026-12-29"
+  "update_date": "2027-01-02"
  },
  "119-s-594": {
   "api_url": "https://api.congress.gov/v3/bill/119/s/594?format=json",
@@ -211714,7 +211714,7 @@
   "origin_chamber": "Senate",
   "title": "BUILD GREEN Infrastructure and Jobs Act",
   "type": "S",
-  "update_date": "2026-12-31"
+  "update_date": "2027-01-02"
  },
  "119-s-6002": {
   "congress": 119,
@@ -211725,7 +211725,7 @@
   "origin_chamber": "Senate",
   "title": "Buy Green Act of 2026",
   "type": "S",
-  "update_date": "2026-12-29"
+  "update_date": "2027-01-02"
  },
  "119-s-6003": {
   "congress": 119,
@@ -211780,7 +211780,7 @@
   "origin_chamber": "Senate",
   "title": "Protecting Home Deliveries Act of 2026",
   "type": "S",
-  "update_date": "2026-12-30"
+  "update_date": "2027-01-02"
  },
  "119-s-6008": {
   "congress": 119,
@@ -211835,7 +211835,7 @@
   "origin_chamber": "Senate",
   "title": "ZOMBIE Act",
   "type": "S",
-  "update_date": "2026-12-31"
+  "update_date": "2027-01-02"
  },
  "119-s-6012": {
   "congress": 119,
@@ -211879,7 +211879,7 @@
   "origin_chamber": "Senate",
   "title": "Private Prison Information Act of 2026",
   "type": "S",
-  "update_date": "2026-12-30"
+  "update_date": "2027-01-02"
  },
  "119-s-6016": {
   "congress": 119,
@@ -211901,7 +211901,7 @@
   "origin_chamber": "Senate",
   "title": "Stop Illegal Impoundments Act",
   "type": "S",
-  "update_date": "2026-12-30"
+  "update_date": "2027-01-02"
  },
  "119-s-6018": {
   "congress": 119,
@@ -211967,7 +211967,7 @@
   "origin_chamber": "Senate",
   "title": "Healthy Climate and Family Security Act of 2026",
   "type": "S",
-  "update_date": "2026-12-31"
+  "update_date": "2027-01-02"
  },
  "119-s-6023": {
   "congress": 119,
@@ -212077,7 +212077,7 @@
   "origin_chamber": "Senate",
   "title": "Future Framework Act",
   "type": "S",
-  "update_date": "2026-12-31"
+  "update_date": "2027-01-02"
  },
  "119-s-6032": {
   "congress": 119,
@@ -212110,7 +212110,7 @@
   "origin_chamber": "Senate",
   "title": "TRUE SCORES Act",
   "type": "S",
-  "update_date": "2026-12-30"
+  "update_date": "2027-01-02"
  },
  "119-s-6035": {
   "congress": 119,
@@ -212275,7 +212275,7 @@
   "origin_chamber": "Senate",
   "title": "Ghost Guns and Untraceable Firearms Act of 2026",
   "type": "S",
-  "update_date": "2026-12-31"
+  "update_date": "2027-01-02"
  },
  "119-s-6049": {
   "congress": 119,
@@ -212572,7 +212572,7 @@
   "origin_chamber": "Senate",
   "title": "Youth Workforce Readiness Act of 2026",
   "type": "S",
-  "update_date": "2026-12-31"
+  "update_date": "2027-01-02"
  },
  "119-s-6073": {
   "congress": 119,
